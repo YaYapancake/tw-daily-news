@@ -93,9 +93,11 @@ SOURCES = [
      "note": "上櫃公司每日重大訊息", "snapshot": True},
     {"name": "期交所·公告", "cat": "官方公告", "color": "#B45309", "kind": "rss",
      "url": "https://www.taifex.com.tw/cht/11/RSS1",
+     "fallback": gnews("site:taifex.com.tw 公告 when:2d"),
      "note": "官方 RSS"},
     {"name": "期交所·新聞稿", "cat": "官方公告", "color": "#B45309", "kind": "rss",
      "url": "https://www.taifex.com.tw/cht/11/RSS2",
+     "fallback": gnews("site:taifex.com.tw 新聞稿 when:2d"),
      "note": "官方 RSS"},
     {"name": "鉅亨網·台股", "cat": "媒體新聞", "color": "#C2410C", "kind": "rss",
      "url": "https://news.cnyes.com/rss/v1/news/category/tw_stock",
@@ -131,7 +133,10 @@ def fetch(url, timeout=25, retry=2):
             return urllib.request.urlopen(req, timeout=timeout).read()
         except Exception as e:
             last = e
-            time.sleep(1.5 * (i + 1))
+            if isinstance(e, urllib.error.HTTPError) and 400 <= e.code < 500 and e.code not in (408, 429):
+                break
+            if i < retry:
+                time.sleep(1.5 * (i + 1))
     raise last
 
 
@@ -165,6 +170,8 @@ def parse_pubdate(s):
 # -- 三種解析器 ------------------------------------------------------
 def parse_rss(raw):
     root = ET.fromstring(raw.strip())
+    if root.tag != "rss" or root.find("channel") is None:
+        raise ValueError("Invalid RSS document")
     out = []
     for it in root.iter("item"):
         t = clean(it.findtext("title"))
@@ -221,7 +228,19 @@ def collect():
     items, status, seen = [], [], set()
     for s in SOURCES:
         try:
-            rows = PARSERS[s["kind"]](fetch(s["url"]))
+            mode, primary_error = "primary", ""
+            try:
+                rows = PARSERS[s["kind"]](fetch(s["url"]))
+            except Exception as exc:
+                if not s.get("fallback"):
+                    raise
+                primary_error = repr(exc)[:120]
+                mode = "fallback"
+                rows = parse_rss(fetch(s["fallback"]))
+                # 搜尋結果不等同完整官方公告；只保留可辨識日期與連結的項目。
+                rows = [r for r in rows if r["dt"] and r["link"]]
+                if not rows:
+                    raise ValueError("官方失敗：%s；備援無可驗證項目" % primary_error)
             kept, old, noise = [], 0, 0
             # snapshot 類來源（重大訊息）本身就是每日快照檔，不套時間窗，
             # 否則遇到連假沒有新申報時整區會空掉。
@@ -238,13 +257,17 @@ def collect():
                     continue
                 seen.add(key)
                 r["source"] = s["name"]
+                r["mode"] = mode
                 r["color"] = s["color"]
                 r["cat"] = s.get("cat", "其他")
                 kept.append(r)
                 if len(kept) >= PER_SOURCE:
                     break
+            if mode == "fallback" and not kept:
+                raise ValueError("官方失敗：%s；備援無近期可用新聞" % primary_error)
             items += kept
-            status.append({"name": s["name"], "ok": True, "n": len(kept), "note": s["note"],
+            status.append({"name": s["name"], "ok": True, "n": len(kept), "mode": mode,
+                           "primary_error": primary_error, "note": s["note"] if mode == "primary" else "Google News 備援（非完整官方資料）",
                            "msg": "%d 則（原始 %d，過期 %d，雜訊 %d）" % (len(kept), len(rows), old, noise)})
         except Exception as e:
             status.append({"name": s["name"], "ok": False, "n": 0, "note": s["note"],
@@ -294,6 +317,7 @@ a{text-decoration:none}
 .hs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
 .hs span{font-size:11px;border-radius:7px;padding:2px 8px}
 .hs .ok{background:#e7f4ec;color:#1f9d55}
+.hs .fallback{background:#fff1cc;color:#805400}
 .hs .no{background:#fcebeb;color:#e23b3b}
 .foot{margin:30px 0 0;font-size:11.5px;color:#9aa4b2;line-height:1.8}
 /* 設定列 */
@@ -361,7 +385,7 @@ def row(r):
             '<a class="t" href="%s" target="_blank" rel="noopener">%s</a></div>'
             % (r["color"], html.escape(r["cat"]), html.escape(r["source"]),
                html.escape(r["title"].lower()),
-               html.escape(r["cat"]), tm, html.escape(r["source"]),
+               html.escape(r["cat"]), tm, html.escape(r["source"] + (" · Google News 備援" if r.get("mode") == "fallback" else "")),
                html.escape(r["link"]), html.escape(r["title"])))
 
 
@@ -397,8 +421,8 @@ def render_page(items, status, now, cfg=None):
         '<option value="%s">%s</option>' % (html.escape(s["name"]), html.escape(s["name"]))
         for s in SOURCES if any(r["source"] == s["name"] for r in items))
     chips = "".join('<span class="%s">%s</span>'
-                    % ("ok" if s["ok"] else "no",
-                       html.escape(s["name"] + ("" if s["ok"] else " · 壞了")))
+                    % ("fallback" if s.get("mode") == "fallback" else ("ok" if s["ok"] else "no"),
+                       html.escape(s["name"] + (" · 備援" if s.get("mode") == "fallback" else ("" if s["ok"] else " · 壞了"))))
                     for s in status)
     return ('<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1.0">'
@@ -497,7 +521,7 @@ def main():
     io.open(os.path.join(HERE, "news.json"), "w", encoding="utf-8").write(json.dumps(
         {"generated_at": now.isoformat(), "count": len(items), "sources": status,
          "items": [{"title": r["title"], "link": r["link"], "source": r["source"],
-                    "category": r["cat"], "summary": r["summary"],
+                    "category": r["cat"], "mode": r.get("mode", "primary"), "summary": r["summary"],
                     "time": r["dt"].isoformat() if r["dt"] else None} for r in items]},
         ensure_ascii=False, indent=2))
     print("  已寫出 index.html / news.json / archive/%s.html" % now.strftime("%Y-%m-%d"))
