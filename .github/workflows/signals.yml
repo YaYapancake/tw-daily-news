@@ -1,0 +1,29 @@
+name: 多空訊號資料更新
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 10 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: signal-history-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m py_compile dashboard/signals/collect.py
+      - run: python dashboard/signals/collect.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dashboard/signals/history.json dashboard/signals/signals.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update signal history"
+            git pull --rebase
+            git push
+          fi
