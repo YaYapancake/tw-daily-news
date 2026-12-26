@@ -87,9 +87,7 @@ def collect():
                 if all((b>a if up else b<a) for a,b in zip(prices,prices[1:])):
                     hits.append({"code":code,"name":r["name"],"market":market})
         out[sid]={"status":"computed","count":len(hits),"hits":hits[:30],"eligible":eligible} if eligible else {"status":"unavailable","reason":"尚未累積足夠連續交易日快照，未計算"}
-    write(ROOT/"signals.json",{"attempted_at":dt.datetime.now(TZ).isoformat(),"date":max(dates.values()) if dates else None,"sources":sources,"signals":out,"message":"初版僅計算連漲／連跌；處置及全額交割排除名單尚未接入，因此暫不發布命中結果。"})
-    # Do not publish hits before exclusion data is validated.
-    payload=read(ROOT/"signals.json",{})
-    payload["signals"]={k:{"status":"unavailable","reason":"尚待驗證交易日與處置／全額交割排除名單；未發布訊號"} if v.get("status")=="computed" else v for k,v in out.items()}
-    write(ROOT/"signals.json",payload)
+    # Never write unverified hits to the published file, even temporarily.
+    out={k:{"status":"unavailable","reason":"尚待驗證交易日與處置／全額交割排除名單；未發布訊號"} if v.get("status")=="computed" else v for k,v in out.items()}
+    write(ROOT/"signals.json",{"attempted_at":dt.datetime.now(TZ).isoformat(),"date":max(dates.values()) if dates else None,"sources":sources,"signals":out,"message":"初版累積盤後快照；處置及全額交割排除名單尚未接入，暫不發布命中結果。"})
 if __name__=="__main__": collect()
