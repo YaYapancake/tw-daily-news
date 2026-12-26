@@ -263,6 +263,8 @@ def collect():
                 kept.append(r)
                 if len(kept) >= PER_SOURCE:
                     break
+            if mode == "fallback" and not kept:
+                raise ValueError("官方失敗：%s；備援無近期可用新聞" % primary_error)
             items += kept
             status.append({"name": s["name"], "ok": True, "n": len(kept), "mode": mode,
                            "primary_error": primary_error, "note": s["note"] if mode == "primary" else "Google News 備援（非完整官方資料）",
