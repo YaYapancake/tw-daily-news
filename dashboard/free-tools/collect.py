@@ -25,8 +25,14 @@ def main():
         for r in g.get("msgArray",[]):
             if r.get("a"): nav[r["a"]]=num(r.get("f"))
     dividends={}
+    today=datetime.datetime.now(TZ).date()
+    def future_date(value):
+        try:
+            v=str(value)
+            return len(v)==7 and datetime.date(int(v[:3])+1911,int(v[3:5]),int(v[5:]))>=today
+        except (ValueError,TypeError): return False
     for d in data["dividend"] or []:
-        if num(d.get("CashDividend")) is not None and num(d.get("CashDividend"))>0:
+        if future_date(d.get("Date")) and "息" in str(d.get("Exdividend","")):
             dividends.setdefault(str(d.get("Code","")),[]).append(d)
     etfs=[]
     for d in data["stock"] or []:
