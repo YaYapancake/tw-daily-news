@@ -215,13 +215,58 @@ def norm_title(t):
     return re.sub(r"[^\w一-鿿]", "", t)[:40]
 
 
+TAIFEX_NAMES = {"期交所·公告", "期交所·新聞稿"}
+TAIFEX_MEDIA = {"name": "期交所相關報導（媒體備援）", "cat": "媒體新聞",
+                "color": "#B45309", "kind": "rss", "url": gnews('"期交所" when:2d'),
+                "note": "Google 新聞索引，不代表期交所公告或新聞稿"}
+
+
+def taifex_media(raw, now):
+    root = ET.fromstring(raw.strip())
+    if root.find("channel") is None:
+        raise ValueError("備援回應並非 RSS")
+    rows = []
+    for r in parse_rss(raw):
+        title = r["title"].rsplit(" - ", 1)[0].strip()
+        if not r["dt"] or r["dt"] > now or not r["link"].startswith("https://news.google.com/rss/articles/"):
+            continue
+        if not re.search(r"期交所|臺灣期貨交易所|台灣期貨交易所", title):
+            continue
+        if re.search(r"中國|大陸|上海|上期所|鄭商所|大商所|廣期所|中金所|新加坡|芝加哥|東京|香港", title) and not re.search(r"[臺台]灣期貨交易所", title):
+            continue
+        if not norm_title(re.sub(r"[臺台]灣期貨交易所|期交所", "", title)):
+            continue
+        rows.append(r)
+    return rows
+
+
+def source_rows(s, now):
+    if s is TAIFEX_MEDIA:
+        return taifex_media(fetch(s["url"], timeout=12, retry=0), now)
+    if s["name"] in TAIFEX_NAMES:
+        raw = fetch(s["url"], timeout=12, retry=0)
+        if ET.fromstring(raw.strip()).find("channel") is None:
+            raise ValueError("期交所回應並非 RSS")
+        rows = parse_rss(raw)
+        for r in rows:
+            r["link"] = urllib.parse.urljoin(s["url"], r["link"]) if r["link"] else ""
+            link = urllib.parse.urlsplit(r["link"])
+            if not r["dt"] or link.scheme not in ("https", "http") or link.hostname not in ("www.taifex.com.tw", "taifex.com.tw"):
+                raise ValueError("期交所 RSS 日期或連結異常")
+        return rows
+    return PARSERS[s["kind"]](fetch(s["url"]))
+
+
 def collect():
     now = datetime.now(TZ)
     cutoff = now - timedelta(hours=MAX_AGE_H)
     items, status, seen = [], [], set()
-    for s in SOURCES:
+    # 備援最後處理，已由其他來源收錄的新聞保留原分類。
+    for s in [*SOURCES, TAIFEX_MEDIA]:
+        if s is TAIFEX_MEDIA and not any(x["name"] in TAIFEX_NAMES and not x["ok"] for x in status):
+            continue
         try:
-            rows = PARSERS[s["kind"]](fetch(s["url"]))
+            rows = source_rows(s, now)
             kept, old, noise = [], 0, 0
             # snapshot 類來源（重大訊息）本身就是每日快照檔，不套時間窗，
             # 否則遇到連假沒有新申報時整區會空掉。
@@ -395,11 +440,15 @@ def render_page(items, status, now, cfg=None):
         for c in CATS if per_cat.get(c))
     opts = '<option value="all">全部來源</option>' + "".join(
         '<option value="%s">%s</option>' % (html.escape(s["name"]), html.escape(s["name"]))
-        for s in SOURCES if any(r["source"] == s["name"] for r in items))
+        for s in [*SOURCES, TAIFEX_MEDIA] if any(r["source"] == s["name"] for r in items))
     chips = "".join('<span class="%s">%s</span>'
                     % ("ok" if s["ok"] else "no",
-                       html.escape(s["name"] + ("" if s["ok"] else " · 壞了")))
+                       html.escape(s["name"] + ("" if s["ok"] else " · 暫時無法讀取" if s["name"] in TAIFEX_NAMES else " · 壞了")))
                     for s in status)
+    if any(x["name"] in TAIFEX_NAMES and not x["ok"] for x in status):
+        chips += ('<div style="width:100%;font-size:13px;color:#92400e">期交所官方 RSS 未完整取得。'
+                  '媒體報導僅供參考，請核對 <a href="https://www.taifex.com.tw/cht/11/hisNews" '
+                  'target="_blank" rel="noopener">期交所最新消息與歷史公告 ↗</a></div>')
     return ('<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1.0">'
             '<title>每日新聞 · %s</title><style>%s</style></head><body>'
