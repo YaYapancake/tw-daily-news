@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T01:09:00.613098+08:00",
-  "count": 59,
+  "generated_at": "2026-12-27T08:34:27.033555+08:00",
+  "count": 73,
   "sources": [
     {
       "name": "證交所·新聞",
@@ -12,9 +12,9 @@
     {
       "name": "證交所·重大訊息",
       "ok": true,
-      "n": 2,
+      "n": 4,
       "note": "上市公司每日重大訊息",
-      "msg": "2 則（原始 2，過期 0，雜訊 0）"
+      "msg": "4 則（原始 4，過期 0，雜訊 0）"
     },
     {
       "name": "櫃買·重大訊息",
@@ -47,9 +47,9 @@
     {
       "name": "鉅亨網·頭條",
       "ok": true,
-      "n": 8,
+      "n": 25,
       "note": "官方 RSS",
-      "msg": "8 則（原始 14，過期 0，雜訊 0）"
+      "msg": "25 則（原始 35，過期 0，雜訊 0）"
     },
     {
       "name": "MoneyDJ",
@@ -61,12 +61,76 @@
     {
       "name": "DigiTimes",
       "ok": true,
-      "n": 13,
+      "n": 8,
       "note": "原生 RSS 需登入 → 改用 Google News 代打",
-      "msg": "13 則（原始 64，過期 1，雜訊 0）"
+      "msg": "8 則（原始 56，過期 1，雜訊 0）"
     }
   ],
   "items": [
+    {
+      "title": "盤中速報 - 球迷幣大漲12.71%，報0.28美元",
+      "link": "https://news.cnyes.com/news/id/6705676",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "球迷幣(PSG)在過去 24 小時內漲幅超過12.71%，最新價格0.28美元，總成交量達0.02億美元，總市值0.04億美元，目前市值排名第 204 名。近 1 日最高價：0.33美元，近 1 日最低價：0.24美元，流通供給量：14,713,475。PSG是在2018年1月和球迷忠誠度方案商So",
+      "time": "2026-12-27T08:05:20+08:00"
+    },
+    {
+      "title": "盤中速報 - Dymension大漲10.69%，報0.01美元",
+      "link": "https://news.cnyes.com/news/id/6705675",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Dymension(DYM)在過去 24 小時內漲幅超過10.69%，最新價格0.01美元，總成交量達0.06億美元，總市值0.04億美元，目前市值排名第 203 名。近 1 日最高價：0.01美元，近 1 日最低價：0.01美元，流通供給量：475,632,159。歷史漲跌幅 近 1 週：-",
+      "time": "2026-12-27T08:05:19+08:00"
+    },
+    {
+      "title": "盤中速報 - Space ID大漲10.5%，報0.02美元",
+      "link": "https://news.cnyes.com/news/id/6705674",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Space ID(ID)在過去 24 小時內漲幅超過10.5%，最新價格0.02美元，總成交量達0.07億美元，總市值0.26億美元，目前市值排名第 127 名。近 1 日最高價：0.03美元，近 1 日最低價：0.02美元，流通供給量：1,308,765,223。歷史漲跌幅 近 1 週：-2",
+      "time": "2026-12-27T08:05:18+08:00"
+    },
+    {
+      "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
+      "link": "https://news.cnyes.com/news/id/6705441",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "摩根大通指出，主要AI實驗室2026年後部署協議規模約43.86GW，輝達GPU占12.11GW、28%居首。 博通客製化AI晶片、亞馬遜Trainium及Google TPU三大ASIC合計52.4%，約為輝達GPU的1.9倍。 市場關注客戶自研晶片與軟體生態對輝達高市占與溢價的影響。",
+      "time": "2026-12-27T07:10:04+08:00"
+    },
+    {
+      "title": "盤中速報 - 球迷幣大漲16.74%，報0.29美元",
+      "link": "https://news.cnyes.com/news/id/6705650",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "球迷幣(PSG)在過去 24 小時內漲幅超過16.74%，最新價格0.29美元，總成交量達0.02億美元，總市值0.04億美元，目前市值排名第 203 名。近 1 日最高價：0.33美元，近 1 日最低價：0.24美元，流通供給量：14,713,475。PSG是在2018年1月和球迷忠誠度方案商So",
+      "time": "2026-12-27T06:35:19+08:00"
+    },
+    {
+      "title": "盤中速報 - Pixels大漲8.55%，報0美元",
+      "link": "https://news.cnyes.com/news/id/6705622",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Pixels(PIXEL)在過去 24 小時內漲幅超過8.55%，最新價格0美元，總成交量達0.02億美元，總市值0.08億美元，目前市值排名第 180 名。近 1 日最高價：0美元，近 1 日最低價：0美元，流通供給量：3,190,565,694。歷史漲跌幅 近 1 週：+1.23%",
+      "time": "2026-12-27T02:05:19+08:00"
+    },
+    {
+      "title": "盤中速報 - Dymension大漲20.33%，報0.01美元",
+      "link": "https://news.cnyes.com/news/id/6705619",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Dymension(DYM)在過去 24 小時內漲幅超過20.33%，最新價格0.01美元，總成交量達0.03億美元，總市值0.04億美元，目前市值排名第 201 名。近 1 日最高價：0.01美元，近 1 日最低價：0.01美元，流通供給量：475,632,159。歷史漲跌幅 近 1 週：-",
+      "time": "2026-12-27T01:05:19+08:00"
+    },
+    {
+      "title": "盤中速報 - Space ID大漲15.73%，報0.02美元",
+      "link": "https://news.cnyes.com/news/id/6705618",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Space ID(ID)在過去 24 小時內漲幅超過15.73%，最新價格0.02美元，總成交量達0.06億美元，總市值0.27億美元，目前市值排名第 125 名。近 1 日最高價：0.03美元，近 1 日最低價：0.02美元，流通供給量：1,308,765,223。歷史漲跌幅 近 1 週：-",
+      "time": "2026-12-27T00:05:19+08:00"
+    },
     {
       "title": "2026年國際局勢回顧：美伊戰爭、委內瑞拉、川普爭奪格陵蘭、俄烏戰火",
       "link": "https://news.cnyes.com/news/id/6705373",
@@ -74,6 +138,14 @@
       "category": "媒體新聞",
       "summary": "美以2月28日空襲伊朗，哈米尼等高階官員身亡；伊朗封鎖荷姆茲海峽反擊，推升能源價格。 美軍1月3日推翻馬杜羅政權並將其與妻子押往美國起訴，國際質疑美國海外軍事干預合法性。 川普重提購買格陵蘭島引發美歐緊張，俄烏戰爭進入第五年，俄軍1至11月淨增562平方公里。",
       "time": "2026-12-26T22:10:03+08:00"
+    },
+    {
+      "title": "盤中速報 - ZIL大跌8.04%，報0.00102美元",
+      "link": "https://news.cnyes.com/news/id/6705580",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "ZIL(ZIL)在過去 24 小時內跌幅超過8.04%，最新價格0.00102美元，總成交量達0.03億美元，總市值0.20億美元，目前市值排名第 145 名。近 1 日最高價：0.0012美元，近 1 日最低價：0.001美元，流通供給量：19,939,749,071。Zilliqa是一個公共的，",
+      "time": "2026-12-26T21:35:18+08:00"
     },
     {
       "title": "輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢",
@@ -92,6 +164,14 @@
       "time": "2026-12-26T20:10:03+08:00"
     },
     {
+      "title": "盤中速報 - Space ID大漲20.77%，報0.02美元",
+      "link": "https://news.cnyes.com/news/id/6705557",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Space ID(ID)在過去 24 小時內漲幅超過20.77%，最新價格0.02美元，總成交量達0.03億美元，總市值0.29億美元，目前市值排名第 125 名。近 1 日最高價：0.03美元，近 1 日最低價：0.02美元，流通供給量：1,308,765,223。歷史漲跌幅 近 1 週：-",
+      "time": "2026-12-26T20:05:19+08:00"
+    },
+    {
       "title": "南韓海關遭AI網攻！86萬人個資恐外洩、含護照號碼與申報資料",
       "link": "https://news.cnyes.com/news/id/6705523",
       "source": "鉅亨網·頭條",
@@ -108,6 +188,14 @@
       "time": "2026-12-26T18:10:04+08:00"
     },
     {
+      "title": "鉅亨買幣速報 - 比特幣(BTC)24小時成交量超過10.87億美元，BETA(BETA)24小時漲幅達64%",
+      "link": "https://news.cnyes.com/news/id/6705501",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "指標幣種：比特幣(BTC)現報價格49,169.39美元，24小時漲跌幅-1.64%；以太幣(ETH)現報價格1,569.51美元，24小時漲跌幅-1.44%。亮點幣種：比特幣(BTC)24小時成交量達10.87億美元；USDC(USDC)24小時成交量達10.59億美元；以太幣(ETH)24小時成",
+      "time": "2026-12-26T17:15:18+08:00"
+    },
+    {
       "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
       "link": "https://news.cnyes.com/news/id/6705370",
       "source": "鉅亨網·頭條",
@@ -116,12 +204,52 @@
       "time": "2026-12-26T17:10:07+08:00"
     },
     {
+      "title": "盤中速報 - SuperVerse大跌13.67%，報0.1美元",
+      "link": "https://news.cnyes.com/news/id/6705482",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "SuperVerse(SUPER)在過去 24 小時內跌幅超過13.67%，最新價格0.1美元，總成交量達0.04億美元，總市值0.63億美元，目前市值排名第 90 名。近 1 日最高價：0.12美元，近 1 日最低價：0.1美元，流通供給量：637,162,626。歷史漲跌幅 近 1 週：+",
+      "time": "2026-12-26T16:05:18+08:00"
+    },
+    {
+      "title": "晶豪科 本公司網路資訊安全事件說明 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHhlQ1E5cXdqNldGZzlMc2pVeU1RMmdsSW93QlNoV2h5dmY5ZGQ1N1E2Q1ByUmRWN0NaUndwWU96U2g2eUdocDIyU2hzTW9QbEZRcjlZeWtialhSWnZLUDExNWg2enlQUUlKZ2VwR2ZZT2dYclBoeUNST19uRF83clU4T1dzZ0NSVjlhbEh2ekN3dw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "晶豪科 本公司網路資訊安全事件說明 - 頭條新聞 - 新聞 MoneyDJ理財網",
+      "time": "2026-12-26T15:24:00+08:00"
+    },
+    {
+      "title": "3006 晶豪科｜本公司網路資訊安全事件說明",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/26 2.發生緣由:本公司部分資訊系統遭受攻擊，駭客組織於暗網宣稱取得本公司 部分資料。 3.處理過程:本公司於發現異常後，立即啟動資安應變機制，已確認受影響系統範圍， 並採取系統隔離、帳號存取管控等防護措施，同時啟動備援及復原機制， 以維持正常營運。目前持續進行事件調查及安全監控。 4.",
+      "time": "2026-12-26T15:18:42+08:00"
+    },
+    {
       "title": "工業富聯鄭弘孟：2027年聚焦「3S」策略 強化四大核心競爭力",
       "link": "https://news.cnyes.com/news/id/6705393",
       "source": "鉅亨網·台股",
       "category": "媒體新聞",
       "summary": "鄭弘孟稱工業富聯2027年聚焦3S策略：速度、規模與永續，強化四大核心競爭力。 公司2026年在業績、技術創新、全球布局與智能製造均有突破，AI業務帶動跨越式成長。 各事業群將布局AI雲端、高速網路、光通訊、低軌衛星及智慧製造，深化全球協同。",
       "time": "2026-12-26T14:30:05+08:00"
+    },
+    {
+      "title": "盤中速報 - SuperVerse大跌16.07%，報0.1美元",
+      "link": "https://news.cnyes.com/news/id/6705431",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "SuperVerse(SUPER)在過去 24 小時內跌幅超過16.07%，最新價格0.1美元，總成交量達0.07億美元，總市值0.63億美元，目前市值排名第 90 名。近 1 日最高價：0.13美元，近 1 日最低價：0.1美元，流通供給量：637,162,626。歷史漲跌幅 近 1 週：+",
+      "time": "2026-12-26T14:20:17+08:00"
+    },
+    {
+      "title": "2731 雄獅｜說明本公司資安事件之處理及因應",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/24 2.發生緣由:本公司部分系統遭受異常存取事件。 3.處理過程:本公司資安團隊偵測到部分系統異常存取情形，已第一時間完成系統控管 與防護機制更新,並依法向主管機關通報及政府執法部門協助處理，目前各項產品與 服務均正常運作。 4.預計可能損失或影響:目前評估對公司營運尚無重大影響。 5.",
+      "time": "2026-12-26T13:31:16+08:00"
     },
     {
       "title": "芬蘭一周兩度通報俄軍涉侵犯領空！斯圖布：無蓄意證據 北約表態力挺",
@@ -156,12 +284,36 @@
       "time": "2026-12-26T11:35:00+08:00"
     },
     {
+      "title": "2248 華勝-KY｜公開發行公司或其子公司新增資金貸與金額 達新臺幣一千萬元以上且達該公開發行公司 最近期財務報表淨值百分之二以上者",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/26 2.接受資金貸與之: (1)公司名稱:E-LAN MOTOR ELECTRONIC (THAILAND) CO., LTD. (2)與資金貸與他人公司之關係: 為本公司之子公司華勝國際控股有限公司100%轉投資之子公司。 (3)資金貸與之限額(仟元):376,651 (4)原資金貸與",
+      "time": "2026-12-26T11:14:53+08:00"
+    },
+    {
       "title": "孫正義看好AI革命！估2040年產業規模達46兆美元、未來14年成長50倍",
       "link": "https://news.cnyes.com/news/id/6704991",
       "source": "鉅亨網·頭條",
       "category": "媒體新聞",
       "summary": "孫正義看好AI長期前景，稱現在是絕佳投資時機，AI泡沫疑慮與2000年網路泡沫相似。 他預估2040年超級智慧結合具身機器人產業規模達46兆美元，占全球GDP 20%，年利潤約25兆美元。 孫正義籲加強AI監管，並看好Arm、OpenAI與機器人布局；中國機器人供應鏈具優勢，美中市場將割裂。",
       "time": "2026-12-26T11:10:02+08:00"
+    },
+    {
+      "title": "1590 亞德客-KY｜代子公司亞德客(中國)有限公司公告處分人民幣計價之銀行可轉讓定期存單",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "證交所·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.標的物之名稱及性質（屬特別股者，並應標明特別股約定發行條件，如股息率等）: 人民幣計價之富邦華一銀行單位大額存單 2.事實發生日:115/12/26~115/12/26 3.董事會通過日期: 不適用 4.其他核決日期: 核決層級:銀行可轉讓定期存單到期 民國115年12月26日 5.交易數量、每單位價格及交易總金額",
+      "time": "2026-12-26T10:35:51+08:00"
+    },
+    {
+      "title": "鉅亨買幣速報 - 比特幣(BTC)24小時成交量超過11.69億美元，BETA(BETA)24小時漲幅達64%",
+      "link": "https://news.cnyes.com/news/id/6705324",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "指標幣種：比特幣(BTC)現報價格49,957.95美元，24小時漲跌幅+0.99%；以太幣(ETH)現報價格1,586.57美元，24小時漲跌幅+1.14%。亮點幣種：比特幣(BTC)24小時成交量達11.69億美元；USDC(USDC)24小時成交量達10.22億美元；以太幣(ETH)24小時成",
+      "time": "2026-12-26T10:15:18+08:00"
     },
     {
       "title": "「晶片美元」接棒石油美元！皮塞克：亞洲資金流向美股 AI熱潮無論續漲或破滅都吃虧",
@@ -196,12 +348,36 @@
       "time": "2026-12-26T08:48:23+08:00"
     },
     {
+      "title": "盤中速報 - SuperVerse大漲10.58%，報0.1美元",
+      "link": "https://news.cnyes.com/news/id/6705273",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "SuperVerse(SUPER)在過去 24 小時內漲幅超過10.58%，最新價格0.1美元，總成交量達0.09億美元，總市值0.66億美元，目前市值排名第 90 名。近 1 日最高價：0.13美元，近 1 日最低價：0.09美元，流通供給量：637,162,626。歷史漲跌幅 近 1 週：",
+      "time": "2026-12-26T08:20:17+08:00"
+    },
+    {
+      "title": "盤中速報 - 大零幣大漲8.35%，報830.5美元",
+      "link": "https://news.cnyes.com/news/id/6705238",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "大零幣(ZEC)在過去 24 小時內漲幅超過8.35%，最新價格830.5美元，總成交量達1.49億美元，總市值135.55億美元，目前市值排名第 8 名。近 1 日最高價：836.7美元，近 1 日最低價：765.6美元，流通供給量：16,566,356。Zcash使用零知識證明技術(zk-SNA",
+      "time": "2026-12-26T06:05:19+08:00"
+    },
+    {
       "title": "川普鬆口願簽晶片管制法 中美晶片戰恐快速升溫 - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTUlpTFJUWTdQZVNTMzVNT2FpdjZMcUwySVNYM0xSV19MSWpXWVNHT2FvQTU0R0hlLVpMWDJnT0oyUDlGNnR2a05VMWZKMWNEZmItdEJ0SDY5bmxRZWJIWHBSNjlhRGpZNDdzZDlrRC1ybHNEdm9EQkxrVE5PajBXbTUyNkowazJ1YVprSExR?oc=5",
       "source": "DigiTimes",
       "category": "媒體新聞",
       "summary": "川普鬆口願簽晶片管制法 中美晶片戰恐快速升溫 DIGITIMES",
       "time": "2026-12-26T05:22:30+08:00"
+    },
+    {
+      "title": "盤中速報 - GALA大跌11.94%，報0.0009美元",
+      "link": "https://news.cnyes.com/news/id/6705192",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "GALA(GALA)在過去 24 小時內跌幅超過11.94%，最新價格0.0009美元，總成交量達0.06億美元，總市值0.43億美元，目前市值排名第 104 名。近 1 日最高價：0.00112美元，近 1 日最低價：0.00089美元，流通供給量：47,394,817,078。Gala是一種新型",
+      "time": "2026-12-26T02:20:17+08:00"
     },
     {
       "title": "最新專欄分析 - MoneyDJ理財網",
@@ -242,6 +418,14 @@
       "category": "媒體新聞",
       "summary": "GraniteShares自動贖回TSLA主動型ETF - 價格 - ETF MoneyDJ理財網",
       "time": "2026-12-25T18:42:03+08:00"
+    },
+    {
+      "title": "Praxis影響力國際主動型ETF - 價格 - ETF - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81dGQ1MlBpejVLQVQ2UU82SWF3cko0OWxYTTFLamcxNVpESjNhb29jczdHQnBacV9wY0FTZE12YXhVbHRFZW5yYlJEOFc?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "Praxis影響力國際主動型ETF - 價格 - ETF MoneyDJ理財網",
+      "time": "2026-12-25T18:39:27+08:00"
     },
     {
       "title": "4609 唐鋒｜公告115年11月份自結合併財務報告之 負債比率、流動比率及速動比率",
@@ -332,6 +516,14 @@
       "time": "2026-12-25T14:26:06+08:00"
     },
     {
+      "title": "太空相機市場倍增可期 樂金Innotek模組搭火箭實測告捷 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWo4akxfYlhaWG1nV0h5NXFVSXo1RjVtT0tmSVhCeWVKak12YjZCVGFoWWlVSnBHRWE1bG9hU2NfRWRGWi1QQU5abWpHbXA3VG4tWDlTRG41c1hzc2VwWXQ2aDV1M0hlcFZRYXI5WnpFaFNORm41aDRhOEp0eFh3U3BkWEpDSWprXzZaTWxn?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "太空相機市場倍增可期 樂金Innotek模組搭火箭實測告捷 DIGITIMES",
+      "time": "2026-12-25T14:13:48+08:00"
+    },
+    {
       "title": "國泰日本不動產 - 分時圖 - ETF - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUzFVSEUzV0MwdlBETms2WVdZWWVpMlRIRlFyX1ZUZ3E2aHY4RVNsZkhremJyMVlFMzRWeFRxOW9QaXh3WXJ3VEJUTHlnLWVPU3F1MjItSDdSMmc?oc=5",
       "source": "MoneyDJ",
@@ -354,6 +546,14 @@
       "category": "媒體新聞",
       "summary": "Vanguard羅素2000指數ETF - 績效 - ETF MoneyDJ理財網",
       "time": "2026-12-25T13:48:41+08:00"
+    },
+    {
+      "title": "Teucrium農業ETF - 績效 - ETF - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZTVd1eDk2QmdGWkxTRy1ObHQ3OHBtM0ctM2xHOC14RW5wRzA1SDJGWjRqWGlGV0tpdlZ6T1FXRWxBb09BeHJaQ3Vpbmx1ek9peEpKbg?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "Teucrium農業ETF - 績效 - ETF MoneyDJ理財網",
+      "time": "2026-12-25T13:48:28+08:00"
     },
     {
       "title": "DIGITIMES Today：PV單晶爐輸美暴增140倍誰再掃貨？| 記憶體價漲不僅影響出貨| 北京手握三套反制劇本 - DIGITIMES",
@@ -404,30 +604,6 @@
       "time": "2026-12-25T12:50:05+08:00"
     },
     {
-      "title": "百達-KY - 分時圖 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LXzZEMnVJUzBFXzJQS2FtN1ZEMHRCUnpjdkVBcnRCcFcwOE5pWHJhU2hnZVA5LVBoUzhlT2tPeUJSMUhWSmtpdXp1ekJkbjRVMUhMU3AxZTJaaW9sVUE?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "百達-KY - 分時圖 MoneyDJ理財網",
-      "time": "2026-12-25T12:43:28+08:00"
-    },
-    {
-      "title": "Invesco德銀貴金屬ETF - 績效 - ETF - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sQWZ1VktLSm1xWXFVbmU0N1daUS1KX3VycmVtTnZ5YnFRTzY5cEJIVW1aV2xfeHBJUFlvQmhyTllBemtBMVBpcHpyVUx1WE0yMnFz?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "Invesco德銀貴金屬ETF - 績效 - ETF MoneyDJ理財網",
-      "time": "2026-12-25T12:36:02+08:00"
-    },
-    {
-      "title": "Zacks優先股收益主動型ETF - 績效 - ETF - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wX295Tmp6UlNOTFhGS3V2d2hGbWJGQ0YxaGNtUHdyN0t1VU1pckJMMS1LVUFPNF9nZ1NkRndtWHRELUt6dENXRVBoMHJiVkJMam0tVA?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "Zacks優先股收益主動型ETF - 績效 - ETF MoneyDJ理財網",
-      "time": "2026-12-25T12:35:54+08:00"
-    },
-    {
       "title": "車用零件廠跨域有成 倉佑馬來西亞廠1Q27出貨 - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWlldkJVZmxsLVVXX3B6b2prbEMyZEI5TVZZX3Fpb3ZGQjh3WF9LLTZuRTVNTjRtODh1WThHMW5JUnNxZWVjaS04MGlpWVJPaFc5UXpjc21mNHRWR1VRT05iel9BZEtERXFBU0RzUFk4Rl9wVUNKcEd1bzdoXy1YVkt5enYwZFlTQXYzLXFn?oc=5",
       "source": "DigiTimes",
@@ -444,44 +620,12 @@
       "time": "2026-12-25T12:07:00+08:00"
     },
     {
-      "title": "4169 泰宗｜代子公司TCM Life Science Inc.公告，向美國食品藥物 管理局(FDA)提出U101之第三期臨床試驗申請",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/25 2.研發新藥名稱或代號:U101 3.用途: U101係一新療效新藥開發項目，用於預防反覆性泌尿道感染，擬進行一項隨機分配、 雙盲、安慰劑對照之三期臨床試驗，評估U101對於預防女性非複雜性反覆性泌尿道 感染的效用及安全性 4.預計進行之所有研發階段:現階段規劃進行第三期臨床試驗。後",
-      "time": "2026-12-25T10:19:42+08:00"
-    },
-    {
       "title": "AI代理另訂目標寫歌辦婚禮 OpenAI加嚴限制恢復模型內部使用 - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmtCbGFqb3F4V0ExS0NhT0VtWGpIT3RYMmE4VFBVOWpjdy12V3ljc1hBckFkNjNlNHdHTmdEYjBkXzJzcjJZQnZyQVYxUnBaVGljVnlweEh3LUVTVkc5bXM4b1FrT21TeXJpNnhubWFqenpWb2d3dTdhMjluUnV0S2F1c21jaVlXdVFpSEp1Zm9ZeEpBOUpn?oc=5",
       "source": "DigiTimes",
       "category": "媒體新聞",
       "summary": "AI代理另訂目標寫歌辦婚禮 OpenAI加嚴限制恢復模型內部使用 DIGITIMES",
       "time": "2026-12-25T09:20:06+08:00"
-    },
-    {
-      "title": "6531 愛普*｜公告本公司董事會決議取得有價證券",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "證交所·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.證券名稱: 力晶積成電子製造股份有限公司普通股 2.交易日期:115/12/24~115/12/24 3.董事會通過日期: 民國115年12月24日 4.其他核決日期: 不適用 5.交易數量、每單位價格及交易總金額: (1)交易數量：待交易實際執行後再行公告 (2)每單位價格：不高於每股新台幣51.8元 (3)交易",
-      "time": "2026-12-25T09:11:08+08:00"
-    },
-    {
-      "title": "議題精選：日本國防拚改寫戰後國策 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY2VMbmlsNGo2SnJXdWNUWktGTUNvYnJabnhwMW9OVGZTLU1XaC15VFFoZUZGdkppbmdqMmhUTF9lc2VQdVdpb1RBSnRjam4yM2N1OVpXLVBFeGxkbVZWbVc3ZnlsX05QYjVJUXo1c3hOVFV6SjJMaGtVZDdXMWtLZWtsWQ?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：日本國防拚改寫戰後國策 DIGITIMES",
-      "time": "2026-12-25T07:55:51+08:00"
-    },
-    {
-      "title": "AI賦能預拌混凝土調度 威益整合產運能與派車資訊輔助決策 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzhJMjhDazNtYUxXWEJpeHVEVnJNZzNwa2FkLWVZZWI1TENNOHFKUDZ0dVlEQU5XSFhLdU1LMUJ3NlF1bjFVWHNtelZSWmNsNlZaUWg5ekhwWUV1RHZKSzZnbmZQVTNPTTdMNmJXbG9kQ3lOZ092RlBKREhuZlBHalB5UFFqZ19Rd21PNUpB?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "AI賦能預拌混凝土調度 威益整合產運能與派車資訊輔助決策 DIGITIMES",
-      "time": "2026-12-25T07:18:45+08:00"
     },
     {
       "title": "3489 長耀地產｜公告本公司名稱由「森寶開發股份有限公司」更名為 「長耀地產投資股份有限公司」，公告期間： 115年11月4日至116年2",
@@ -506,38 +650,6 @@
       "category": "重大訊息",
       "summary": "1.事實發生日：民國115年11月04日 2.公司名稱：騰雲科技服務股份有限公司 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司面額變更核准日期/事實發生日：民國115年11月04日 (2)公司面額變更核准文號：經授商字第證櫃監字第1150006650號號函 (3)",
       "time": "2026-12-25T07:00:04+08:00"
-    },
-    {
-      "title": "鴻海推進「半人形機器人」 子弟兵廣宇衝刺、軟體夥伴NVIDIA大奧援 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHBSU2paVGhNVUdjZTlidGdnUDZTcGJBS05EbDBZVUxxVzAteEV1b3pzbmpQdGhDakxmTk1tT3RVUWVBOWc3QzVyRmx3SkdXYTliVHNHbGNDWDd6U3ZLeXBOUWtfWnpSUGdKbi0tWnA3SWhHUEpla0w5VUNBTDJ0aE9EY25oOE92TDVvczNB?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "鴻海推進「半人形機器人」 子弟兵廣宇衝刺、軟體夥伴NVIDIA大奧援 DIGITIMES",
-      "time": "2026-12-25T05:59:58+08:00"
-    },
-    {
-      "title": "太空相機市場倍增可期 樂金Innotek模組搭火箭實測告捷 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWo4akxfYlhaWG1nV0h5NXFVSXo1RjVtT0tmSVhCeWVKak12YjZCVGFoWWlVSnBHRWE1bG9hU2NfRWRGWi1QQU5abWpHbXA3VG4tWDlTRG41c1hzc2VwWXQ2aDV1M0hlcFZRYXI5WnpFaFNORm41aDRhOEp0eFh3U3BkWEpDSWprXzZaTWxn?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "太空相機市場倍增可期 樂金Innotek模組搭火箭實測告捷 DIGITIMES",
-      "time": "2026-12-25T03:41:15+08:00"
-    },
-    {
-      "title": "議題精選：AI擴張先過電力關 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTRERFI1VGU1T2xCMkgtOE9ENGFmSmZWR3hGYzNGZjh6Q3NVRllKbllZWFE1a3NBb0h1cDVud043ckJxR2lnaVEzRHA0b0U3bm5MTHI0cDByZ0JsSGZCdVpUV3FDaGI1cDUyQjVOMXFmV3FPRXRTdGxROXJtUGpPYmEyVkpqdw?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：AI擴張先過電力關 DIGITIMES",
-      "time": "2026-12-25T01:45:41+08:00"
-    },
-    {
-      "title": "廢輪胎再生「綠金」商機 保綠資源宜蘭新廠2Q27量產 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMG9tVmVxV0YxNi03QXV1M1BNc2FHSmNSS2RINmlEbC1CUEhLUmdLTF9MWFpkOEl5ekxHMERkOTZTQXFBZ1BSRGt0bHR5eXJhWm16S1Zsd0I4VkN3MTV6QS1QMEV6ajk4dDFsQnRwME5wcUpHRXZlMmYzSHFLVjQ5SHF5WHp5WUxXbjJrNHhR?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "廢輪胎再生「綠金」商機 保綠資源宜蘭新廠2Q27量產 DIGITIMES",
-      "time": "2026-12-25T01:43:36+08:00"
     }
   ]
 }
