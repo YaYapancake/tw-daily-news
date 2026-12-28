@@ -2,7 +2,7 @@
 """
 每日股市新聞卡片產生器  ·  AI煉金術 堂1 收尾工作流
 --------------------------------------------------
-一天跑一次，做四件事：
+每天跑三次，做四件事：
   1. 抓  -- 六個來源（證交所 / 櫃買 / 期交所 / 鉅亨網 / MoneyDJ / DigiTimes）
   2. 整  -- 統一成同一種格式、去重、只留最近 N 小時
   3. 印  -- 產出 daily-news/index.html（卡片頁）+ news.json（給 AI 讀）
@@ -39,7 +39,7 @@ UA         = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                             "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 
 
-DEFAULT_CONFIG = {"auto_update": True, "update_time": "08:00",
+DEFAULT_CONFIG = {"auto_update": True, "update_time": "08:00、12:30、18:00",
                   "timezone": "Asia/Taipei", "repo": ""}
 
 
@@ -65,11 +65,11 @@ def should_run_now(cfg):
         return False, "config.json 的 auto_update 是 false，自動更新已關閉"
     want = str(cfg.get("update_time", "08:00"))
     try:
-        hh = int(want.split(":")[0])
+        hours = {int(t.split(":")[0]) for t in want.split("、")}
     except Exception:
         return True, "update_time 格式看不懂（%s），這次照跑" % want
     now_h = datetime.now(TZ).hour
-    if now_h != hh:
+    if now_h not in hours:
         return False, "現在 %02d 點，設定是每天 %s，跳過" % (now_h, want)
     return True, "現在 %02d 點，對上設定的 %s" % (now_h, want)
 
@@ -83,7 +83,7 @@ def gnews(q):
 # kind: rss / twse_news / mops   （mops = 重大訊息 JSON，證交所與櫃買共用一個解析器）
 SOURCES = [
     {"name": "證交所·新聞", "cat": "官方公告", "color": "#185FA5", "kind": "twse_news",
-     "url": "https://openapi.twse.com.tw/v1/news/newsList",
+     "url": "https://openapi.twse.com.tw/v1/news/newsList", "days": 7,
      "note": "官方 OpenAPI"},
     {"name": "證交所·重大訊息", "cat": "重大訊息", "color": "#185FA5", "kind": "mops",
      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -92,10 +92,10 @@ SOURCES = [
      "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap04_O",
      "note": "上櫃公司每日重大訊息", "snapshot": True},
     {"name": "期交所·公告", "cat": "官方公告", "color": "#B45309", "kind": "rss",
-     "url": "https://www.taifex.com.tw/cht/11/RSS1",
+     "url": "https://www.taifex.com.tw/cht/11/RSS1", "days": 7,
      "note": "官方 RSS"},
     {"name": "期交所·新聞稿", "cat": "官方公告", "color": "#B45309", "kind": "rss",
-     "url": "https://www.taifex.com.tw/cht/11/RSS2",
+     "url": "https://www.taifex.com.tw/cht/11/RSS2", "days": 14,
      "note": "官方 RSS"},
     {"name": "鉅亨網·台股", "cat": "媒體新聞", "color": "#C2410C", "kind": "rss",
      "url": "https://news.cnyes.com/rss/v1/news/category/tw_stock",
@@ -259,7 +259,6 @@ def source_rows(s, now):
 
 def collect():
     now = datetime.now(TZ)
-    cutoff = now - timedelta(hours=MAX_AGE_H)
     items, status, seen = [], [], set()
     # 備援最後處理，已由其他來源收錄的新聞保留原分類。
     for s in [*SOURCES, TAIFEX_MEDIA]:
@@ -267,6 +266,9 @@ def collect():
             continue
         try:
             rows = source_rows(s, now)
+            cutoff = now - (timedelta(days=s["days"]) if "days" in s else timedelta(hours=MAX_AGE_H))
+            latest = max((r["dt"] for r in rows if r["dt"]), default=None)
+            published = latest.strftime("%Y-%m-%d") if latest else None
             kept, old, noise = [], 0, 0
             # snapshot 類來源（重大訊息）本身就是每日快照檔，不套時間窗，
             # 否則遇到連假沒有新申報時整區會空掉。
@@ -290,7 +292,8 @@ def collect():
                     break
             items += kept
             status.append({"name": s["name"], "ok": True, "n": len(kept), "note": s["note"],
-                           "msg": "%d 則（原始 %d，過期 %d，雜訊 %d）" % (len(kept), len(rows), old, noise)})
+                           "latest_date": published,
+                           "msg": "最新發布 %s · %d 則（原始 %d，過期 %d，雜訊 %d）" % (published or "日期不詳", len(kept), len(rows), old, noise)})
         except Exception as e:
             status.append({"name": s["name"], "ok": False, "n": 0, "note": s["note"],
                            "msg": "抓取失敗：%s" % repr(e)[:80]})
@@ -443,7 +446,7 @@ def render_page(items, status, now, cfg=None):
         for s in [*SOURCES, TAIFEX_MEDIA] if any(r["source"] == s["name"] for r in items))
     chips = "".join('<span class="%s">%s</span>'
                     % ("ok" if s["ok"] else "no",
-                       html.escape(s["name"] + ("" if s["ok"] else " · 暫時無法讀取" if s["name"] in TAIFEX_NAMES else " · 壞了")))
+                       html.escape(s["name"] + (" · 最新發布 " + (s.get("latest_date") or "日期不詳") if s["ok"] else " · 暫時無法讀取" if s["name"] in TAIFEX_NAMES else " · 壞了")))
                     for s in status)
     if any(x["name"] in TAIFEX_NAMES and not x["ok"] for x in status):
         chips += ('<div style="width:100%;font-size:13px;color:#92400e">期交所官方 RSS 未完整取得。'
@@ -478,7 +481,7 @@ def hub_card(items, now):
             '<div class="ihead"><a class="ititle" style="color:#C2410C" href="daily-news/" '
             'target="_blank">每日新聞</a> <span class="tag"><span class="ok">可訪問</span></span></div>'
             '<div class="idesc">證交所／櫃買／期交所／鉅亨網／MoneyDJ／DigiTimes 每日彙整 · '
-            '標題列表可搜尋、可依來源與分類篩選 · 每天早上 08:00 自動更新</div>'
+            '標題列表可搜尋、可依來源與分類篩選 · 每天 08:00、12:30、18:00 自動更新</div>'
             '<div class="imeta"><span class="latest">更新：%s · %d 則 / %d 個來源</span> · '
             '<a class="lk" href="daily-news/archive/" target="_blank">歷史快照</a></div></li>%s'
             % (START, now.strftime("%Y-%m-%d %H:%M"), len(items), srcs, END))
