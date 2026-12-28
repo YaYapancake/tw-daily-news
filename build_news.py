@@ -2,7 +2,7 @@
 """
 每日股市新聞卡片產生器  ·  AI煉金術 堂1 收尾工作流
 --------------------------------------------------
-每天跑三次，做四件事：
+每天跑 13 次，做四件事：
   1. 抓  -- 六個來源（證交所 / 櫃買 / 期交所 / 鉅亨網 / MoneyDJ / DigiTimes）
   2. 整  -- 統一成同一種格式、去重、只留最近 N 小時
   3. 印  -- 產出 daily-news/index.html（卡片頁）+ news.json（給 AI 讀）
@@ -39,7 +39,7 @@ UA         = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                             "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 
 
-DEFAULT_CONFIG = {"auto_update": True, "update_time": "08:00、12:30、18:00",
+DEFAULT_CONFIG = {"auto_update": True, "update_time": "07:00、08:00、09:00、10:00、11:00、12:00、13:00、14:00、15:00、16:00、18:00、20:00、22:00",
                   "timezone": "Asia/Taipei", "repo": ""}
 
 
@@ -63,7 +63,7 @@ def should_run_now(cfg):
     """排程模式下，決定這一次要不要真的動手。回傳 (要不要跑, 原因)。"""
     if not cfg.get("auto_update", True):
         return False, "config.json 的 auto_update 是 false，自動更新已關閉"
-    want = str(cfg.get("update_time", "08:00"))
+    want = str(cfg.get("update_time", DEFAULT_CONFIG["update_time"]))
     try:
         hours = {int(t.split(":")[0]) for t in want.split("、")}
     except Exception:
@@ -414,6 +414,9 @@ def row(r):
 
 
 def cfg_bar(cfg, now):
+    schedule = str(cfg.get("update_time", DEFAULT_CONFIG["update_time"]))
+    if schedule == DEFAULT_CONFIG["update_time"]:
+        schedule = "07:00～15:00 每小時，另於 16:00、18:00、20:00、22:00"
     on = bool(cfg.get("auto_update", True))
     repo = (cfg.get("repo") or "").strip()
     btns = ""
@@ -429,7 +432,7 @@ def cfg_bar(cfg, now):
             '<span class="lb">·　本頁產出於</span><span class="vv">%s</span>'
             '<span class="sp"></span>%s</div>'
             % ("on" if on else "off", "開啟" if on else "已關閉",
-               html.escape(str(cfg.get("update_time", "08:00"))),
+               html.escape(schedule),
                now.strftime("%m/%d %H:%M"), btns))
 
 
@@ -481,7 +484,7 @@ def hub_card(items, now):
             '<div class="ihead"><a class="ititle" style="color:#C2410C" href="daily-news/" '
             'target="_blank">每日新聞</a> <span class="tag"><span class="ok">可訪問</span></span></div>'
             '<div class="idesc">證交所／櫃買／期交所／鉅亨網／MoneyDJ／DigiTimes 每日彙整 · '
-            '標題列表可搜尋、可依來源與分類篩選 · 每天 08:00、12:30、18:00 自動更新</div>'
+            '標題列表可搜尋、可依來源與分類篩選 · 每天 07:00～15:00 每小時，另於 16:00、18:00、20:00、22:00 自動更新</div>'
             '<div class="imeta"><span class="latest">更新：%s · %d 則 / %d 個來源</span> · '
             '<a class="lk" href="daily-news/archive/" target="_blank">歷史快照</a></div></li>%s'
             % (START, now.strftime("%Y-%m-%d %H:%M"), len(items), srcs, END))
