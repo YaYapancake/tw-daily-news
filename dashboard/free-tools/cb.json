@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-29T19:19:24.494756+08:00",
-  "attempted_at": "2026-12-29T19:19:24.494756+08:00",
-  "fresh": true,
+  "attempted_at": "2026-12-30T19:12:44.981443+08:00",
+  "fresh": false,
   "sources": {
     "stock": {
       "ok": true,
@@ -16,8 +16,9 @@
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL"
     },
     "bond": {
-      "ok": true,
-      "url": "https://www.tpex.org.tw/openapi/v1/bond_ISSBD5_data"
+      "ok": false,
+      "url": "https://www.tpex.org.tw/openapi/v1/bond_ISSBD5_data",
+      "error": "The read operation timed out"
     }
   },
   "rows": [
