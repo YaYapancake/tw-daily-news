@@ -52,10 +52,10 @@ def number(value):
         return None
 
 
-def records(table, *columns):
+def records(table, *columns, allow_empty=False):
     fields = [s.strip() for s in table["fields"]]
     rows = table["data"]
-    require(rows and all(fields.count(c) == 1 for c in columns), "缺少報表資料或欄位")
+    require(isinstance(rows, list) and (rows or allow_empty) and all(fields.count(c) == 1 for c in columns), "缺少報表資料或欄位")
     for key in ("total", "totalCount"):
         if key in table:
             require(int(table[key]) == len(rows), "報表筆數不符")
@@ -173,7 +173,7 @@ def exclusions(market, day):
         period = "處置起迄時間"
         f = fetch(f"{TW}/fullDelivery/TWT85U?date={compact}&response=json")
         require(date(f["date"]) == day and "變更交易" in f["title"] and "total" in f, "上市變更交易表不符")
-        full = {c for c, in records(f, "證券代號")}
+        full = {c for c, in records(f, "證券代號", allow_empty=True)}
     else:
         doc = fetch(f"{TP}/bulletin/disposal?startDate={slash}&endDate={slash}&type=all&order=code&response=json")
         require(doc["date"] == f"{compact}~{compact}", "上櫃處置日期不符")
@@ -187,12 +187,12 @@ def exclusions(market, day):
         f, = doc["tables"]
         require(date(doc["date"]) == date(f["date"]) == day and "totalCount" in f, "上櫃變更交易表不符")
         full = set()
-        for code, flag in records(f, "證券代號", "變更交易"):
+        for code, flag in records(f, "證券代號", "變更交易", allow_empty=True):
             require(flag in ("", "Ｙ", "Y"), "未知變更交易註記")
             if flag:
                 full.add(code)
     active = set()
-    for code, span in records(p, "證券代號", period):
+    for code, span in records(p, "證券代號", period, allow_empty=True):
         start, end = re.split("[~～]", span)
         require(date(start) <= day <= date(end), "處置期間未涵蓋行情日")
         active.add(code)
@@ -236,57 +236,137 @@ def write(path, value):
     tmp.replace(path)
 
 
-def collect():
-    now = dt.datetime.now(TZ)
-    path = ROOT / "history.json"
+def load_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def all_computed(signals):
+    return all(signals.get(k, {}).get("status") == "computed" for k in RULES)
+
+
+def valid_good(payload, ceiling):
+    """Only trust an actual complete, dated prior result, never a failed attempt."""
+    if not isinstance(payload, dict) or payload.get("state") in ("stale", "unavailable"):
+        return False
+    try:
+        day = date(payload["date"])
+        if day > ceiling or day != payload["date"]:
+            return False
+        if not all_computed(payload["signals"]):
+            return False
+        if not all(payload["sources"][m]["ok"] and payload["sources"][m]["date"] == day for m in MARKETS):
+            return False
+        stamp = dt.datetime.fromisoformat(payload.get("computed_at") or payload["attempted_at"])
+        if stamp.tzinfo is None or stamp.astimezone(TZ).date().isoformat() < day:
+            return False
+        for k in RULES:
+            r = payload["signals"][k]
+            if not (type(r["count"]) is int and type(r["eligible"]) is int
+                    and 0 <= r["count"] <= r["eligible"] and r["eligible"] > 0
+                    and isinstance(r["hits"], list) and len(r["hits"]) == min(r["count"], 30)):
+                return False
+        return True
+    except (KeyError, TypeError, ValueError, AttributeError):
+        return False
+
+
+def previous_good(root, ceiling):
+    candidates = []
+    for name in ("signals.json", "last_good_seed.json"):
+        try:
+            payload = load_json(root / name)
+            if payload.get("state") == "stale":
+                payload = payload.get("last_good")
+            if valid_good(payload, ceiling):
+                candidates.append(payload)
+        except (OSError, ValueError, TypeError, AttributeError):
+            continue
+    if not candidates:
+        return None
+    best = max(candidates, key=lambda x: (x["date"], dt.datetime.fromisoformat(x.get("computed_at") or x["attempted_at"])))
+    # Store one level only; avoid nested growth after repeated failure.
+    return {k: best[k] for k in ("date", "attempted_at", "sources", "signals", "message") if k in best} | {
+        "computed_at": best.get("computed_at") or best["attempted_at"]}
+
+
+def quote_for_day(market, codes, day, source):
+    """One bounded official dated fallback; no stale or undated quote is accepted."""
+    try:
+        current = latest(market, codes, day)
+        source["quote_method"] = "latest"
+    except Exception as error:
+        source["latest_error"] = str(error)
+        source["quote_method"] = "dated"
+        current = historical(market, codes, day)
+    return current
+
+
+def collect(root=None, now=None):
+    root = ROOT if root is None else pathlib.Path(root)
+    now = dt.datetime.now(TZ) if now is None else now.astimezone(TZ)
+    path = root / "history.json"
     sources, blocked = {}, {}
     day = None
     reason = "行事曆或歷史資料未通過驗證，未發布訊號"
     try:
-        history = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        history = load_json(path) if path.exists() else {}
         days = sessions(now.date())
         day = days[-1]
+        require(day <= now.date().isoformat(), "行事曆日期超前")
         for market in MARKETS:
+            source = sources[market] = {"ok": False, "quote_ok": False, "stage": "universe"}
             try:
                 codes, dr = universe(market)
-                current = latest(market, codes, day)
+                source["stage"] = "quotes"
+                current = quote_for_day(market, codes, day, source)
                 frames = history.setdefault(market, {})
                 require(not frames or max(frames) <= day, "行情日早於已存快照")
+                # Compare only with previously stored validated market coverage.
                 if frames:
                     require(len(current) >= MIN_COVERAGE * len(frames[max(frames)]), "行情筆數異常縮減")
                 frames[day] = current
-                sources[market] = {"ok": True, "date": day, "count": len(current)}
+                source.update(quote_ok=True, date=day, count=len(current), stage="history")
                 for d in reversed(days[:-1]):
-                    try:
-                        if d not in frames or len(frames[d]) < MIN_COVERAGE * len(codes):
-                            frames[d] = historical(market, codes, d)
-                    except Exception as error:
-                        print(market, d, error)
-                        # Keep old data on disk. Do not count a suspect frame.
-                        if d in frames:
-                            raise
+                    if d not in frames or len(frames[d]) < MIN_COVERAGE * len(codes):
+                        source["history_date"] = d
+                        frames[d] = historical(market, codes, d)
+                source.pop("history_date", None)
                 history[market] = {d: frames[d] for d in sorted(frames)[-130:]}
+                source["stage"] = "exclusions"
                 blocked[market] = dr | exclusions(market, day)
+                source.update(ok=True, stage="complete")
             except Exception as error:
-                print(market, error)
-                sources.setdefault(market, {"ok": False, "error": str(error)})
+                source["error"] = str(error)
+                print(market, source["stage"], error)
         write(path, history)
         if len(blocked) == len(MARKETS):
             out = streaks(history, days, blocked)
+            if not all_computed(out):
+                reason = "連續交易日或有效個股資料不足，四項訊號未完整計算"
         else:
-            reason = "兩市行情、處置或全額交割名單未通過驗證，未發布訊號"
+            reason = "兩市行情、歷史、處置或全額交割名單未通過驗證，未發布新訊號"
             out = {sid: unavailable(reason) for sid in RULES}
-            if not all(sources[m]["ok"] for m in MARKETS):
-                day = None
     except Exception as error:
         print(error)
-        day = None
+        sources["collector"] = {"ok": False, "stage": "calendar_or_history", "error": str(error)}
         out = {sid: unavailable(reason) for sid in RULES}
-    count = sum(v["status"] == "computed" for v in out.values())
-    message = (f"已計算 {count} 項連續漲跌訊號，已排除行情日處置及全額交割股。"
-               if count else out["up_2d"]["reason"])
-    write(ROOT / "signals.json", {"attempted_at": now.isoformat(), "date": day,
-                                  "sources": sources, "signals": out, "message": message})
+    good = previous_good(root, day or now.date().isoformat())
+    attempted_at = now.isoformat()
+    if all_computed(out):
+        payload = {"state": "fresh", "attempted_at": attempted_at, "attempted_date": day,
+                   "date": day, "computed_at": attempted_at, "sources": sources, "signals": out,
+                   "message": "已計算 4 項連續漲跌訊號，已排除行情日處置及全額交割股。"}
+    elif good:
+        payload = {"state": "stale", "attempted_at": attempted_at, "attempted_date": day,
+                   "date": good["date"], "computed_at": good["computed_at"], "sources": sources,
+                   "signals": good["signals"], "last_good": good,
+                   "message": reason + "；僅顯示上次有效歷史結果，不是本次新訊號。"}
+    else:
+        payload = {"state": "unavailable", "attempted_at": attempted_at, "attempted_date": day,
+                   "date": None, "computed_at": None, "sources": sources,
+                   "signals": {sid: unavailable(reason) for sid in RULES}, "message": reason}
+    write(root / "signals.json", payload)
+    return payload
 
 
 if __name__ == "__main__":
