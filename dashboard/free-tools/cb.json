@@ -1,26 +1,28 @@
 {
+  "schema_version": 2,
   "generated_at": "2026-12-29T19:19:24.494756+08:00",
   "attempted_at": "2026-12-30T19:12:44.981443+08:00",
+  "data_date": "2026-12-29",
+  "expected_date": "2026-12-30",
+  "market_phase": "after_close",
+  "currency": "stale",
+  "status": "fallback",
   "fresh": false,
+  "retained_previous": true,
+  "reason": "timeout",
+  "partial": false,
+  "failed_optional": [],
+  "missing_sources": [],
   "sources": {
-    "stock": {
-      "ok": true,
-      "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
-    },
-    "nav": {
-      "ok": true,
-      "url": "https://mis.twse.com.tw/stock/data/all_etf.txt"
-    },
-    "dividend": {
-      "ok": true,
-      "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL"
-    },
     "bond": {
       "ok": false,
       "url": "https://www.tpex.org.tw/openapi/v1/bond_ISSBD5_data",
       "error": "The read operation timed out"
     }
   },
+  "received_dates": {},
+  "received_count": 0,
+  "previous_error": null,
   "rows": [
     {
       "Date": "20261229",

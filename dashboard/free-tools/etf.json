@@ -1,7 +1,18 @@
 {
+  "schema_version": 2,
   "generated_at": "2026-12-30T19:12:44.981443+08:00",
   "attempted_at": "2026-12-30T19:12:44.981443+08:00",
-  "fresh": true,
+  "data_date": "2026-12-29",
+  "expected_date": "2026-12-30",
+  "market_phase": "after_close",
+  "currency": "stale",
+  "status": "stale",
+  "fresh": false,
+  "retained_previous": false,
+  "reason": null,
+  "partial": false,
+  "failed_optional": [],
+  "missing_sources": [],
   "sources": {
     "stock": {
       "ok": true,
@@ -14,13 +25,13 @@
     "dividend": {
       "ok": true,
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL"
-    },
-    "bond": {
-      "ok": false,
-      "url": "https://www.tpex.org.tw/openapi/v1/bond_ISSBD5_data",
-      "error": "The read operation timed out"
     }
   },
+  "received_dates": {
+    "2026-12-29": 256
+  },
+  "received_count": 256,
+  "previous_error": null,
   "rows": [
     {
       "code": "00400A",
