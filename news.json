@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:25:22.878943+08:00",
+  "generated_at": "2026-12-31T08:29:46.072611+08:00",
   "count": 176,
   "sources": [
     {
@@ -84,12 +84,100 @@
   ],
   "items": [
     {
+      "title": "美禁預測市場押注戰爭與死亡！川普簽署新法 國際平台仍恐成漏洞",
+      "link": "https://news.cnyes.com/news/id/6709791",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "川普簽署DEATH BETS Act，禁CFTC監管預測市場提供戰爭、恐攻、死亡相關事件合約。 Polymarket等仍可經國際平台提供類似合約；多州已提告指其形同博彩。",
+      "time": "2026-12-31T08:10:14+08:00"
+    },
+    {
+      "title": "MoneyDJ新聞 2026-12-31 08:03:44 新聞中心 發佈 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVc4NGJVelFXcXg2NklmUW9MTmZQMkJFZWY0ZnZpRUlZMXZ3R3RfbHdMVzhkWnFEYVRFVlpadnRQSTBlMlpHVXJQM19BelFSVkluSE9DRE5TRXRPRDNKbG1HWmNnVjNsNi11ZHpDSmpfRXRoRm40MlZhTzZkaFlDQ3prNU5hWHY3aEhfSnNmTmozOEU?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "MoneyDJ新聞 2026-12-31 08:03:44 新聞中心 發佈 MoneyDJ理財網",
+      "time": "2026-12-31T08:06:03+08:00"
+    },
+    {
+      "title": "黑市賣輝達B200賺4億美元！中國時代之門轉做AI軟體與資料中心 背後牽出浪潮、阿里與字節跳動",
+      "link": "https://news.cnyes.com/news/id/6709790",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "時代之門遭揭露販售受管制輝達B200後，轉向AI軟體與蕪湖資料中心，2024年與地方政府簽45億元投資協議 《金融時報》稱其3個月內轉售至少數百套B200系統、約4億美元；時代之門否認售B200，黃仁勳稱曾有非法流向中國",
+      "time": "2026-12-31T08:00:03+08:00"
+    },
+    {
+      "title": "請病假就被AI扣分？Meta員工控公司用AI挑裁員名單 法官拒復職",
+      "link": "https://news.cnyes.com/news/id/6709783",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美國聯邦法官駁回25名Meta前員工初步禁令聲請，認為未證明因請醫療假或家庭照顧假遭裁，薪資等損失可事後賠償。 員工指控Meta以AI系統評分、排名並挑選裁員名單；公司否認，實體歧視主張將進入個別私人仲裁。",
+      "time": "2026-12-31T07:50:03+08:00"
+    },
+    {
+      "title": "新聞內容-金融-MoneyDJ理財網 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVV8tYkhibVVYZzdrOThKUVIxelFIUXpYNHl2MFU0eUc0ZDU2ZE5XYjN0dGdacGMwY2Rmdy1JVkxGR1JlRU9TY0lsSWpHSHo5OExaaVRvd0w5Yy11aWRDdHJxR2F5OU5OZFVuYm9sbVE0YWdZTktQVGptYjAwQzFEM0pTYVQ2X0cxYUdQZFVCc1plMTA?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "新聞內容-金融-MoneyDJ理財網 MoneyDJ理財網",
+      "time": "2026-12-31T07:45:31+08:00"
+    },
+    {
+      "title": "中國機器人出口管制29日正式生效 關鍵關節及軟體技術也納管 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0Z6YjJYUkxHb1JBQURqVTc2SENjdDdhcnF2R3FleEdJbG1FVW5FeGhxejVBaTMxc2d6UmZ0SG1EQThESnhGWkdhRkNDWnRCeUVlN19oa1VSamMyc005RTVYWm9PTGhRSHUxRk43VmtZWGxVcTNmY05aNzZyU3FmaTNjT25XSUlGYUJWOUd3?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "中國機器人出口管制29日正式生效 關鍵關節及軟體技術也納管 DIGITIMES",
+      "time": "2026-12-31T07:40:20+08:00"
+    },
+    {
+      "title": "創紀錄！特斯拉上海超級工廠2026年產量突破百萬輛 每30多秒下線1輛",
+      "link": "https://news.cnyes.com/news/id/6709812",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "上海超級工廠2026年第100萬輛整車下線，首度單一自然年產量破百萬，364天達標 該廠零件本土化率98%，今年前11月交付近90萬輛、年增18.83%",
+      "time": "2026-12-31T07:34:57+08:00"
+    },
+    {
+      "title": "MoneyDJ新聞 2026-12-31 07:30:03 黃文章 發佈 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3czMlNwbkdaYTVXWWNUZkRTbTNuazJPUWcyMG5zYTdzb0tMZjBoR2JHZjNHMzJtU2VDVlVLQ3EyZ2I0cFNCNnVhdlRHMnFRYzEwMmlrRFVyVXVJcl9UQ3pZbUE4YWtrTHpZd0VTc1dOVGloWUM5S3JrT2tLaEtIZFN6S2dPWVJ2bzlYYkVKWVdEX0U?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "MoneyDJ新聞 2026-12-31 07:30:03 黃文章 發佈 MoneyDJ理財網",
+      "time": "2026-12-31T07:33:53+08:00"
+    },
+    {
+      "title": "星巴克不只賣咖啡了？明年試賣披薩小點心 搶下午110億美元嘴饞市場",
+      "link": "https://news.cnyes.com/news/id/6709779",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "星巴克2027會計年度將試賣披薩風味小點心、烘焙品與升級版早餐三明治，最快2027年1月部分門市開跑 公司鎖定上午11時後約110億美元美國銷售，要靠下午小點心帶動客單價與同店成長",
+      "time": "2026-12-31T07:30:06+08:00"
+    },
+    {
+      "title": "炸完古巴再炸伊朗？川普3天兩度召集國安高層 傳最快數日內動手",
+      "link": "https://news.cnyes.com/news/id/6709806",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "川普週三再召國安高層於海湖莊園，商討對伊朗重啟大規模軍事行動，目標是迫使德黑蘭重返談判桌，尚未定案。 美方近來加大對伊朗經濟施壓；民主黨下週將掌控國會，川普若再動武恐遭嚴格審視與調查。",
+      "time": "2026-12-31T07:23:19+08:00"
+    },
+    {
       "title": "美股2026年沒跌反而變便宜！但投資人先別太樂觀",
       "link": "https://news.cnyes.com/news/id/6709764",
       "source": "鉅亨網·頭條",
       "category": "媒體新聞",
       "summary": "標普500預估本益比自25.5倍降至20.1倍；LSEG顯示未來12個月EPS較2026年初高37%，但總報酬僅漲8.2%。 Hulbert估值指標平均預測標普500未來10年年化通膨調整後總報酬為-1.1%，但短期仍可能續漲。",
       "time": "2026-12-31T07:20:04+08:00"
+    },
+    {
+      "title": "MoneyDJ新聞 2026-12-31 07:01:59 李彥瑾 發佈 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXlweV9FYkdUaDZYUUdjQ0x6TThzbHFab294eGRkVFpEXzN0VDVCNXluTVNzS0I5T0pZXzMwNEdoTEVWeDYxd1Qtd3RIUEJrWHl0TTRJWGdpUlh5Vm1jMWEzejFVcGlxUjNNZUItdVBoLVlZSEl5TmNFbjd1QTZzRWprSHJ5d1piT29Qbzl3TUFucms?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "MoneyDJ新聞 2026-12-31 07:01:59 李彥瑾 發佈 MoneyDJ理財網",
+      "time": "2026-12-31T07:18:25+08:00"
     },
     {
       "title": "蘋果也吞了！傳同意三星行動DRAM漲價30% 明年Q1記憶體市況兩極化",
@@ -148,20 +236,44 @@
       "time": "2026-12-31T06:21:38+08:00"
     },
     {
-      "title": "《油價》庫存意外增長 NYMEX原油下跌3.3% - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcjZLLVlDdV9zbjZxR2E0blFiLUloeUoxV1BqYzBDOVkyUHVUR3ZIa1BvT0Q4WTF0bEZ3VFdxdnlTbklJSk5mNkhOY3VfbjRhME02dVNGdkh0NzZMRi1hWVNOQ0Q5ME9TeDlqcmVIaDViYk56NkVHd2UyWmwtSl9xUUN3ZURvQy1fc21SLWZUOVo?oc=5",
+      "title": "MoneyDJ新聞 2026-12-31 06:14:09 黃文章 發佈 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3hBRlVwbDRBUUhKbDlKUW53RUlUY0xGR0lsODR0ZHIySVBKM21POVR6YnU5LU5mU09wTXdYNzZRYjVEdk5DX0hhNnlwSi1uM2g2a1A5QlBLSk1uV0xfSU1pVjJ3dERWREtUejl4eTh6M3laa2YzMHdkUnR1bTUzOUoxWkRia0pFSVVMZU1wbEo5YXc?oc=5",
       "source": "MoneyDJ",
       "category": "媒體新聞",
-      "summary": "《油價》庫存意外增長 NYMEX原油下跌3.3% MoneyDJ理財網",
-      "time": "2026-12-31T06:18:00+08:00"
+      "summary": "MoneyDJ新聞 2026-12-31 06:14:09 黃文章 發佈 MoneyDJ理財網",
+      "time": "2026-12-31T06:17:35+08:00"
     },
     {
-      "title": "《貴金屬》美元指數上漲 COMEX黃金下跌0.9% - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQm1qNkZSanNKelZ3ZEo0UVF6ZmEtUHRyUDVjekd1bmsyNk1tUXJ2ei1jRmVtUGtpdlhpY2hOVGlMZ1puMUhjc3ZlaFFLN3V0ZkpQZkZ6SUx3dG9POW1fSGpKMEhWOTBsbnRnbTMtcEpvaDI0RF9pU2NUM1F1UTQ1WlRnTGRsVTVHd2huTVlHMjE?oc=5",
+      "title": "MoneyDJ新聞 2026-12-31 06:14:15 黃文章 發佈 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa2FqOC1KUDN0WkZVLUFvOGpYNTBJYjlFZ3RaNkxBeWloQW1wRGtEOUpMR240enVRZEJjQjlITEtyRXdDaGNORG51NllQRXk4VkNORGpBWDZNeVotZTYwUTVoWWk5anhGX2JWQ1lSdnVIZWxISTR6ODd4OG9WRXZ4SmRvZXFCSzl5SUEzNk5CbFhPSUE?oc=5",
       "source": "MoneyDJ",
       "category": "媒體新聞",
-      "summary": "《貴金屬》美元指數上漲 COMEX黃金下跌0.9% MoneyDJ理財網",
-      "time": "2026-12-31T06:17:00+08:00"
+      "summary": "MoneyDJ新聞 2026-12-31 06:14:15 黃文章 發佈 MoneyDJ理財網",
+      "time": "2026-12-31T06:17:10+08:00"
+    },
+    {
+      "title": "MoneyDJ新聞 2026-12-31 06:14:23 黃文章 發佈 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkRqZXdTWFR2cTZEOWdSOENEcFFrN24yRHBkVVFWQzhGXzh5MjNqb04ycENfdDF4V2ZBdUdhY3ctR3k3WWFTMHNoX3NfdFJQVlBMUlZ4SmxQRkVvWkpTazR3b1U3WnVSMGFKUWxOVnhxaUJfaXNEbW1oR0JNc3ZLeHFLR09PTS1pZmwxOEh1bjhIbXM?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "MoneyDJ新聞 2026-12-31 06:14:23 黃文章 發佈 MoneyDJ理財網",
+      "time": "2026-12-31T06:16:51+08:00"
+    },
+    {
+      "title": "MoneyDJ新聞 2026-12-31 06:14:29 黃文章 發佈 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZWNMTTlIVnlLLUZqTUVLb3FFT0txWlYzNUczcDQwRjJEREtGQlg5U2dzNXBwdVdFVTRfeURHZDVFOW9zMlBBVXhsMG42eS05VTdnTHl3ZVNpLWQzRDFKSy1aTlJ2RU50ZVEtRWpOOURRUGx6ZlJUb29mcFpwdGNoY3FnUlc0LXZRMFhBSmgxdFFvVDg?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "MoneyDJ新聞 2026-12-31 06:14:29 黃文章 發佈 MoneyDJ理財網",
+      "time": "2026-12-31T06:16:11+08:00"
+    },
+    {
+      "title": "《日韓股》年終封關休市 全年均漲逾兩成 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQVBiRXdPQ25XaXMyRWd1VElwNHY3eEpxdFU4MkNac0xzRy1pQTRNa1huMm9ST0RYLWhhS1BHbWlmOVdTRlRHWFpfVW9JVmJfRUdtTHNXVEJka2l3cGVIdkxwbElkOGdIb2F4WUxHQnZBQ21uWUkzSy1mU0JIeFh4MHNKck5mVEdhWFBQc1hLd3JiUQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "《日韓股》年終封關休市 全年均漲逾兩成 - 頭條新聞 - 新聞 MoneyDJ理財網",
+      "time": "2026-12-31T06:13:00+08:00"
     },
     {
       "title": "美光2天收2記警鐘！長鑫存儲脫黑名單、SK海力士狂買設備 半年跌近4成還沒完？",
@@ -292,6 +404,14 @@
       "time": "2026-12-31T03:02:00+08:00"
     },
     {
+      "title": "《強勢美股特報》TENB,ATEN,MPT,CXM等6檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTJxYk1FdjA1Sk45M3JyazJVajZyc21zR2RublFLNDhtSXU5N2tsRFNwWU9JUk1BOHdrQXJKaHZNMnZlTGpJa0tQS2N2NUlvMWt3eVRUenN3S21sOEVYWjVTZzM3THJYemcwWVUwUFItT0VjT3FLY3RwTUpaQ3k4UTE1dVhWWmhSRGlhaHZPRUNDZw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "《強勢美股特報》TENB,ATEN,MPT,CXM等6檔 - 頭條新聞 - 新聞 MoneyDJ理財網",
+      "time": "2026-12-31T02:38:00+08:00"
+    },
+    {
       "title": "AI熱潮推升大馬經濟 檳城、柔佛、雪州各有布局 - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbDR5aDRGNFpXNGlJZmZocUpjVTRXM201d3AxQmdsQjRzODFZc0NmUzdNT0x4Ml9YUk1aMDVNWWdta24zd1RCanI2aUtjUnR5c3JwbHp0OFdGOGFkYllJczNSTjdiZ1VYT19WRjgtMF82ZlNiY29nelFReE5VWXUtYXgtUDFqQks0MWNtQzJn?oc=5",
       "source": "DigiTimes",
@@ -314,14 +434,6 @@
       "category": "媒體新聞",
       "summary": "川普與普丁通話後，克宮稱俄烏可能明年1月在阿布達比再談和平，雙方並同意再交換1,000名戰俘 俄烏周三各釋放350名戰俘，總數將達3,404人；但停火前俄軍仍以匕首與北韓飛彈空襲烏克蘭，致多地停電",
       "time": "2026-12-31T01:51:33+08:00"
-    },
-    {
-      "title": "中國機器人出口管制29日正式生效 關鍵關節及軟體技術也納管 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0Z6YjJYUkxHb1JBQURqVTc2SENjdDdhcnF2R3FleEdJbG1FVW5FeGhxejVBaTMxc2d6UmZ0SG1EQThESnhGWkdhRkNDWnRCeUVlN19oa1VSamMyc005RTVYWm9PTGhRSHUxRk43VmtZWGxVcTNmY05aNzZyU3FmaTNjT25XSUlGYUJWOUd3?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "中國機器人出口管制29日正式生效 關鍵關節及軟體技術也納管 DIGITIMES",
-      "time": "2026-12-31T01:24:30+08:00"
     },
     {
       "title": "《跌勢美股特報》RKT,VST,ECHO,FIS等5檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
@@ -356,60 +468,12 @@
       "time": "2026-12-31T00:24:26+08:00"
     },
     {
-      "title": "馬斯克踢鐵板！SpaceX遭爆偷偷用Claude訓練Grok 特斯拉也遭停權",
-      "link": "https://news.cnyes.com/news/id/6709668",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "SpaceX工程師遭爆用Anthropic模型訓練Grok，Anthropic發現後停用SpaceX與特斯拉的模型權限，並終止數百人相關專案。 雙方雖為AI競爭對手，仍有算力合作；Anthropic與SpaceX.AI合約期限至2029年，總額最高1,205億美元。",
-      "time": "2026-12-31T00:22:54+08:00"
-    },
-    {
       "title": "議題精選：Tech Forum科技大勢2027 - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeG1ETXc2MUVsVU9uajRFNkVEeWJ0VW16ZjJjNm40bW1uQ0xjZzhvR3ZDeHNmWGozb0VlaTdUYlNlZ2ZNcC1zYTJ1RGRpd2pUNExneXlMTTZkdWtnNW5mdUZHQVNORktUQzRKZlhZRFlCX3ZaQzRlUUdEX1pWSXNpVDFsX2xuczRUbEI4WVdn?oc=5",
       "source": "DigiTimes",
       "category": "媒體新聞",
       "summary": "議題精選：Tech Forum科技大勢2027 DIGITIMES",
       "time": "2026-12-31T00:21:53+08:00"
-    },
-    {
-      "title": "「我知道這很黑暗」！微軟AI執行長發長文 2027年15大預言說了什麼？",
-      "link": "https://news.cnyes.com/news/id/6709517",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "微軟AI執行長蘇萊曼預測，明年8月前AI可完成多數白領電腦任務。 前三大AI實驗室年度運作成本估達300億至400億美元，人形機器人出貨逾10萬台。 他警告，明年恐發生重大AI失控事件，一場災難可能迫使各國協議暫停發展。",
-      "time": "2026-12-31T00:01:15+08:00"
-    },
-    {
-      "title": "中國外送燒錢大戰要停了？北京祭10條新規 阿里、美團、京東全表態",
-      "link": "https://news.cnyes.com/news/id/6709556",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "中國市場監管總局祭《外賣平台補貼行為規範十條》，禁長期大額補貼、演算法逼商家參戰，補貼規則須提前7天公開。 北京、上海監管部門因不合理限制各罰美團與淘寶閃購200萬元，三大外送平台承諾改善並抵制過度競爭。",
-      "time": "2026-12-31T00:00:12+08:00"
-    },
-    {
-      "title": "AI掀新版「千禧蟲」危機？全球銀行恐砸250億美元升級加密系統",
-      "link": "https://news.cnyes.com/news/id/6709475",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "AI模型發現現有加密技術弱點，企業搶升級，資安服務需求暴增。 全球僅38%組織積極準備，歐洲銀行僅8%有具體執行計畫。 BCG估全球銀行業加速升級需250億美元，企業拖延成本恐倍增。",
-      "time": "2026-12-30T23:28:38+08:00"
-    },
-    {
-      "title": "川普通話普丁後喊：我強烈感覺他想結束戰爭！俄烏將交換1404名戰俘",
-      "link": "https://news.cnyes.com/news/id/6709589",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "川普稱已與普丁通話，俄烏將在新年前完成1,404名戰俘交換，周四進行最後階段。 換俘為2022年入侵以來最大規模，俄軍卻在跨年停火前夕再度空襲烏能源、供暖及供水設施。",
-      "time": "2026-12-30T23:00:04+08:00"
-    },
-    {
-      "title": "〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed",
-      "link": "https://news.cnyes.com/news/id/6709436",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "AI概念股回神帶動美股開高，市場靜待Fed 12月會議紀要，交易員押注明年1月升息1碼機率近90%。 美國晶片出口管制、地緣緊張與殖利率攀升壓抑年底行情，韓股恐創26年來最大單季跌幅。",
-      "time": "2026-12-30T22:38:00+08:00"
     },
     {
       "title": "台海若開戰 全球市場會怎樣？分析師示警：美GDP恐減6.6% 還不只科技股遭殃",
@@ -516,14 +580,6 @@
       "time": "2026-12-30T18:11:25+08:00"
     },
     {
-      "title": "議題精選：MATCH衝擊釀大洗牌 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaERIaGQ0UHJIRkpkSW5XOVBYTU5ncXBueEEtQ1hmZmNSRDFVOGVTaUU4Q2lkT2RtajhlTHBXUDBqYVVsZlJUWUE5bFNfZDF1R0Nab3JUN05KSHV5SEdNYWJMa1FOX2d0eUhBSnJRVWU2RWpOekVxblRzVXdfVGNhQXpmWVV0UEJGclEzU0t2VQ?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：MATCH衝擊釀大洗牌 DIGITIMES",
-      "time": "2026-12-30T18:07:18+08:00"
-    },
-    {
       "title": "〈台幣〉一度升破33元關卡 收貶2.5分至33.05元",
       "link": "https://news.cnyes.com/news/id/6709294",
       "source": "鉅亨網·台股",
@@ -594,6 +650,14 @@
       "category": "媒體新聞",
       "summary": "泰谷成功開發CWLD高功率長波長雷射二極體晶粒，已進入試產，主力70mW產品對應800G光轉換器，預計2027年第二季量產。 公司透過5億元可轉債購設備、增資案改善每股淨值，並調整產品組合；前三季半導體營收占35%至38%。",
       "time": "2026-12-30T16:49:14+08:00"
+    },
+    {
+      "title": "議題精選：MATCH衝擊釀大洗牌 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3NQS1c1dmFlNHFtZ2ludmZPRTRXRDREeEdsUU5GV3FFeVljR0ZpX0FsNVBMRU1USlgyRlZDaGctR0k0UmJoUE82dThIMms5T3NOMHdxT3NXVU5NTTVjZEpXX2g1dUlpRGtZUmV2cXhKaVBsQTRiSjFmMTFlQVVJckQ5TDExcWJ3Y1BYSjR1Yw?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：MATCH衝擊釀大洗牌 DIGITIMES",
+      "time": "2026-12-30T16:43:26+08:00"
     },
     {
       "title": "LINE Pay Money上線一年用戶衝破500萬 首季推乘車碼最高50%回饋",
@@ -684,60 +748,12 @@
       "time": "2026-12-30T15:43:51+08:00"
     },
     {
-      "title": "集邦：MLCC合約價下季定價分歧 消費規現貨價現警訊 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDQwWTZvR09KRXpOMFByaXhZQW1MVFNPVjZOaXNQTkIxanRxbmhRTndDSVR3c1BQSk8wWHFEaklsbExmR3g3RUFHbUs2OHlOaGpuRVFWQWFVaHdWd1NmNXhmYzZyZk5QYlNvTnpFOG9Pbi1aVUt2NktFWUhpdHYzd2cyeXRKeTF6MUFlcjFQenhDQQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "集邦：MLCC合約價下季定價分歧 消費規現貨價現警訊 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-30T15:34:00+08:00"
-    },
-    {
       "title": "《美股主題週報》智慧化農業—DE、AGCO、LNN - 頭條新聞 - 新聞 - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2NKUGkwSGVuMHRDcWlUTndxZVg1bFhnMi1jX0tpdVJFa2szSGtpYzJGQTRNY1hDMTI3akYtZjRzbVZ5NnpRMnRjb3JjQWxzUFhubEVkUVJXWHpkMUhIc1puMURvWWpRcGhJX2NhOFdMNTZOeHpJT0JiRkI3Ukl6NDlGRmQzdGV1RUE4Z1FFMjA3UQ?oc=5",
       "source": "MoneyDJ",
       "category": "媒體新聞",
       "summary": "《美股主題週報》智慧化農業—DE、AGCO、LNN - 頭條新聞 - 新聞 MoneyDJ理財網",
       "time": "2026-12-30T15:26:00+08:00"
-    },
-    {
-      "title": "瀾起科技量產兩款PMIC，拓記憶體模組配套晶片布局 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX1JPeDIwLUZhajZlVWdYaWJreXZ3X1hMdnZQamhOWklUTFBIUlVuOHZJNmEtR1VfZjZ0dGNsYWVRUnJ0Nlh3NWJPNklsWlZZOW04OFRiZHZUVmVjejRHRmVjWWtOdzZKaXp1Z244ZEtFbHp6TUd1ZDJ5ZVBkVFR6blM0aXNfMWtnYTZ1VzJKcDF0QQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "瀾起科技量產兩款PMIC，拓記憶體模組配套晶片布局 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-30T15:07:00+08:00"
-    },
-    {
-      "title": "《美股主題週報》軟體定義自駕—TSLA、RIVN、NXPI - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQU9pLXRoZXpHMDVUb1ZYRVVFV1U0dE0zRGk0WXg4a3lHcGNEZkxKakJ1TU5WclhGVUtIZHlMdlRVSENyX3lsakxOd1czaEtvMWpjNV9xOWV3NGV3ZVBIMmFlSG82ZHpyWkloSXdvdWpFYnVqbUZqM2NTTHdhSi11bGpXUm9uLVplbGlUZHJTQXJfdw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "《美股主題週報》軟體定義自駕—TSLA、RIVN、NXPI - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-30T15:06:00+08:00"
-    },
-    {
-      "title": "凌霄航太獲優式資本增資5億，冀加速跨載具自主協作 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNUp1andWYlVDU0pDcm1FLUxNVnl3WS1CRFV1MzRqZmNlRzdEYmJnRVZkS1cxVFN0RXBodnNmX2ZaWndpTUlUbUhBLVhnUE5mc0ZMcGhMTllkeTZpanlLejctV0M3VHU1eENHeUxEM2NmN0czT013R0tjRDJmRG9HcWhQU3hpR0d4S3luSWVPQ0U0dw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "凌霄航太獲優式資本增資5億，冀加速跨載具自主協作 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-30T14:58:00+08:00"
-    },
-    {
-      "title": "凌巨明年醫療產品放量，惟車載動能放緩 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMTVHZ3hmSnVIQURlbDJaaUlIdm9veEJ3WV9oY0xpRW41TlJXRS1naVRnWGVwQ2VIOWpaajczSmlaanhFZmRzdmZTa1M3aFp2QWU2T0lfRGJfTXVRWWM3dVNYN2JiVUFtX01vSmktemtXRHNfUmRrcVRLeGtHOWZyVkhnOWZta0Zzb1NpclpwWm84QQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "凌巨明年醫療產品放量，惟車載動能放緩 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-30T14:57:00+08:00"
-    },
-    {
-      "title": "南茂完成240億元聯貸，支應產能擴充需求 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGxXV19GYmFHLVg1VFBoZ3hxblo0UXl4MnNkRk5Wa3lidnRzalFnZjRGaVVXNEd2S1dCUkdnNzdnaFh0dnZ5RC1ENzZFZm5XTmlsZ3lUdnBhRHdWN3d3dFBCM2ZFd1BtbW40Si16RHpWSno3UV9HSDk5VmlEMk11XzFEanYxVUhvMjlFZkVmQV9wdw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "南茂完成240億元聯貸，支應產能擴充需求 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-30T14:56:00+08:00"
     },
     {
       "title": "臺灣期貨交易所於115年12月31日調高中磊期貨(RBF)保證金適用比例為現行所屬級距適用比例之1.5倍。",
@@ -804,14 +820,6 @@
       "time": "2026-12-30T14:25:34+08:00"
     },
     {
-      "title": "《美股主題週報》低軌衛星通訊群—ASTS、VSAT、RKLB - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMTV5anRCV1liWHE2aFdwLVFLZXJ3MjFvUE9DVGJ0YXNqYXFnWWVrX2o1TjhMQVlwaXNWZmwzOURZalJNYnotLS1VajBOS0FkMHdKTTE4RnM2c0hiMVNqQXJ5ejdCYjdYWUh1N3g0ejJaOGt6cTROMWJPNXdJLUNaSDhfd3V4Z2JYaV9GYi12Z19IZw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "《美股主題週報》低軌衛星通訊群—ASTS、VSAT、RKLB - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-30T14:24:00+08:00"
-    },
-    {
       "title": "2890 永豐金｜永豐金控代子公司永豐證券投資顧問 股份有限公司公告會計主管異動",
       "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
       "source": "證交所·重大訊息",
@@ -858,14 +866,6 @@
       "category": "媒體新聞",
       "summary": "台股重挫卻催出5億口期貨！謝金河點名必追夜盤，期交所董座拆解外資空單迷思 Yahoo新聞",
       "time": "2026-12-30T14:00:01+08:00"
-    },
-    {
-      "title": "美價值股大勝成長股 明年難重演？癥結在編製法 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTlNYVJpbDY3V3pqdWx2SDVkNHpjalFMc28xRFlzNjJ4VDgxdTB3dFd2b2ZBOU9naURuYk0wR1VOaHFYZHZ5OUFDVVNBWVYyNXhfWFZNejBIOGNISXVObXJFTUVMRFpUNmIzRm5yU05HamdYVHBTN1FKZm81T2lRQXh2OXFhdm53c0JmNHZBVVNfUQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "美價值股大勝成長股 明年難重演？癥結在編製法 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-30T13:59:00+08:00"
     },
     {
       "title": "12月30日期交所日盤行情 - 經濟日報",
