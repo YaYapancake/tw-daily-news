@@ -1,36 +1,40 @@
 {
   "schema_version": 2,
   "generated_at": "2026-12-30T19:12:44.981443+08:00",
-  "attempted_at": "2026-12-30T19:12:44.981443+08:00",
+  "attempted_at": "2026-12-31T19:13:53.410507+08:00",
   "data_date": "2026-12-29",
-  "expected_date": "2026-12-30",
+  "expected_date": "2026-12-31",
   "market_phase": "after_close",
   "currency": "stale",
-  "status": "stale",
+  "status": "fallback",
   "fresh": false,
-  "retained_previous": false,
-  "reason": null,
-  "partial": false,
-  "failed_optional": [],
+  "retained_previous": true,
+  "reason": "invalid_close",
+  "partial": true,
+  "failed_optional": [
+    "nav"
+  ],
   "missing_sources": [],
   "sources": {
     "stock": {
-      "ok": true,
-      "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
+      "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
+      "ok": true
     },
     "nav": {
-      "ok": true,
-      "url": "https://mis.twse.com.tw/stock/data/all_etf.txt"
+      "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
+      "ok": false,
+      "reason": "invalid_response",
+      "error": "empty or invalid list"
     },
     "dividend": {
-      "ok": true,
-      "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL"
+      "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL",
+      "ok": true
     }
   },
   "received_dates": {
-    "2026-12-29": 256
+    "2026-12-30": 258
   },
-  "received_count": 256,
+  "received_count": 258,
   "previous_error": null,
   "rows": [
     {
