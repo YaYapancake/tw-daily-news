@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T19:13:53.410507+08:00",
-  "attempted_at": "2026-12-31T19:13:53.410507+08:00",
-  "data_date": "2026-12-31",
+  "generated_at": "2027-01-01T19:14:34.184341+08:00",
+  "attempted_at": "2027-01-01T19:14:34.184341+08:00",
+  "data_date": "2027-01-01",
   "expected_date": "2026-12-31",
-  "market_phase": "after_close",
-  "currency": "current",
-  "status": "current",
-  "fresh": true,
+  "market_phase": "closed",
+  "currency": "closed",
+  "status": "closed",
+  "fresh": false,
   "retained_previous": false,
   "reason": null,
   "partial": false,
@@ -20,13 +20,13 @@
     }
   },
   "received_dates": {
-    "2026-12-31": 414
+    "2027-01-01": 414
   },
   "received_count": 414,
   "previous_error": null,
   "rows": [
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "00009815",
       "IssuerName": "史坦賽薾",
       "BondCode": "",
@@ -70,7 +70,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "00045988",
       "IssuerName": "雅德材料",
       "BondCode": "",
@@ -114,7 +114,7 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "00045988",
       "IssuerName": "雅德材料",
       "BondCode": "",
@@ -158,7 +158,7 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1101",
       "IssuerName": "台泥",
       "BondCode": "11011",
@@ -202,7 +202,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1256",
       "IssuerName": "鮮活果汁-KY",
       "BondCode": "12561",
@@ -246,7 +246,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1295",
       "IssuerName": "生合",
       "BondCode": "12951",
@@ -290,7 +290,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1316",
       "IssuerName": "上曜",
       "BondCode": "13166",
@@ -334,7 +334,7 @@
       "Trustee": "臺灣新光商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1338",
       "IssuerName": "廣華-KY",
       "BondCode": "13382",
@@ -378,7 +378,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1402",
       "IssuerName": "遠東新",
       "BondCode": "140201",
@@ -422,7 +422,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1402",
       "IssuerName": "遠東新",
       "BondCode": "140202",
@@ -466,7 +466,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1436",
       "IssuerName": "華友聯",
       "BondCode": "14363",
@@ -510,7 +510,7 @@
       "Trustee": "彰化商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1436",
       "IssuerName": "華友聯",
       "BondCode": "14364",
@@ -554,7 +554,7 @@
       "Trustee": "彰化商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1438",
       "IssuerName": "三地開發",
       "BondCode": "14381",
@@ -598,7 +598,7 @@
       "Trustee": "臺灣土地銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1466",
       "IssuerName": "聚隆",
       "BondCode": "14664",
@@ -642,7 +642,7 @@
       "Trustee": "臺灣土地銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1472",
       "IssuerName": "三洋實業",
       "BondCode": "14722",
@@ -686,7 +686,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1472",
       "IssuerName": "三洋實業",
       "BondCode": "14723",
@@ -730,7 +730,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1474",
       "IssuerName": "弘裕",
       "BondCode": "14743",
@@ -774,7 +774,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1514",
       "IssuerName": "亞力",
       "BondCode": "15142",
@@ -818,7 +818,7 @@
       "Trustee": "元大商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1536",
       "IssuerName": "和大",
       "BondCode": "15364",
@@ -862,7 +862,7 @@
       "Trustee": "臺灣土地銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1560",
       "IssuerName": "中砂",
       "BondCode": "15602",
@@ -906,7 +906,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1569",
       "IssuerName": "濱川",
       "BondCode": "15697",
@@ -950,7 +950,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1595",
       "IssuerName": "川寶",
       "BondCode": "15952",
@@ -994,7 +994,7 @@
       "Trustee": "國泰世華銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1598",
       "IssuerName": "岱宇",
       "BondCode": "15984",
@@ -1038,7 +1038,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1609",
       "IssuerName": "大亞",
       "BondCode": "16095",
@@ -1082,7 +1082,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1623",
       "IssuerName": "大東電",
       "BondCode": "16231",
@@ -1126,7 +1126,7 @@
       "Trustee": "台中商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1717",
       "IssuerName": "長興",
       "BondCode": "17172",
@@ -1170,7 +1170,7 @@
       "Trustee": "台新國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1727",
       "IssuerName": "中華化",
       "BondCode": "17272",
@@ -1214,7 +1214,7 @@
       "Trustee": "台中商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1781",
       "IssuerName": "合世",
       "BondCode": "17813",
@@ -1258,7 +1258,7 @@
       "Trustee": "第一商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "1786",
       "IssuerName": "科妍",
       "BondCode": "17863",
@@ -1302,7 +1302,7 @@
       "Trustee": "台新國際商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2034",
       "IssuerName": "允強",
       "BondCode": "20344",
@@ -1346,7 +1346,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2201",
       "IssuerName": "裕隆",
       "BondCode": "22013",
@@ -1390,7 +1390,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2221",
       "IssuerName": "大甲",
       "BondCode": "22211",
@@ -1434,7 +1434,7 @@
       "Trustee": "台新國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2228",
       "IssuerName": "劍麟",
       "BondCode": "22283",
@@ -1478,7 +1478,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2233",
       "IssuerName": "宇隆",
       "BondCode": "22331",
@@ -1522,7 +1522,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2236",
       "IssuerName": "百達-KY",
       "BondCode": "22363",
@@ -1566,7 +1566,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2247",
       "IssuerName": "汎德永業",
       "BondCode": "22471",
@@ -1610,7 +1610,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2247",
       "IssuerName": "汎德永業",
       "BondCode": "22472",
@@ -1654,7 +1654,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2303",
       "IssuerName": "聯電",
       "BondCode": "23031",
@@ -1698,7 +1698,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2303",
       "IssuerName": "聯電",
       "BondCode": "23032",
@@ -1742,7 +1742,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2316",
       "IssuerName": "楠梓電",
       "BondCode": "23161",
@@ -1786,7 +1786,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2329",
       "IssuerName": "華泰",
       "BondCode": "23291",
@@ -1830,7 +1830,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2344",
       "IssuerName": "華邦電",
       "BondCode": "23444",
@@ -1874,7 +1874,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2344",
       "IssuerName": "華邦電",
       "BondCode": "23445",
@@ -1918,51 +1918,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
-      "IssuerCode": "2351",
-      "IssuerName": "順德",
-      "BondCode": "23511",
-      "BondType": "5",
-      "SeriesNumber": "1",
-      "TrancheNumber": "",
-      "IssueDate": "20250617",
-      "MaturityDate": "20280617",
-      "IssueAmount": "1200000000",
-      "OutstandingAmount": "0",
-      "CouponRate": "0.000000",
-      "InterestBasis": "",
-      "CouponFrequency": "0",
-      "PaidFrequency": "0",
-      "BondRatingAgency": "",
-      "BondRating": "",
-      "IssuerRatingAgency": "",
-      "IssuerRating": "",
-      "GuarantorRatingAgency": "",
-      "GuarantorRating": "",
-      "ListingCountry": "1",
-      "PrincipalRepayment": "1",
-      "PrincipalRepaymentDescription": "",
-      "ShortName": "順德一",
-      "ListingDate": "20250617",
-      "TenorYear": "3",
-      "TenorMonth": "0",
-      "ListingStatus": "2",
-      "Guaranteed": "2",
-      "GuaranteeDescription": "",
-      "PutOptionDate": "",
-      "PutOptionPrice": "0.0000",
-      "Underwriter": "815T台新綜合證券",
-      "OutstandingChangeDate": "",
-      "OutstandingChangeDescription": "",
-      "Currency": "1",
-      "OfferingMethod": "7",
-      "Conversion/ExchangePriceAtIssuance": "75.0000",
-      "Conversion/ExchangePeriodStartDate": "20250918",
-      "Conversion/ExchangePeriodEndDate": "20280617",
-      "Trustee": "台新國際商業銀行股份有限公司"
-    },
-    {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2367",
       "IssuerName": "燿華",
       "BondCode": "23673",
@@ -2006,7 +1962,7 @@
       "Trustee": "兆豐國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2374",
       "IssuerName": "佳能",
       "BondCode": "23742",
@@ -2050,7 +2006,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2402",
       "IssuerName": "毅嘉",
       "BondCode": "24023",
@@ -2094,7 +2050,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2427",
       "IssuerName": "三商電",
       "BondCode": "24271",
@@ -2138,7 +2094,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2439",
       "IssuerName": "美律",
       "BondCode": "24394",
@@ -2182,7 +2138,7 @@
       "Trustee": "台北富邦商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2439",
       "IssuerName": "美律",
       "BondCode": "24395",
@@ -2226,7 +2182,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2442",
       "IssuerName": "新美齊",
       "BondCode": "24423",
@@ -2270,7 +2226,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2442",
       "IssuerName": "新美齊",
       "BondCode": "24424",
@@ -2314,7 +2270,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "24433695",
       "IssuerName": "璦司柏電子",
       "BondCode": "",
@@ -2358,7 +2314,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2464",
       "IssuerName": "盟立",
       "BondCode": "24643",
@@ -2402,7 +2358,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2467",
       "IssuerName": "志聖",
       "BondCode": "24672",
@@ -2446,7 +2402,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2467",
       "IssuerName": "志聖",
       "BondCode": "24673",
@@ -2490,7 +2446,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2476",
       "IssuerName": "鉅祥",
       "BondCode": "24762",
@@ -2534,7 +2490,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2486",
       "IssuerName": "一詮",
       "BondCode": "24867",
@@ -2578,7 +2534,7 @@
       "Trustee": "兆豐國際商業銀行信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2492",
       "IssuerName": "華新科",
       "BondCode": "24922",
@@ -2622,7 +2578,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2528",
       "IssuerName": "皇普",
       "BondCode": "25283",
@@ -2666,7 +2622,7 @@
       "Trustee": "臺灣土地銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2528",
       "IssuerName": "皇普",
       "BondCode": "25284",
@@ -2710,7 +2666,7 @@
       "Trustee": "臺灣土地銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2530",
       "IssuerName": "華建",
       "BondCode": "25303",
@@ -2754,7 +2710,7 @@
       "Trustee": "合作金庫商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2530",
       "IssuerName": "華建",
       "BondCode": "25304",
@@ -2798,7 +2754,7 @@
       "Trustee": "合作金庫商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2530",
       "IssuerName": "華建",
       "BondCode": "25305",
@@ -2842,7 +2798,7 @@
       "Trustee": "合作金庫商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2548",
       "IssuerName": "華固",
       "BondCode": "25483",
@@ -2886,7 +2842,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2548",
       "IssuerName": "華固",
       "BondCode": "25484",
@@ -2930,7 +2886,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2641",
       "IssuerName": "正德",
       "BondCode": "26417",
@@ -2974,7 +2930,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2641",
       "IssuerName": "正德",
       "BondCode": "26418",
@@ -3018,7 +2974,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2646",
       "IssuerName": "星宇航空",
       "BondCode": "26461",
@@ -3062,7 +3018,7 @@
       "Trustee": "元大商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2646",
       "IssuerName": "星宇航空",
       "BondCode": "26462",
@@ -3106,7 +3062,7 @@
       "Trustee": "元大商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2727",
       "IssuerName": "王品",
       "BondCode": "27271",
@@ -3150,7 +3106,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2732",
       "IssuerName": "六角",
       "BondCode": "27323",
@@ -3194,7 +3150,7 @@
       "Trustee": "永豐銀行(股)公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2732",
       "IssuerName": "六角",
       "BondCode": "27324",
@@ -3238,7 +3194,7 @@
       "Trustee": "永豐銀行(股)公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2743",
       "IssuerName": "山富",
       "BondCode": "27431",
@@ -3282,7 +3238,7 @@
       "Trustee": "台北富邦商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2745",
       "IssuerName": "五福",
       "BondCode": "27451",
@@ -3326,7 +3282,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2753",
       "IssuerName": "八方雲集",
       "BondCode": "27531",
@@ -3370,7 +3326,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2753",
       "IssuerName": "八方雲集",
       "BondCode": "27532",
@@ -3414,7 +3370,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2756",
       "IssuerName": "聯發國際",
       "BondCode": "27561",
@@ -3458,7 +3414,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2756",
       "IssuerName": "聯發國際",
       "BondCode": "27562",
@@ -3502,7 +3458,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "2911",
       "IssuerName": "麗嬰房",
       "BondCode": "YI31AA",
@@ -3546,7 +3502,7 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3006",
       "IssuerName": "晶豪科",
       "BondCode": "30062",
@@ -3590,7 +3546,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3011",
       "IssuerName": "今皓",
       "BondCode": "30112",
@@ -3634,7 +3590,7 @@
       "Trustee": "臺灣土地銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3013",
       "IssuerName": "晟銘電",
       "BondCode": "30134",
@@ -3678,7 +3634,7 @@
       "Trustee": "第一商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3016",
       "IssuerName": "嘉晶",
       "BondCode": "30165",
@@ -3722,7 +3678,7 @@
       "Trustee": "凱基商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3016",
       "IssuerName": "嘉晶",
       "BondCode": "30166",
@@ -3766,7 +3722,7 @@
       "Trustee": "凱基商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3028",
       "IssuerName": "增你強",
       "BondCode": "30285",
@@ -3810,7 +3766,7 @@
       "Trustee": "台北富邦商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3028",
       "IssuerName": "增你強",
       "BondCode": "30286",
@@ -3854,7 +3810,7 @@
       "Trustee": "台北富邦商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3032",
       "IssuerName": "偉訓",
       "BondCode": "30321",
@@ -3898,7 +3854,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3032",
       "IssuerName": "偉訓",
       "BondCode": "30322",
@@ -3942,7 +3898,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3033",
       "IssuerName": "威健",
       "BondCode": "30336",
@@ -3986,7 +3942,7 @@
       "Trustee": "華南商業銀行(股)公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3033",
       "IssuerName": "威健",
       "BondCode": "30337",
@@ -4030,7 +3986,7 @@
       "Trustee": "華南商業銀行(股)公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3033",
       "IssuerName": "威健",
       "BondCode": "30338",
@@ -4074,7 +4030,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3037",
       "IssuerName": "欣興",
       "BondCode": "30371",
@@ -4118,7 +4074,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3040",
       "IssuerName": "遠見",
       "BondCode": "30401",
@@ -4162,7 +4118,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3045",
       "IssuerName": "台灣大",
       "BondCode": "30454",
@@ -4206,7 +4162,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3045",
       "IssuerName": "台灣大",
       "BondCode": "30455",
@@ -4250,7 +4206,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3081",
       "IssuerName": "聯亞",
       "BondCode": "30811",
@@ -4294,7 +4250,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3081",
       "IssuerName": "聯亞",
       "BondCode": "30812",
@@ -4338,7 +4294,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3095",
       "IssuerName": "及成",
       "BondCode": "30954",
@@ -4382,7 +4338,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3122",
       "IssuerName": "笙泉",
       "BondCode": "31222",
@@ -4426,7 +4382,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3135",
       "IssuerName": "凌航",
       "BondCode": "31352",
@@ -4470,7 +4426,7 @@
       "Trustee": "元大商業銀行股份有限公司營業部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3141",
       "IssuerName": "晶宏",
       "BondCode": "31413",
@@ -4514,7 +4470,7 @@
       "Trustee": "元大商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3141",
       "IssuerName": "晶宏",
       "BondCode": "31414",
@@ -4558,7 +4514,7 @@
       "Trustee": "元大商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3141",
       "IssuerName": "晶宏",
       "BondCode": "31415",
@@ -4602,7 +4558,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3147",
       "IssuerName": "大綜",
       "BondCode": "31471",
@@ -4646,7 +4602,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3149",
       "IssuerName": "正達",
       "BondCode": "31494",
@@ -4690,7 +4646,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3188",
       "IssuerName": "鑫龍騰",
       "BondCode": "31882",
@@ -4734,7 +4690,7 @@
       "Trustee": "台灣土地銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3207",
       "IssuerName": "耀勝",
       "BondCode": "32071",
@@ -4778,7 +4734,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3219",
       "IssuerName": "倚強科",
       "BondCode": "32191",
@@ -4822,7 +4778,7 @@
       "Trustee": "台中商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3257",
       "IssuerName": "虹冠電",
       "BondCode": "32571",
@@ -4832,7 +4788,7 @@
       "IssueDate": "20241101",
       "MaturityDate": "20291101",
       "IssueAmount": "500000000",
-      "OutstandingAmount": "495500000",
+      "OutstandingAmount": "495000000",
       "CouponRate": "0.000000",
       "InterestBasis": "",
       "CouponFrequency": "0",
@@ -4866,7 +4822,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3260",
       "IssuerName": "威剛",
       "BondCode": "32609",
@@ -4910,7 +4866,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3272",
       "IssuerName": "東碩",
       "BondCode": "32723",
@@ -4954,7 +4910,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3284",
       "IssuerName": "太普高",
       "BondCode": "32843",
@@ -4998,7 +4954,7 @@
       "Trustee": "永豐商業銀行信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3289",
       "IssuerName": "宜特",
       "BondCode": "32896",
@@ -5042,7 +4998,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3294",
       "IssuerName": "英濟",
       "BondCode": "32943",
@@ -5086,7 +5042,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3303",
       "IssuerName": "岱稜",
       "BondCode": "33035",
@@ -5130,7 +5086,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3312",
       "IssuerName": "弘憶股",
       "BondCode": "33121",
@@ -5174,7 +5130,7 @@
       "Trustee": "玉山商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3313",
       "IssuerName": "斐成",
       "BondCode": "33133",
@@ -5218,7 +5174,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3322",
       "IssuerName": "建舜電",
       "BondCode": "33225",
@@ -5262,7 +5218,7 @@
       "Trustee": "華南商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3324",
       "IssuerName": "雙鴻",
       "BondCode": "33245",
@@ -5306,7 +5262,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3324",
       "IssuerName": "雙鴻",
       "BondCode": "33246",
@@ -5350,7 +5306,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3324",
       "IssuerName": "雙鴻",
       "BondCode": "33247",
@@ -5394,7 +5350,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3339",
       "IssuerName": "泰谷",
       "BondCode": "33395",
@@ -5438,7 +5394,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3346",
       "IssuerName": "麗清",
       "BondCode": "33466",
@@ -5482,7 +5438,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3362",
       "IssuerName": "先進光",
       "BondCode": "33621",
@@ -5526,7 +5482,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3376",
       "IssuerName": "新日興",
       "BondCode": "33763",
@@ -5570,7 +5526,7 @@
       "Trustee": "上海商業儲蓄銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3390",
       "IssuerName": "旭軟",
       "BondCode": "33902",
@@ -5614,7 +5570,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3416",
       "IssuerName": "融程電",
       "BondCode": "34163",
@@ -5658,7 +5614,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3479",
       "IssuerName": "安勤",
       "BondCode": "34793",
@@ -5702,7 +5658,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3483",
       "IssuerName": "力致",
       "BondCode": "34834",
@@ -5746,7 +5702,7 @@
       "Trustee": "凱基商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3484",
       "IssuerName": "崧騰",
       "BondCode": "34843",
@@ -5790,7 +5746,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3491",
       "IssuerName": "昇達科",
       "BondCode": "34913",
@@ -5834,7 +5790,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3512",
       "IssuerName": "皇龍",
       "BondCode": "35122",
@@ -5878,7 +5834,7 @@
       "Trustee": "臺灣銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3516",
       "IssuerName": "亞帝歐",
       "BondCode": "35161",
@@ -5922,7 +5878,7 @@
       "Trustee": "中國信託商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3518",
       "IssuerName": "柏騰",
       "BondCode": "35181",
@@ -5966,7 +5922,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3526",
       "IssuerName": "凡甲",
       "BondCode": "35265",
@@ -6010,7 +5966,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3526",
       "IssuerName": "凡甲",
       "BondCode": "35266",
@@ -6054,7 +6010,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3526",
       "IssuerName": "凡甲",
       "BondCode": "35267",
@@ -6098,7 +6054,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3543",
       "IssuerName": "州巧",
       "BondCode": "35431",
@@ -6142,7 +6098,7 @@
       "Trustee": "玉山商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3548",
       "IssuerName": "兆利",
       "BondCode": "35482",
@@ -6186,7 +6142,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3548",
       "IssuerName": "兆利",
       "BondCode": "35483",
@@ -6230,7 +6186,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3551",
       "IssuerName": "世禾",
       "BondCode": "35513",
@@ -6274,7 +6230,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3564",
       "IssuerName": "其陽",
       "BondCode": "35642",
@@ -6318,7 +6274,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3583",
       "IssuerName": "辛耘",
       "BondCode": "35833",
@@ -6362,7 +6318,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3583",
       "IssuerName": "辛耘",
       "BondCode": "35834",
@@ -6406,7 +6362,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3587",
       "IssuerName": "閎康",
       "BondCode": "35872",
@@ -6450,7 +6406,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3591",
       "IssuerName": "艾笛森",
       "BondCode": "35914",
@@ -6494,7 +6450,7 @@
       "Trustee": "台北富邦銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3597",
       "IssuerName": "映興",
       "BondCode": "35972",
@@ -6538,7 +6494,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3605",
       "IssuerName": "宏致",
       "BondCode": "36053",
@@ -6582,7 +6538,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3605",
       "IssuerName": "宏致",
       "BondCode": "36054",
@@ -6626,7 +6582,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3617",
       "IssuerName": "碩天",
       "BondCode": "36173",
@@ -6670,7 +6626,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3680",
       "IssuerName": "家登",
       "BondCode": "36805",
@@ -6714,7 +6670,7 @@
       "Trustee": "彰化商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3680",
       "IssuerName": "家登",
       "BondCode": "36806",
@@ -6758,7 +6714,7 @@
       "Trustee": "彰化商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3684",
       "IssuerName": "榮昌",
       "BondCode": "36841",
@@ -6802,7 +6758,7 @@
       "Trustee": "臺灣土地銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3687",
       "IssuerName": "歐買尬",
       "BondCode": "36872",
@@ -6846,7 +6802,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3687",
       "IssuerName": "歐買尬",
       "BondCode": "36873",
@@ -6890,7 +6846,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3691",
       "IssuerName": "碩禾",
       "BondCode": "36913",
@@ -6934,7 +6890,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3702",
       "IssuerName": "大聯大",
       "BondCode": "37024",
@@ -6978,7 +6934,7 @@
       "Trustee": "兆豐國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3707",
       "IssuerName": "漢磊",
       "BondCode": "37075",
@@ -7022,7 +6978,7 @@
       "Trustee": "凱基商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3715",
       "IssuerName": "定穎投控",
       "BondCode": "37151",
@@ -7066,7 +7022,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "3715",
       "IssuerName": "定穎投控",
       "BondCode": "37152",
@@ -7110,7 +7066,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4113",
       "IssuerName": "聯上",
       "BondCode": "41135",
@@ -7154,7 +7110,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4113",
       "IssuerName": "聯上",
       "BondCode": "41136",
@@ -7198,7 +7154,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4123",
       "IssuerName": "晟德",
       "BondCode": "41236",
@@ -7242,7 +7198,7 @@
       "Trustee": "臺灣新光商業銀行(股)公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4123",
       "IssuerName": "晟德",
       "BondCode": "41237",
@@ -7286,7 +7242,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4123",
       "IssuerName": "晟德",
       "BondCode": "41238",
@@ -7330,7 +7286,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4123",
       "IssuerName": "晟德",
       "BondCode": "41239",
@@ -7374,7 +7330,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4129",
       "IssuerName": "聯合",
       "BondCode": "41295",
@@ -7418,7 +7374,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4137",
       "IssuerName": "麗豐-KY",
       "BondCode": "41372",
@@ -7462,7 +7418,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4164",
       "IssuerName": "承業醫",
       "BondCode": "41645",
@@ -7506,7 +7462,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4168",
       "IssuerName": "醣聯",
       "BondCode": "41684",
@@ -7550,7 +7506,7 @@
       "Trustee": "上海商業儲蓄銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4190",
       "IssuerName": "佐登-KY",
       "BondCode": "41903",
@@ -7594,7 +7550,7 @@
       "Trustee": "台新國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4190",
       "IssuerName": "佐登-KY",
       "BondCode": "41904",
@@ -7638,7 +7594,7 @@
       "Trustee": "台新國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4198",
       "IssuerName": "欣大健康",
       "BondCode": "41981",
@@ -7682,7 +7638,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "42969579",
       "IssuerName": "波克夏科技",
       "BondCode": "無",
@@ -7726,7 +7682,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4414",
       "IssuerName": "如興",
       "BondCode": "YB48AA",
@@ -7770,7 +7726,7 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4416",
       "IssuerName": "三圓",
       "BondCode": "44163",
@@ -7814,7 +7770,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4438",
       "IssuerName": "廣越",
       "BondCode": "44383",
@@ -7858,7 +7814,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4439",
       "IssuerName": "冠星-KY",
       "BondCode": "44391",
@@ -7902,7 +7858,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4442",
       "IssuerName": "竣邦-KY",
       "BondCode": "44421",
@@ -7946,7 +7902,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4503",
       "IssuerName": "金雨",
       "BondCode": "45031",
@@ -7990,7 +7946,7 @@
       "Trustee": "元大商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4510",
       "IssuerName": "高鋒",
       "BondCode": "45102",
@@ -8034,7 +7990,7 @@
       "Trustee": "臺灣土地銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "45148400",
       "IssuerName": "超極生技",
       "BondCode": "",
@@ -8078,7 +8034,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4540",
       "IssuerName": "全球傳動",
       "BondCode": "45403",
@@ -8122,7 +8078,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4541",
       "IssuerName": "晟田",
       "BondCode": "45415",
@@ -8166,7 +8122,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4541",
       "IssuerName": "晟田",
       "BondCode": "45416",
@@ -8210,7 +8166,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4549",
       "IssuerName": "桓達",
       "BondCode": "45491",
@@ -8254,7 +8210,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4555",
       "IssuerName": "氣立",
       "BondCode": "45554",
@@ -8298,7 +8254,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4556",
       "IssuerName": "旭然",
       "BondCode": "45563",
@@ -8342,7 +8298,7 @@
       "Trustee": "合作金庫商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4558",
       "IssuerName": "寶緯",
       "BondCode": "45581",
@@ -8386,7 +8342,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4569",
       "IssuerName": "六方科-KY",
       "BondCode": "45691",
@@ -8430,7 +8386,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4572",
       "IssuerName": "駐龍",
       "BondCode": "45721",
@@ -8474,7 +8430,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4581",
       "IssuerName": "光隆精密-KY",
       "BondCode": "45811",
@@ -8518,7 +8474,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4714",
       "IssuerName": "永捷",
       "BondCode": "47148",
@@ -8562,7 +8518,7 @@
       "Trustee": "臺灣新光商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4722",
       "IssuerName": "國精化",
       "BondCode": "47223",
@@ -8606,7 +8562,7 @@
       "Trustee": "合作金庫商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4722",
       "IssuerName": "國精化",
       "BondCode": "47224",
@@ -8650,7 +8606,7 @@
       "Trustee": "合作金庫商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4739",
       "IssuerName": "康普",
       "BondCode": "47394",
@@ -8694,7 +8650,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4749",
       "IssuerName": "新應材",
       "BondCode": "47491",
@@ -8738,7 +8694,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4760",
       "IssuerName": "勤凱科技",
       "BondCode": "47602",
@@ -8782,7 +8738,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4764",
       "IssuerName": "雙鍵",
       "BondCode": "47642",
@@ -8826,7 +8782,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4772",
       "IssuerName": "台特化",
       "BondCode": "47721",
@@ -8870,7 +8826,7 @@
       "Trustee": "元大商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4906",
       "IssuerName": "正文",
       "BondCode": "49067",
@@ -8914,7 +8870,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4916",
       "IssuerName": "事欣科",
       "BondCode": "49166",
@@ -8958,7 +8914,7 @@
       "Trustee": "台中商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4923",
       "IssuerName": "力士",
       "BondCode": "49231",
@@ -9002,7 +8958,7 @@
       "Trustee": "彰化銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4931",
       "IssuerName": "新盛力",
       "BondCode": "49311",
@@ -9046,7 +9002,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4967",
       "IssuerName": "十銓",
       "BondCode": "49675",
@@ -9090,7 +9046,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4973",
       "IssuerName": "廣穎電通",
       "BondCode": "49731",
@@ -9134,7 +9090,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4979",
       "IssuerName": "華星光",
       "BondCode": "49793",
@@ -9178,7 +9134,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "4979",
       "IssuerName": "華星光",
       "BondCode": "49794",
@@ -9222,7 +9178,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "50862100",
       "IssuerName": "獵速",
       "BondCode": "",
@@ -9266,7 +9222,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5201",
       "IssuerName": "凱衛",
       "BondCode": "52011",
@@ -9310,7 +9266,7 @@
       "Trustee": "台新國際商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5212",
       "IssuerName": "凌網",
       "BondCode": "52121",
@@ -9354,7 +9310,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5244",
       "IssuerName": "弘凱",
       "BondCode": "52441",
@@ -9398,7 +9354,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5245",
       "IssuerName": "智晶",
       "BondCode": "52452",
@@ -9442,7 +9398,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "52588966",
       "IssuerName": "巧克科技",
       "BondCode": "",
@@ -9486,7 +9442,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5263",
       "IssuerName": "智崴",
       "BondCode": "52635",
@@ -9530,7 +9486,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5284",
       "IssuerName": "jpp-KY",
       "BondCode": "52844",
@@ -9574,7 +9530,7 @@
       "Trustee": "兆豐國際商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5284",
       "IssuerName": "jpp-KY",
       "BondCode": "52845",
@@ -9618,7 +9574,7 @@
       "Trustee": "兆豐國際商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5289",
       "IssuerName": "宜鼎",
       "BondCode": "52892",
@@ -9662,7 +9618,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5291",
       "IssuerName": "邑昇",
       "BondCode": "52912",
@@ -9706,7 +9662,7 @@
       "Trustee": "玉山商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5309",
       "IssuerName": "系統電",
       "BondCode": "53096",
@@ -9750,7 +9706,7 @@
       "Trustee": "華南商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5309",
       "IssuerName": "系統電",
       "BondCode": "53097",
@@ -9794,7 +9750,7 @@
       "Trustee": "華南商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5321",
       "IssuerName": "美而快",
       "BondCode": "53211",
@@ -9838,7 +9794,7 @@
       "Trustee": "台北富邦商業銀行(股)公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5381",
       "IssuerName": "光譜",
       "BondCode": "53814",
@@ -9882,7 +9838,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5388",
       "IssuerName": "中磊",
       "BondCode": "53887",
@@ -9926,7 +9882,7 @@
       "Trustee": "合作金庫商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5439",
       "IssuerName": "高技",
       "BondCode": "54391",
@@ -9970,7 +9926,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5450",
       "IssuerName": "南良",
       "BondCode": "54501",
@@ -10014,7 +9970,7 @@
       "Trustee": "元大商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5457",
       "IssuerName": "宣德",
       "BondCode": "54573",
@@ -10058,7 +10014,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5534",
       "IssuerName": "長虹",
       "BondCode": "55344",
@@ -10102,7 +10058,7 @@
       "Trustee": "臺灣土地銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5536",
       "IssuerName": "聖暉*",
       "BondCode": "55362",
@@ -10146,7 +10102,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5536",
       "IssuerName": "聖暉*",
       "BondCode": "55363",
@@ -10190,7 +10146,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "5608",
       "IssuerName": "四維航",
       "BondCode": "56087",
@@ -10234,7 +10190,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "58534480",
       "IssuerName": "昱銘",
       "BondCode": "",
@@ -10278,7 +10234,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "58534480",
       "IssuerName": "昱銘",
       "BondCode": "",
@@ -10322,7 +10278,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "58644310",
       "IssuerName": "騰錂鐳射",
       "BondCode": "N/A",
@@ -10366,7 +10322,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6101",
       "IssuerName": "寬魚國際",
       "BondCode": "61011",
@@ -10410,7 +10366,7 @@
       "Trustee": "合作金庫商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6101",
       "IssuerName": "寬魚國際",
       "BondCode": "61012",
@@ -10454,7 +10410,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6104",
       "IssuerName": "創惟",
       "BondCode": "61041",
@@ -10498,7 +10454,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6111",
       "IssuerName": "大宇資",
       "BondCode": "61112",
@@ -10542,7 +10498,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6117",
       "IssuerName": "迎廣",
       "BondCode": "61171",
@@ -10586,7 +10542,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6117",
       "IssuerName": "迎廣",
       "BondCode": "61172",
@@ -10630,7 +10586,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6125",
       "IssuerName": "廣運",
       "BondCode": "61255",
@@ -10674,7 +10630,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6134",
       "IssuerName": "萬旭",
       "BondCode": "61343",
@@ -10718,7 +10674,7 @@
       "Trustee": "上海商業儲蓄銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6150",
       "IssuerName": "撼訊",
       "BondCode": "61506",
@@ -10762,7 +10718,7 @@
       "Trustee": "臺灣土地銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6156",
       "IssuerName": "松上",
       "BondCode": "61565",
@@ -10806,7 +10762,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6163",
       "IssuerName": "華電網",
       "BondCode": "61635",
@@ -10850,7 +10806,7 @@
       "Trustee": "臺灣土地銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6165",
       "IssuerName": "浪凡",
       "BondCode": "YB66AC",
@@ -10894,7 +10850,7 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6174",
       "IssuerName": "安碁",
       "BondCode": "61743",
@@ -10938,7 +10894,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6177",
       "IssuerName": "達麗",
       "BondCode": "61777",
@@ -10982,7 +10938,7 @@
       "Trustee": "合作金庫商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6179",
       "IssuerName": "亞通",
       "BondCode": "61794",
@@ -11026,7 +10982,7 @@
       "Trustee": "華南商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6182",
       "IssuerName": "合晶",
       "BondCode": "61828",
@@ -11070,7 +11026,7 @@
       "Trustee": "臺灣土地銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6184",
       "IssuerName": "大豐電",
       "BondCode": "61843",
@@ -11114,7 +11070,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6187",
       "IssuerName": "萬潤",
       "BondCode": "61876",
@@ -11158,7 +11114,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6189",
       "IssuerName": "豐藝",
       "BondCode": "61894",
@@ -11202,7 +11158,7 @@
       "Trustee": "臺灣土地銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6190",
       "IssuerName": "萬泰科",
       "BondCode": "61907",
@@ -11246,7 +11202,7 @@
       "Trustee": "合作金庫商業銀行(股)公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6197",
       "IssuerName": "佳必琪",
       "BondCode": "61973",
@@ -11290,7 +11246,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6199",
       "IssuerName": "天品",
       "BondCode": "61993",
@@ -11334,7 +11290,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6199",
       "IssuerName": "天品",
       "BondCode": "61994",
@@ -11378,7 +11334,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "62021700",
       "IssuerName": "雲朗觀光",
       "BondCode": "",
@@ -11422,7 +11378,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6205",
       "IssuerName": "詮欣",
       "BondCode": "YC24AA",
@@ -11466,7 +11422,7 @@
       "Trustee": "不適用"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6219",
       "IssuerName": "富旺",
       "BondCode": "62194",
@@ -11510,7 +11466,7 @@
       "Trustee": "合作金庫商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6220",
       "IssuerName": "岳豐",
       "BondCode": "622010",
@@ -11554,7 +11510,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6222",
       "IssuerName": "立軒",
       "BondCode": "YC26AA",
@@ -11598,7 +11554,7 @@
       "Trustee": "不適用"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6222",
       "IssuerName": "立軒",
       "BondCode": "YC26AB",
@@ -11642,7 +11598,7 @@
       "Trustee": "不適用"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6223",
       "IssuerName": "旺矽",
       "BondCode": "62236",
@@ -11686,7 +11642,7 @@
       "Trustee": "第一商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6243",
       "IssuerName": "迅杰",
       "BondCode": "62433",
@@ -11730,7 +11686,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6269",
       "IssuerName": "台郡",
       "BondCode": "62695",
@@ -11774,7 +11730,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6269",
       "IssuerName": "台郡",
       "BondCode": "62696",
@@ -11818,7 +11774,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6274",
       "IssuerName": "台燿",
       "BondCode": "62746",
@@ -11862,7 +11818,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6282",
       "IssuerName": "康舒",
       "BondCode": "62822",
@@ -11906,7 +11862,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6285",
       "IssuerName": "啟碁",
       "BondCode": "62854",
@@ -11950,7 +11906,7 @@
       "Trustee": "台北富邦商業銀行(股)公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6285",
       "IssuerName": "啟碁",
       "BondCode": "62855",
@@ -11994,7 +11950,7 @@
       "Trustee": "永豐商業銀行(股)公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6425",
       "IssuerName": "易發",
       "BondCode": "64251",
@@ -12038,7 +11994,7 @@
       "Trustee": "中國信託商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6432",
       "IssuerName": "今展科",
       "BondCode": "64324",
@@ -12082,7 +12038,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6438",
       "IssuerName": "迅得",
       "BondCode": "64383",
@@ -12126,7 +12082,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6469",
       "IssuerName": "大樹",
       "BondCode": "64693",
@@ -12170,7 +12126,7 @@
       "Trustee": "玉山商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6472",
       "IssuerName": "保瑞",
       "BondCode": "64724",
@@ -12214,7 +12170,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6472",
       "IssuerName": "保瑞",
       "BondCode": "64725",
@@ -12258,7 +12214,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6477",
       "IssuerName": "安集",
       "BondCode": "64774",
@@ -12302,7 +12258,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6477",
       "IssuerName": "安集",
       "BondCode": "64775",
@@ -12346,7 +12302,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6509",
       "IssuerName": "聚和",
       "BondCode": "65096",
@@ -12390,7 +12346,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6510",
       "IssuerName": "精測",
       "BondCode": "65101",
@@ -12434,7 +12390,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6515",
       "IssuerName": "穎崴",
       "BondCode": "65152",
@@ -12478,7 +12434,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6533",
       "IssuerName": "晶心科",
       "BondCode": "65331",
@@ -12522,7 +12478,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6538",
       "IssuerName": "倉和",
       "BondCode": "65381",
@@ -12566,7 +12522,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6546",
       "IssuerName": "正基",
       "BondCode": "65461",
@@ -12610,7 +12566,7 @@
       "Trustee": "凱基商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6546",
       "IssuerName": "正基",
       "BondCode": "65462",
@@ -12654,7 +12610,7 @@
       "Trustee": "凱基商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6546",
       "IssuerName": "正基",
       "BondCode": "65463",
@@ -12698,7 +12654,7 @@
       "Trustee": "凱基商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6570",
       "IssuerName": "維田",
       "BondCode": "65702",
@@ -12742,7 +12698,7 @@
       "Trustee": "玉山商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6576",
       "IssuerName": "逸達",
       "BondCode": "65761",
@@ -12786,7 +12742,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6584",
       "IssuerName": "南俊國際",
       "BondCode": "65843",
@@ -12830,7 +12786,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6591",
       "IssuerName": "動力-KY",
       "BondCode": "65914",
@@ -12874,7 +12830,7 @@
       "Trustee": "台新國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6597",
       "IssuerName": "立誠",
       "BondCode": "65971",
@@ -12918,7 +12874,7 @@
       "Trustee": "合作金庫商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6603",
       "IssuerName": "富強鑫",
       "BondCode": "66034",
@@ -12962,7 +12918,7 @@
       "Trustee": "台北富邦商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6629",
       "IssuerName": "泰金-KY",
       "BondCode": "66292",
@@ -13006,7 +12962,7 @@
       "Trustee": "上海商業儲蓄銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6645",
       "IssuerName": "金萬林-創",
       "BondCode": "66451",
@@ -13050,7 +13006,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6658",
       "IssuerName": "聯策",
       "BondCode": "66581",
@@ -13094,7 +13050,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6664",
       "IssuerName": "群翊",
       "BondCode": "66642",
@@ -13138,7 +13094,7 @@
       "Trustee": "玉山商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6670",
       "IssuerName": "復盛應用",
       "BondCode": "66702",
@@ -13182,7 +13138,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6680",
       "IssuerName": "鑫創電子",
       "BondCode": "66801",
@@ -13226,7 +13182,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6683",
       "IssuerName": "雍智科技",
       "BondCode": "66831",
@@ -13270,7 +13226,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6693",
       "IssuerName": "廣閎科",
       "BondCode": "66931",
@@ -13314,7 +13270,7 @@
       "Trustee": "彰化銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6706",
       "IssuerName": "惠特",
       "BondCode": "67062",
@@ -13358,7 +13314,7 @@
       "Trustee": "凱基商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6719",
       "IssuerName": "力智",
       "BondCode": "YFH8AA",
@@ -13402,7 +13358,51 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
+      "IssuerCode": "6725",
+      "IssuerName": "矽科宏晟",
+      "BondCode": "67251",
+      "BondType": "5",
+      "SeriesNumber": "1",
+      "TrancheNumber": "",
+      "IssueDate": "20270111",
+      "MaturityDate": "20300111",
+      "IssueAmount": "600000000",
+      "OutstandingAmount": "600000000",
+      "CouponRate": "0.000000",
+      "InterestBasis": "",
+      "CouponFrequency": "0",
+      "PaidFrequency": "0",
+      "BondRatingAgency": "",
+      "BondRating": "",
+      "IssuerRatingAgency": "",
+      "IssuerRating": "",
+      "GuarantorRatingAgency": "",
+      "GuarantorRating": "",
+      "ListingCountry": "1",
+      "PrincipalRepayment": "1",
+      "PrincipalRepaymentDescription": "",
+      "ShortName": "矽科宏晟一",
+      "ListingDate": "20270111",
+      "TenorYear": "3",
+      "TenorMonth": "0",
+      "ListingStatus": "2",
+      "Guaranteed": "2",
+      "GuaranteeDescription": "",
+      "PutOptionDate": "20290111",
+      "PutOptionPrice": "100.0000",
+      "Underwriter": "9B0T台新綜合證券",
+      "OutstandingChangeDate": "",
+      "OutstandingChangeDescription": "",
+      "Currency": "1",
+      "OfferingMethod": "7",
+      "Conversion/ExchangePriceAtIssuance": "175.0000",
+      "Conversion/ExchangePeriodStartDate": "20270412",
+      "Conversion/ExchangePeriodEndDate": "20300111",
+      "Trustee": "華南商業銀行股份有限公司"
+    },
+    {
+      "Date": "20270101",
       "IssuerCode": "6753",
       "IssuerName": "龍德造船",
       "BondCode": "67531",
@@ -13446,7 +13446,7 @@
       "Trustee": "兆豐國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6768",
       "IssuerName": "志強-KY",
       "BondCode": "67681",
@@ -13490,7 +13490,7 @@
       "Trustee": "兆豐國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6771",
       "IssuerName": "平和環保-創",
       "BondCode": "67711",
@@ -13534,7 +13534,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6796",
       "IssuerName": "晉弘",
       "BondCode": "67962",
@@ -13578,7 +13578,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6803",
       "IssuerName": "崑鼎",
       "BondCode": "68032",
@@ -13622,7 +13622,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6821",
       "IssuerName": "聯寶",
       "BondCode": "68211",
@@ -13666,7 +13666,7 @@
       "Trustee": "永豐商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6830",
       "IssuerName": "汎銓",
       "BondCode": "68301",
@@ -13710,7 +13710,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6835",
       "IssuerName": "圓裕",
       "BondCode": "68351",
@@ -13754,7 +13754,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6840",
       "IssuerName": "東研信超",
       "BondCode": "68401",
@@ -13798,7 +13798,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6843",
       "IssuerName": "進典",
       "BondCode": "68431",
@@ -13842,7 +13842,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6846",
       "IssuerName": "綠茵",
       "BondCode": "68461",
@@ -13886,7 +13886,7 @@
       "Trustee": "台新國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6846",
       "IssuerName": "綠茵",
       "BondCode": "68462",
@@ -13930,7 +13930,7 @@
       "Trustee": "台新國際商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6854",
       "IssuerName": "錼創科技-KY創",
       "BondCode": "68541",
@@ -13974,7 +13974,7 @@
       "Trustee": "彰化銀行商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6862",
       "IssuerName": "三集瑞-KY",
       "BondCode": "68621",
@@ -14018,7 +14018,7 @@
       "Trustee": "玉山商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6863",
       "IssuerName": "永道-KY",
       "BondCode": "68631",
@@ -14062,7 +14062,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6869",
       "IssuerName": "雲豹能源",
       "BondCode": "68692",
@@ -14106,7 +14106,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6870",
       "IssuerName": "騰雲",
       "BondCode": "68701",
@@ -14150,7 +14150,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6870",
       "IssuerName": "騰雲",
       "BondCode": "68702",
@@ -14194,7 +14194,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6873",
       "IssuerName": "泓德能源",
       "BondCode": "68732",
@@ -14238,7 +14238,7 @@
       "Trustee": "元大商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6874",
       "IssuerName": "倍力",
       "BondCode": "68741",
@@ -14282,7 +14282,7 @@
       "Trustee": "台北富邦銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6890",
       "IssuerName": "來億-KY",
       "BondCode": "68901",
@@ -14326,7 +14326,7 @@
       "Trustee": "中國信託商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6890",
       "IssuerName": "來億-KY",
       "BondCode": "68902",
@@ -14370,7 +14370,7 @@
       "Trustee": "中國信託商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6894",
       "IssuerName": "衛司特",
       "BondCode": "68941",
@@ -14414,7 +14414,7 @@
       "Trustee": "兆豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6903",
       "IssuerName": "巨漢",
       "BondCode": "69031",
@@ -14458,7 +14458,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6903",
       "IssuerName": "巨漢",
       "BondCode": "69032",
@@ -14502,7 +14502,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6904",
       "IssuerName": "伯鑫",
       "BondCode": "69041",
@@ -14546,7 +14546,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6913",
       "IssuerName": "鴻呈",
       "BondCode": "69131",
@@ -14590,7 +14590,7 @@
       "Trustee": "兆豐國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6957",
       "IssuerName": "裕慶-KY",
       "BondCode": "69571",
@@ -14634,7 +14634,7 @@
       "Trustee": "凱基商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6982",
       "IssuerName": "大井泵浦",
       "BondCode": "69821",
@@ -14678,7 +14678,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "6982",
       "IssuerName": "大井泵浦",
       "BondCode": "69822",
@@ -14722,7 +14722,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "70762403",
       "IssuerName": "昱嘉科技",
       "BondCode": "",
@@ -14766,7 +14766,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "7402",
       "IssuerName": "邑錡",
       "BondCode": "74022",
@@ -14810,7 +14810,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "75306405",
       "IssuerName": "林商行",
       "BondCode": "",
@@ -14854,7 +14854,7 @@
       "Trustee": "N/A"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "75306405",
       "IssuerName": "林商行",
       "BondCode": "",
@@ -14898,7 +14898,7 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "75306405",
       "IssuerName": "林商行",
       "BondCode": "",
@@ -14942,7 +14942,7 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "7556",
       "IssuerName": "意德士科技",
       "BondCode": "75561",
@@ -14986,7 +14986,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "7556",
       "IssuerName": "意德士科技",
       "BondCode": "75562",
@@ -15030,7 +15030,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "7610",
       "IssuerName": "聯友金屬-創",
       "BondCode": "76101",
@@ -15074,7 +15074,7 @@
       "Trustee": "凱基商業銀行(股)公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "7631",
       "IssuerName": "聚賢研發-創",
       "BondCode": "76311",
@@ -15118,7 +15118,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "7711",
       "IssuerName": "永擎",
       "BondCode": "77111",
@@ -15162,7 +15162,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "7713",
       "IssuerName": "威力德生醫",
       "BondCode": "77131",
@@ -15206,7 +15206,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "7738",
       "IssuerName": "東聯互動",
       "BondCode": "77381",
@@ -15250,7 +15250,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "7743",
       "IssuerName": "金利食安",
       "BondCode": "77431",
@@ -15294,7 +15294,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8021",
       "IssuerName": "尖點",
       "BondCode": "80212",
@@ -15338,7 +15338,7 @@
       "Trustee": "凱基商業銀行股份有限公司 信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8021",
       "IssuerName": "尖點",
       "BondCode": "80213",
@@ -15382,7 +15382,7 @@
       "Trustee": "凱基商業銀行股份有限公司  信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8028",
       "IssuerName": "昇陽半導體",
       "BondCode": "80282",
@@ -15426,7 +15426,7 @@
       "Trustee": "台北富邦商業股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8042",
       "IssuerName": "金山電",
       "BondCode": "80426",
@@ -15470,7 +15470,7 @@
       "Trustee": "永豐商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8050",
       "IssuerName": "廣積",
       "BondCode": "80506",
@@ -15514,7 +15514,7 @@
       "Trustee": "華南商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "80533984",
       "IssuerName": "德芮達科技",
       "BondCode": "",
@@ -15558,7 +15558,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8054",
       "IssuerName": "安國",
       "BondCode": "80541",
@@ -15602,7 +15602,7 @@
       "Trustee": "中國信託商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8074",
       "IssuerName": "鉅橡",
       "BondCode": "80746",
@@ -15646,7 +15646,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8087",
       "IssuerName": "麗升能源",
       "BondCode": "80872",
@@ -15690,7 +15690,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8092",
       "IssuerName": "建暐",
       "BondCode": "80924",
@@ -15734,7 +15734,7 @@
       "Trustee": "台灣新光商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8096",
       "IssuerName": "擎亞",
       "BondCode": "80962",
@@ -15778,7 +15778,7 @@
       "Trustee": "台中商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8096",
       "IssuerName": "擎亞",
       "BondCode": "80963",
@@ -15822,7 +15822,7 @@
       "Trustee": "台中商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8104",
       "IssuerName": "錸寶",
       "BondCode": "81042",
@@ -15866,7 +15866,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8111",
       "IssuerName": "立碁",
       "BondCode": "81114",
@@ -15910,7 +15910,7 @@
       "Trustee": "台北富邦商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8112",
       "IssuerName": "至上",
       "BondCode": "811210",
@@ -15954,7 +15954,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8112",
       "IssuerName": "至上",
       "BondCode": "811211",
@@ -15998,7 +15998,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8147",
       "IssuerName": "正淩",
       "BondCode": "81473",
@@ -16042,7 +16042,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8155",
       "IssuerName": "博智",
       "BondCode": "81551",
@@ -16086,7 +16086,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8155",
       "IssuerName": "博智",
       "BondCode": "81552",
@@ -16130,7 +16130,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8155",
       "IssuerName": "博智",
       "BondCode": "81553",
@@ -16174,7 +16174,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8171",
       "IssuerName": "天宇",
       "BondCode": "81714",
@@ -16218,7 +16218,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8171",
       "IssuerName": "天宇",
       "BondCode": "81715",
@@ -16262,7 +16262,7 @@
       "Trustee": "彰化商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8210",
       "IssuerName": "勤誠",
       "BondCode": "82102",
@@ -16306,7 +16306,7 @@
       "Trustee": "玉山商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8210",
       "IssuerName": "勤誠",
       "BondCode": "82103",
@@ -16350,7 +16350,7 @@
       "Trustee": "玉山商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8222",
       "IssuerName": "寶一",
       "BondCode": "82221",
@@ -16394,7 +16394,7 @@
       "Trustee": "中國信託商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8271",
       "IssuerName": "宇瞻",
       "BondCode": "82711",
@@ -16438,7 +16438,7 @@
       "Trustee": "玉山商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "82776634",
       "IssuerName": "多加",
       "BondCode": "",
@@ -16482,7 +16482,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "82787843",
       "IssuerName": "亞勁車電",
       "BondCode": "",
@@ -16526,7 +16526,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "82899761",
       "IssuerName": "軒饌廚坊",
       "BondCode": "",
@@ -16570,7 +16570,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8299",
       "IssuerName": "群聯",
       "BondCode": "82993",
@@ -16614,7 +16614,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "83019737",
       "IssuerName": "佺璟科技",
       "BondCode": "",
@@ -16658,7 +16658,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8374",
       "IssuerName": "羅昇",
       "BondCode": "83742",
@@ -16702,7 +16702,7 @@
       "Trustee": "台新商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "83757749",
       "IssuerName": "健寶生技",
       "BondCode": "",
@@ -16746,7 +16746,7 @@
       "Trustee": "不適用"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8404",
       "IssuerName": "百和興業-KY",
       "BondCode": "84041",
@@ -16790,7 +16790,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8411",
       "IssuerName": "福貞-KY",
       "BondCode": "84113",
@@ -16834,7 +16834,7 @@
       "Trustee": "台新國際商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8422",
       "IssuerName": "可寧衛*",
       "BondCode": "84223",
@@ -16878,7 +16878,7 @@
       "Trustee": "中國信託商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8431",
       "IssuerName": "匯鑽科",
       "BondCode": "84312",
@@ -16922,7 +16922,7 @@
       "Trustee": "永豐商業銀行信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8433",
       "IssuerName": "弘帆",
       "BondCode": "84332",
@@ -16966,7 +16966,7 @@
       "Trustee": "玉山商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8433",
       "IssuerName": "弘帆",
       "BondCode": "84333",
@@ -17010,7 +17010,7 @@
       "Trustee": "玉山商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8438",
       "IssuerName": "昶昕",
       "BondCode": "84381",
@@ -17054,7 +17054,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8442",
       "IssuerName": "威宏-KY",
       "BondCode": "84423",
@@ -17098,7 +17098,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8442",
       "IssuerName": "威宏-KY",
       "BondCode": "84424",
@@ -17142,7 +17142,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "84530539",
       "IssuerName": "以諾驛站",
       "BondCode": "",
@@ -17186,7 +17186,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8462",
       "IssuerName": "柏文",
       "BondCode": "84624",
@@ -17230,7 +17230,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8467",
       "IssuerName": "波力-KY",
       "BondCode": "84672",
@@ -17274,7 +17274,7 @@
       "Trustee": "台北富邦商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8467",
       "IssuerName": "波力-KY",
       "BondCode": "84673",
@@ -17318,7 +17318,7 @@
       "Trustee": "台北富邦商業銀行"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8476",
       "IssuerName": "台境*",
       "BondCode": "84762",
@@ -17362,7 +17362,7 @@
       "Trustee": "彰化商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8478",
       "IssuerName": "東哥遊艇",
       "BondCode": "84781",
@@ -17406,7 +17406,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8489",
       "IssuerName": "三貝德",
       "BondCode": "84891",
@@ -17450,7 +17450,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8927",
       "IssuerName": "北基",
       "BondCode": "89277",
@@ -17494,7 +17494,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8927",
       "IssuerName": "北基",
       "BondCode": "89278",
@@ -17538,7 +17538,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8936",
       "IssuerName": "國統",
       "BondCode": "89365",
@@ -17582,7 +17582,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8936",
       "IssuerName": "國統",
       "BondCode": "89366",
@@ -17626,7 +17626,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8996",
       "IssuerName": "高力",
       "BondCode": "89965",
@@ -17670,7 +17670,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "8996",
       "IssuerName": "高力",
       "BondCode": "89966",
@@ -17714,7 +17714,7 @@
       "Trustee": "台北富邦商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "90121589",
       "IssuerName": "極智移動",
       "BondCode": "",
@@ -17758,7 +17758,7 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "90143492",
       "IssuerName": "富宸材料",
       "BondCode": "",
@@ -17802,7 +17802,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "90778277",
       "IssuerName": "友傑投資",
       "BondCode": "",
@@ -17846,7 +17846,7 @@
       "Trustee": "無"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "94103943",
       "IssuerName": "臺灣生物醫藥",
       "BondCode": "",
@@ -17890,7 +17890,7 @@
       "Trustee": "NA"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "9802",
       "IssuerName": "鈺齊-KY",
       "BondCode": "98026",
@@ -17934,7 +17934,7 @@
       "Trustee": "玉山商業銀行股份有限公司信託處"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "9906",
       "IssuerName": "欣巴巴",
       "BondCode": "99063",
@@ -17978,7 +17978,7 @@
       "Trustee": "元大商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "9933",
       "IssuerName": "中鼎",
       "BondCode": "99332",
@@ -18022,7 +18022,7 @@
       "Trustee": "凱基商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "9939",
       "IssuerName": "宏全",
       "BondCode": "99392",
@@ -18066,7 +18066,7 @@
       "Trustee": "台新國際商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "9941",
       "IssuerName": "裕融",
       "BondCode": "99412",
@@ -18110,7 +18110,7 @@
       "Trustee": "永豐商業銀行股份有限公司"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "9958",
       "IssuerName": "世紀鋼",
       "BondCode": "99587",
@@ -18154,7 +18154,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "9958",
       "IssuerName": "世紀鋼",
       "BondCode": "99588",
@@ -18198,7 +18198,7 @@
       "Trustee": "永豐商業銀行股份有限公司信託部"
     },
     {
-      "Date": "20261231",
+      "Date": "20270101",
       "IssuerCode": "9958",
       "IssuerName": "世紀鋼",
       "BondCode": "99589",
