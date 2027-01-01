@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T16:00:49.771908+08:00",
-  "count": 157,
+  "generated_at": "2027-01-01T18:38:33.732388+08:00",
+  "count": 154,
   "sources": [
     {
       "name": "證交所·新聞",
@@ -46,7 +46,7 @@
       "n": 25,
       "note": "官方 RSS",
       "latest_date": "2027-01-01",
-      "msg": "最新發布 2027-01-01 · 25 則（原始 55，過期 0，雜訊 4）"
+      "msg": "最新發布 2027-01-01 · 25 則（原始 56，過期 0，雜訊 4）"
     },
     {
       "name": "鉅亨網·頭條",
@@ -75,15 +75,63 @@
     {
       "name": "期交所相關報導（媒體備援）",
       "ok": true,
-      "n": 7,
+      "n": 4,
       "note": "Google 新聞索引，不代表期交所公告或新聞稿",
       "latest_date": "2027-01-01",
-      "msg": "最新發布 2027-01-01 · 7 則（原始 8，過期 0，雜訊 0）"
+      "msg": "最新發布 2027-01-01 · 4 則（原始 5，過期 0，雜訊 0）"
     }
   ],
   "items": [
     {
-      "title": "中國揚言反制美國禁售中國汽車法案！川普簽新法：中國車恐至少2042年前無法進入美國市場",
+      "title": "馬斯克推出Grok 5跑分屠榜！22萬張輝達GPU僅花11天訓練、3.6兆參數下一代模型已開跑",
+      "link": "https://news.cnyes.com/news/id/6711261",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "SpaceXSI推出Grok 5 Beta，1.8兆參數循環式Transformer、22萬張NVDA GPU訓練11天，Benchmark表現亮眼。 馬斯克稱正訓練3.6兆參數新模型；Grok 5可調度2.9萬AI代理，API價格低於競品，Beta採申請制。",
+      "time": "2027-01-01T18:10:03+08:00"
+    },
+    {
+      "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
+      "link": "https://news.cnyes.com/news/id/6711153",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "AI需求推升先進製程與封裝，台積電2奈米、3奈米、5奈米產能利用率約97%，2026年營收估1760億美元、年增44%。 2026年第四季全球晶圓代工增量近90%由台積電貢獻，CoWoS封裝仍吃緊，台積電並外包給AMKR、SPIL。",
+      "time": "2027-01-01T16:50:14+08:00"
+    },
+    {
+      "title": "輝達力挺Starcloud獲FCC放行！擬營運最多8.8萬顆衛星 打造太空資料中心 (圖:Shutterstock)",
+      "link": "https://news.cnyes.com/news/id/6711094",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美國聯邦通訊委員會(FCC)已核准輝達(NVDA-US)投資的新創公司Starcloud營運最多8.8萬顆衛星，用於建置軌道資料中心網路，是FCC第二度核准此類計畫。 FCC已在2026年11月批准SpaceX(SPCX-US)發射最多100萬顆衛星，用於執行複雜的人工智慧(AI)運算。 Spa",
+      "time": "2027-01-01T16:44:39+08:00"
+    },
+    {
+      "title": "Reddit執行長看好AI將創造更多工作 而非減少就業機會",
+      "link": "https://news.cnyes.com/news/id/6710926",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Pew調查：71%美國成年人認為AI將使未來20年工作減少，高於2024年的64%。 Reddit執行長Huffman稱AI會催生創業潮、擴大就業；WEF估2030年淨增7,800萬職位。",
+      "time": "2027-01-01T16:44:38+08:00"
+    },
+    {
+      "title": "理財行事曆 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NZzQzYlVadU01NTYwU2NBMUkxZzZNc19aUmEyakpPZ0tLMzFyNG4zZ1pVSkJCcUNfYldKYXRuaENrVjhzaWNtQjItemN5MEJfNDlZUy1rZnFSdnVZTHVLMS1xZXdRQTYwU3FOOTBaYmZOYlExSDJB?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "理財行事曆 MoneyDJ理財網",
+      "time": "2027-01-01T16:02:53+08:00"
+    },
+    {
+      "title": "議題精選：AI擴張先過電力關 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU2pPSG5rbWZEQ1JtXzhfVDdDYjVqRVpsLWxxNE14QUZoMG1vcTl0UGZqS09KU1NwVWVTYVpVaHRLMzljUFp6dnloV0NvNW1UZjZFTFA2eXRwS09lc3RWbDIwQi0tdTFZYjVtUVZiblA1LVl5YzF4YVR6d3NpRDlzOWo5UGdQX2dmd190alJUbw?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：AI擴張先過電力關 DIGITIMES",
+      "time": "2027-01-01T15:40:09+08:00"
+    },
+    {
+      "title": "北京揚言反制！川普簽新法：中國汽車恐2042年前難進美國",
       "link": "https://news.cnyes.com/news/id/6711137",
       "source": "鉅亨網·頭條",
       "category": "媒體新聞",
@@ -355,28 +403,12 @@
       "time": "2027-01-01T04:27:00+08:00"
     },
     {
-      "title": "川普銅關稅讓誰笑、讓誰哭？美銅暴漲10% 2027年還有3大變數",
-      "link": "https://news.cnyes.com/news/id/6710801",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "川普對進口精煉銅課徵 15% 關稅，美銅期貨大漲約 10%，自由港股價飆漲約 13%。 銅價上漲恐墊高營建成本，美國建商 Lennar 與 D.R. Horton 股價逆勢走低。 國會監管壓力、AI 企業債務及強勢美元，恐成為 2027 年銅礦股三大逆風。",
-      "time": "2027-01-01T03:17:39+08:00"
-    },
-    {
       "title": "《跌勢美股特報》IBKR等1檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkNieVVRdmxQdm5wUDFqUENFN1d6UzVoeXhON0VhQk1IQW9YRWdWeFRZRVJETTk1emRKZGNRRk4yZFNKdm5Sem5xXzdIS2w1RFlYRmxXbWd6N19qbWt0OFRUZHJFckpFTWJrMjAtdEFuTWxCOGtzWXkwOXVkdlB5UXRTb2wyRGRvTWEyaHZkNkY0dw?oc=5",
       "source": "MoneyDJ",
       "category": "媒體新聞",
       "summary": "《跌勢美股特報》IBKR等1檔 - 頭條新聞 - 新聞 MoneyDJ理財網",
       "time": "2027-01-01T03:01:00+08:00"
-    },
-    {
-      "title": "輝達2027年新武器？專家看好自家免費AI模型叫板OpenAI、Anthropic",
-      "link": "https://news.cnyes.com/news/id/6710859",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "Futurum Group 執行長看好輝達 Nemotron，預期 2027 年有望出現足以挑戰頂尖 AI 模型的美國開放權重模型。 開放權重模型可讓企業自行下載、部署及調整 AI 模型，降低對封閉模型服務的依賴。 輝達與微軟據報正聯手遊說，反對美國限制開放權重模型的相關立法。",
-      "time": "2027-01-01T03:00:05+08:00"
     },
     {
       "title": "議題精選：中國AI「變形記」 - DIGITIMES",
@@ -409,14 +441,6 @@
       "category": "媒體新聞",
       "summary": "議題精選：電子業混血新商機 DIGITIMES",
       "time": "2027-01-01T02:11:22+08:00"
-    },
-    {
-      "title": "川普封殺中國車15年！全球車廠誰是贏家、誰是輸家？一次看",
-      "link": "https://news.cnyes.com/news/id/6710802",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "川普簽署15年中國車禁令，2027年元旦生效，連不具備連網技術車輛及透過美國合作夥伴造車都受限 賓士、中國持股19.67%驚險過關；Volvo獲許可續售，比亞迪加州電動巴士與豐田、通用等競爭格局受影響",
-      "time": "2027-01-01T02:08:12+08:00"
     },
     {
       "title": "Cloud - DIGITIMES",
@@ -555,12 +579,20 @@
       "time": "2026-12-31T19:07:30+08:00"
     },
     {
-      "title": "iQuote-MoneyDJ理財網 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPanREMkNwOVM4bDRSNEFxSEJPQjFUa3dURzVwLUlXRFpKRThaRldTY1R0QWk2SFNuMXl4cmhmX043Y3FKQTRpY0s0QnoxbmFSVG1NOWhFWnhhMjg2Q3piOWZ3cmg3Rm1iM0pVcGpEaXBnb3haaGh2eUVTZGRyemVNeHJPR2M?oc=5",
+      "title": "聯發科興建銅鑼研發資料中心第二階段機電及機房擴充採購，合計約8.88億元 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWFpZG1CUUU4dTBnUUVzTklGYXFyd250T01qZF9xX0dmM0FLSFF0Q1VOcnhsTFNZVEkzMnUzRm1wSjg2Um5abkxRUDRnLXdwRk9jWUQxakxBbDdON29kYVVFOXYyR1d5QnVyV1BGZEFyTmNqNFhYWEVKcU1TUkd5ejBjdDhQcFlvcUZ0VlRmX09ydw?oc=5",
       "source": "MoneyDJ",
       "category": "媒體新聞",
-      "summary": "iQuote-MoneyDJ理財網 MoneyDJ理財網",
-      "time": "2026-12-31T19:06:44+08:00"
+      "summary": "聯發科興建銅鑼研發資料中心第二階段機電及機房擴充採購，合計約8.88億元 - 頭條新聞 - 新聞 MoneyDJ理財網",
+      "time": "2026-12-31T19:04:00+08:00"
+    },
+    {
+      "title": "景碩6/29~12/31訂購機器設備一批，計約5.68億元 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXFZUEQzbEJIOGNIZE9HM1l3bk5nRHp4akQ4aHlGZF9nWDlveTBuRFJyM19LcTFEUFBuZ1kzUTdWUDEwMnk4alVyaF9VTmdLaElPdzZRTy1Uc2lWSFd4YWJVX29kaFRKTUEzWHJxVThCVnBNOGc4VDEyZFhZS1doSHZuQzlvSm9PSV9DWWFiMndHZw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "景碩6/29~12/31訂購機器設備一批，計約5.68億元 - 頭條新聞 - 新聞 MoneyDJ理財網",
+      "time": "2026-12-31T19:03:00+08:00"
     },
     {
       "title": "00918換股13進13出！聯電、群聯入列 半導體與廠務工程股成布局重心",
@@ -659,14 +691,6 @@
       "time": "2026-12-31T17:40:03+08:00"
     },
     {
-      "title": "〈2026封關〉日月光投控年漲逾1倍 先進封裝營收明年拚再翻倍 京元電跌逾3成",
-      "link": "https://news.cnyes.com/news/id/6710386",
-      "source": "鉅亨網·台股",
-      "category": "媒體新聞",
-      "summary": "台股今 (31) 日迎來 2026 年封關日，封測龍頭日月光投控 (3711-TW) 全年飆漲 104.0%，收在 511 元，較去年封關價 250.5 元上漲 260.5 元。測試大廠京元電 (2449-TW) 則重挫 31.3%，收在 170 元，京元電 7 月除權息時含股票股利，全年跌幅未還原",
-      "time": "2026-12-31T17:20:05+08:00"
-    },
-    {
       "title": "議題精選：黃仁勳請辭 - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGdXSnV3M0dqVDNJYThzMFF6bUpzRmhaa3ZUVDJfQ2tzSW5zNE5neTFFQUJwaW9nVmtMb0NmeFluaWxWYTJQNkdLSkZrQTE3eEs2Y2VfRWVoNGVKQTNqemlLdzE2Wm0tLVpTR3BsR3hzNjFNSXByNzc1U0JuLThfVXV5MXhFaG5MZUtUTnl4bw?oc=5",
       "source": "DigiTimes",
@@ -763,28 +787,12 @@
       "time": "2026-12-31T16:11:36+08:00"
     },
     {
-      "title": "南亞科投標取得屏東縣屏東市大武營段土地，計約10.44億元 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSThzY3M4MlJlQVZRTkNQcndab1lqRXNrNm8tWXh2eTJ2empFNGljb0E4Qm9NaHpmT0pwRGdMMHdvR05leGg5bTZnNGlkQjRZNnltcDZYeXVjWXVqWVZDTmoxOGszRjM1VExFc004bXl4ZEpGMEJJLVdRQmpqS2o1MTBHUlMyOTNYNmdCanZOMHpMZw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "南亞科投標取得屏東縣屏東市大武營段土地，計約10.44億元 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T16:11:00+08:00"
-    },
-    {
       "title": "《跌勢美股特報》AMR,HCC,SEDG,SABR等4檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHEtcC1Dd2pNcHlxLWc0dWJ0UXdOMWMxYkFJUXkxQVctQW9Ubk5YRmtyaHR0c3dBdmc1SUdDYm1jc3cxczBfd2p0Y2JWTDd0WWVNNWFPd3hTbmJnZ1dRYmFsMzJ2X2c0a2MwYXIxX0twUURrVGZQWUVXTEV1SGpObndOV19OTFFqVWhmVkYxX1BTdw?oc=5",
       "source": "MoneyDJ",
       "category": "媒體新聞",
       "summary": "《跌勢美股特報》AMR,HCC,SEDG,SABR等4檔 - 頭條新聞 - 新聞 MoneyDJ理財網",
       "time": "2026-12-31T16:09:00+08:00"
-    },
-    {
-      "title": "日月光投控：環電董事會決議授權洽購南投市南崗工業區土地，上限16億元 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXZ0YjI0SzQ3ZUs5cjlhNEY0alIyaXFNTk9iYVhjMEdGREdJUEY1T1BKY055NEFBTDlfU3p1WC1DNFVsdktWbEdPZm54b2h3T3VBNHB5T3Nhbk5WRXE4cjF5SkdnZjN1VmI3cWcyM2xyMERuazJYVnQwZzg2UFllOVIwZktpcExfNGtiZm9BdUhOUQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "日月光投控：環電董事會決議授權洽購南投市南崗工業區土地，上限16億元 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T16:05:00+08:00"
     },
     {
       "title": "《強勢美股特報》TENB等1檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
@@ -1296,7 +1304,7 @@
       "source": "DigiTimes",
       "category": "媒體新聞",
       "summary": "DIGITIMES Today：中國AI算力「退路」接連關閉| Tesla領航台灣EV總銷售拚5萬輛| 三星首度讓AI代理操作電腦 DIGITIMES",
-      "time": "2026-12-31T03:03:46+08:00"
+      "time": "2026-12-31T03:01:23+08:00"
     },
     {
       "title": "AI熱潮推升大馬經濟 檳城、柔佛、雪州各有布局 - DIGITIMES",
@@ -1305,38 +1313,6 @@
       "category": "媒體新聞",
       "summary": "AI熱潮推升大馬經濟 檳城、柔佛、雪州各有布局 DIGITIMES",
       "time": "2026-12-31T02:35:00+08:00"
-    },
-    {
-      "title": "議題精選：PQC弱點敲響資安警鐘 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1FxN0JJazRoajFkYkpuNlcxV3pVR3EzZXl5TXRzT3JKXzhMc0FyYWxhTE82YWJGZ3cxM3JZS3FYbTRJM21leWtTeWRJVU10S2pqU2ctcGt1dExqeFE3NlBNMUlkWGsyZHJEVjNNVFdnQUZheUxMM1VxN0tsU04xaHNsMlQxSTNZczN4eHhLaw?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：PQC弱點敲響資安警鐘 DIGITIMES",
-      "time": "2026-12-30T20:41:15+08:00"
-    },
-    {
-      "title": "期貨最新報價12／30期交所夜盤行情- 證券 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CaEZKczRfN0RUTUFkOEtMQmJUcml1T0p0QVNJT1B4UHVFMHpDUmNLNGFuOFhHMDdrYVlDcFlBS0YzSTVTMTVqeHJQYm1ZSHFMWUREeTRfZVZfWjZJWUJv?oc=5",
-      "source": "期交所相關報導（媒體備援）",
-      "category": "媒體新聞",
-      "summary": "期貨最新報價12／30期交所夜盤行情- 證券 工商時報",
-      "time": "2026-12-30T18:17:00+08:00"
-    },
-    {
-      "title": "《期交所》中磊列處置股 期貨保證金31日起調高至1.5倍 - 富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNy1fanR4Rm9oZ2prZmp1N1dXZVlCcFMzVjBMTjd3eVVQMlhodXJLd2dpVkd6VldSYVVJajU3c1VmSHMxaTN5V09SSzZac2VJLVY0YWFuMHl4ZzFaV0RaakhaUUlld2JDTUZrdEMydmdjbURIMnBzdkx0RXdrOUg3MFhzWFJ0eWxs?oc=5",
-      "source": "期交所相關報導（媒體備援）",
-      "category": "媒體新聞",
-      "summary": "《期交所》中磊列處置股 期貨保證金31日起調高至1.5倍 富聯網",
-      "time": "2026-12-30T17:08:00+08:00"
-    },
-    {
-      "title": "期交所調高中磊期貨保證金 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wdGVMRFNzNXpMZ1lrRXYyTUlxeDdxaFNGaEpNYmtiRFVDalQxX2NoQUZtaF9iRi12RDJha3dOXzBsZVp3OGpDNi1pNm9ETzNtZTdxb0dkRnVYMnPSAWBBVV95cUxOa3RaRTZPNDhLbGp4aTBuYzJsUk9ZTXZqbXF2SURMOGxINExuTkV3cEpnVGZnQWNzNHY1V3VZWm9id2dPMWI2QjhLREJKbnpwOXpOS0VHN2NWMWtqSkFCVXk?oc=5",
-      "source": "期交所相關報導（媒體備援）",
-      "category": "媒體新聞",
-      "summary": "期交所調高中磊期貨保證金 經濟日報",
-      "time": "2026-12-30T16:01:17+08:00"
     }
   ]
 }
