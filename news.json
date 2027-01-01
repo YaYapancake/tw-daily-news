@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:55:02.287417+08:00",
+  "generated_at": "2027-01-01T10:42:09.956573+08:00",
   "count": 159,
   "sources": [
     {
@@ -82,6 +82,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Fed先升後降恐成2027年最大意外！花旗看6月起降息三次 高盛估11月啟動",
+      "link": "https://news.cnyes.com/news/id/6710943",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Fed官員多預估2027年再升2至3碼；花旗、高盛則看好上半年後轉向降息。 花旗估核心PCE壓力緩解、AI支出降溫，若經濟放緩，Fed恐提前轉向。",
+      "time": "2027-01-01T10:30:13+08:00"
+    },
+    {
+      "title": "交易員預期聯準會6月前升息3次 通膨風險升高",
+      "link": "https://news.cnyes.com/news/id/6710927",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "交易員押注Fed明年上半年升息3次、每次1碼；利率期貨預期1月、3月與6月升息。 油價飆升與通膨、勞動市場穩定推升升息預期，川普續施壓Fed降息。",
+      "time": "2027-01-01T10:00:03+08:00"
+    },
     {
       "title": "馬斯克2026年身家估增4000億美元！特斯拉全年跌13% SpaceX首日開盤買進也僅小賺",
       "link": "https://news.cnyes.com/news/id/6710940",
@@ -379,14 +395,6 @@
       "time": "2026-12-31T21:35:41+08:00"
     },
     {
-      "title": "川普突襲課銅關稅！元旦起精煉銅徵15%、2028年翻倍 美銅一度狂飆11%",
-      "link": "https://news.cnyes.com/news/id/6710690",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "川普宣布元旦起對進口精煉銅課徵15%關稅，2028年提高至30%。 美銅期貨一度飆漲逾11%，倫銅突破每公噸1.3萬美元，礦業股同步走高。 ING警告，關稅恐使銅持續流入美國，其他地區供應吃緊，美國製造業成本也將升高。",
-      "time": "2026-12-31T21:22:40+08:00"
-    },
-    {
       "title": "國研院研發無人艇載具下潛超過千米 為海洋研究締造新里程碑",
       "link": "https://news.cnyes.com/news/id/6710711",
       "source": "鉅亨網·台股",
@@ -403,12 +411,20 @@
       "time": "2026-12-31T20:49:10+08:00"
     },
     {
-      "title": "美國經濟2027年面臨4大考驗！市場押注Fed連續升息 AI投資熱潮能撐多久？",
-      "link": "https://news.cnyes.com/news/id/6710688",
-      "source": "鉅亨網·頭條",
+      "title": "科技網- 觀點 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHVkYzQtSmFUSlhzV1lrNHBNRGdkVTkwUnhFS2hfS0hfX0RwU1pOeGRSLTZYc2ZlMHc0bFVhOERzejk4VW9GNlpEc2ZKa05rdElGWjJfVmlpdVpPUlhPV0pLc1ZQZWhBRW9WVFR3ODA2RGdaMmxCMkcxenFGSTZYTjF1ZWN0dGtaejJNeWJHV3gtSjkwbUtESVNsMTVlTnRvX3dscV9RVnhKeVBRMmc?oc=5",
+      "source": "DigiTimes",
       "category": "媒體新聞",
-      "summary": "美國經濟穩健邁入2027年，但通膨仍高，市場押注聯準會將在1月及3月連續升息。 美國消費仍具韌性，但實質薪資縮水、儲蓄率下降，美股若重挫恐拖累消費支出。 AI投資年底出現降溫跡象，加上就業成長乏力、房貸利率仍逾7%，恐成2027年經濟隱憂。",
-      "time": "2026-12-31T20:47:14+08:00"
+      "summary": "科技網- 觀點 DIGITIMES",
+      "time": "2026-12-31T20:36:51+08:00"
+    },
+    {
+      "title": "議題精選：漲價大追蹤 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTno4SkdlcWQ0T1AzdkRVd21lN01OdDA1WTJuYXppQTBUUDF5NEJwUWZNSzU1ZnNITk9EZTdHa1JtZ0lZRFBQb1FNeWFfdjVTZ3BURzZHaU9ZcGRpckNsSnhSZTBrUVJybWNMcWVoTlh4ekt0d0ZtTm1heWVMY1JROVUzSk1LUnpGcXZ4M254aw?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：漲價大追蹤 DIGITIMES",
+      "time": "2026-12-31T20:36:45+08:00"
     },
     {
       "title": "〈2026封關〉南亞受惠AI電子材料需求強勁 年漲2倍為傳產表現最佳",
@@ -571,12 +587,12 @@
       "time": "2026-12-31T17:13:46+08:00"
     },
     {
-      "title": "科技網- 觀點 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXdKV2RobFE4eWVLQzBrcFV0YktLUHBWWVgyMDgzdldDTFF1bTg4ZmFfbWNzRUI3ejgxZzgtd0lzYnZMQlZEWnBrbzZBZHJ5TUVDSl9zQ0hTdDRDbk0tWGtOc0xSUUgyd0JkX1FZVzZQUE14Sy1xZDdMTmZiQWRLcjlUWXF5b2RPMWx6QVJDNXUtWXNnMFlEcmZIZ1BNejNrbkl3eU1fNml1T3Zk?oc=5",
+      "title": "議題精選：黃仁勳請辭 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGdXSnV3M0dqVDNJYThzMFF6bUpzRmhaa3ZUVDJfQ2tzSW5zNE5neTFFQUJwaW9nVmtMb0NmeFluaWxWYTJQNkdLSkZrQTE3eEs2Y2VfRWVoNGVKQTNqemlLdzE2Wm0tLVpTR3BsR3hzNjFNSXByNzc1U0JuLThfVXV5MXhFaG5MZUtUTnl4bw?oc=5",
       "source": "DigiTimes",
       "category": "媒體新聞",
-      "summary": "科技網- 觀點 DIGITIMES",
-      "time": "2026-12-31T17:13:09+08:00"
+      "summary": "議題精選：黃仁勳請辭 DIGITIMES",
+      "time": "2026-12-31T17:13:04+08:00"
     },
     {
       "title": "龔明鑫看好三大動能 明年經濟成長有望上看7% - 頭條新聞 - 新聞 - MoneyDJ理財網",
@@ -1027,14 +1043,6 @@
       "time": "2026-12-31T01:02:28+08:00"
     },
     {
-      "title": "議題精選：黃仁勳請辭 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ1pZZF9yTVVxTi1WVVE0TDBRZEgwZmVJeklNcXRaQkVaZXVDTWtGZkxLTkktbEp3elZTUzI5T1Bhc29ZSWJfOGc1emNEWXJHa3ZaeTRaXzJGaTNPUVA5RVh5NGpESHJvVHQzWFZUekFoc3lvd0lDM0NtT1c4UVVSQWdxTkRFX1A3RjlnZ0JXOA?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：黃仁勳請辭 DIGITIMES",
-      "time": "2026-12-31T00:39:42+08:00"
-    },
-    {
       "title": "議題精選：Tech Forum科技大勢2027 - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeG1ETXc2MUVsVU9uajRFNkVEeWJ0VW16ZjJjNm40bW1uQ0xjZzhvR3ZDeHNmWGozb0VlaTdUYlNlZ2ZNcC1zYTJ1RGRpd2pUNExneXlMTTZkdWtnNW5mdUZHQVNORktUQzRKZlhZRFlCX3ZaQzRlUUdEX1pWSXNpVDFsX2xuczRUbEI4WVdn?oc=5",
       "source": "DigiTimes",
@@ -1305,14 +1313,6 @@
       "category": "媒體新聞",
       "summary": "美國擴大先進封裝設備管制 非美系供應商成政策落實關鍵 DIGITIMES",
       "time": "2026-12-30T11:05:43+08:00"
-    },
-    {
-      "title": "靈巧手供應鏈加速成形 中系業者憑低價與模組化搶市 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mZWNaNkp0MHNIbFRRLWtramlBbjJzbmo3eFY5dnJvY2xmRmxsNGxBYjlnbEdBNVR1SHBPdEZIYVJud3kzbFpXbDRXMEZOaXZJMjhRTFhWOVFTeG9OYW9XdUJibFhzOWxjanh1OW5Cc1pWR2s?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "靈巧手供應鏈加速成形 中系業者憑低價與模組化搶市 DIGITIMES",
-      "time": "2026-12-30T10:40:11+08:00"
     },
     {
       "title": "4147 中裕｜中裕新藥就 TMB-365/TMB-380 臨床 2b 期中觀察結果 補充說明",
