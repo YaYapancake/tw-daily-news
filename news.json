@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T09:45:42.661737+08:00",
-  "count": 118,
+  "generated_at": "2027-01-02T10:35:11.182825+08:00",
+  "count": 119,
   "sources": [
     {
       "name": "證交所·新聞",
@@ -43,10 +43,10 @@
     {
       "name": "鉅亨網·台股",
       "ok": true,
-      "n": 10,
+      "n": 11,
       "note": "官方 RSS",
       "latest_date": "2027-01-02",
-      "msg": "最新發布 2027-01-02 · 10 則（原始 10，過期 0，雜訊 0）"
+      "msg": "最新發布 2027-01-02 · 11 則（原始 11，過期 0，雜訊 0）"
     },
     {
       "name": "鉅亨網·頭條",
@@ -54,7 +54,7 @@
       "n": 25,
       "note": "官方 RSS",
       "latest_date": "2027-01-02",
-      "msg": "最新發布 2027-01-02 · 25 則（原始 51，過期 0，雜訊 0）"
+      "msg": "最新發布 2027-01-02 · 25 則（原始 54，過期 0，雜訊 0）"
     },
     {
       "name": "MoneyDJ",
@@ -82,6 +82,30 @@
     }
   ],
   "items": [
+    {
+      "title": "CNN：美國、以色列襲擊伊朗 將持續3至7天",
+      "link": "https://news.cnyes.com/news/id/6711638",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "據美國《CNN》報導，五名知情人士透露，美國和以色列此次對伊朗發動的聯合軍事行動預計將持續數天。 其中一名消息人士說，此次行動是美以大規模恢復軍事行動。一名熟悉行動計畫的以色列消息人士稱，此次軍事行動預料將持續3至7天。 美國總統川普1日也說，對伊朗的軍事打擊「遠未結束」。行動動用了B-1轟炸機",
+      "time": "2027-01-02T10:13:07+08:00"
+    },
+    {
+      "title": "美國對伊朗使用「炸彈之母」美軍十年來首次動用",
+      "link": "https://news.cnyes.com/news/id/6711615",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美國媒體1日援引美軍官員的話報導，美軍在對伊朗軍事行動中使用了被稱為「炸彈之母」的GBU-43炸彈，這是美軍十年來首次使用該炸彈。 上一次美軍動用是2017年在阿富汗，針對極端組織「伊斯蘭國」一處地下設施。炸彈是從一架美軍C-130飛機上投放到伊朗伊斯蘭革命衛隊基地。 美國總統川普1日說，對伊朗",
+      "time": "2027-01-02T10:04:09+08:00"
+    },
+    {
+      "title": "台網通廠資安升級不只PQC 歐盟CRA上路催生新一波驗證商機",
+      "link": "https://news.cnyes.com/news/id/6711465",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "歐盟CRA將於12月11日全面實施，路由器、交換器、防火牆納管，產品設計到上市後維護都須符資安要求 友訊今年啟動銷歐產品第三方驗證；東擎已取得合規驗證，啓碁、中磊、智易、合勤控加速布局PQC與資安商機",
+      "time": "2027-01-02T09:50:02+08:00"
+    },
     {
       "title": "〈熱門股〉人形機器人夯！全球傳動12月大漲68% 外資持股比飆上19%",
       "link": "https://news.cnyes.com/news/id/6711283",
@@ -161,6 +185,14 @@
       "category": "媒體新聞",
       "summary": "外資淨空單增加就是看空台股？期交所董座破除迷思還得看這2大關鍵- 證券 工商時報",
       "time": "2027-01-02T07:17:00+08:00"
+    },
+    {
+      "title": "議題精選：Elon Musk AI帝國夢暫告吹 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2FTSjYyX0N3d3RGUF8wdVdrX1g3T3h5aFZBMDd6RVU2UWRUa0tPRG5QWHlNWnJSeDVTd0VYVmdSX1ViMUplOS1mWU52NWZ5S1hiVVJkQUJmUFFHUm1GR2JTZkdkLWs0ZEluNUJLcU5VZFZpT0FGY0VjRnVlQVlBdkExMDdXWlBGNVVHUWlNbW4?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：Elon Musk AI帝國夢暫告吹 DIGITIMES",
+      "time": "2027-01-02T02:37:16+08:00"
     },
     {
       "title": "《跌勢美股特報》AXTI,UAA等2檔 - MoneyDJ理財網",
@@ -539,14 +571,6 @@
       "time": "2027-01-01T10:00:03+08:00"
     },
     {
-      "title": "馬斯克2026年身家估增4000億美元！特斯拉全年跌13% SpaceX首日開盤買進也僅小賺",
-      "link": "https://news.cnyes.com/news/id/6710940",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "馬斯克身家逾1兆美元，2026年估增約4,000億美元；SpaceX與xAI股權增值抵銷特斯拉持股損失。 SpaceX 2026/6/12以150美元上市、年底收152.34美元；特斯拉全年跌約13%，近五年累計僅漲11%，落後標普500逾40個百分點。",
-      "time": "2027-01-01T09:30:04+08:00"
-    },
-    {
       "title": "6933 AMAX-KY｜公告本公司2026年度限制員工權利新股增資基準日",
       "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
       "source": "證交所·重大訊息",
@@ -571,14 +595,6 @@
       "time": "2027-01-01T09:10:04+08:00"
     },
     {
-      "title": "AI網攻席捲美國！維吉尼亞州機關遭駭 全美第五州宣布緊急狀態",
-      "link": "https://news.cnyes.com/news/id/6710933",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "美國維吉尼亞州因社會服務與野生動物主管機關遭到網路攻擊，州長Abigail Spanberger周四(12月31日)宣布進入緊急狀態，成為2026年12月以來，全美第五個因網攻採取類似措施的州。 州長在聲明中表示，這項行政命令讓州政府得以迅速調度資源，支援資安應變，包括授權緊急採購及動員維吉尼亞州",
-      "time": "2027-01-01T08:50:03+08:00"
-    },
-    {
       "title": "議題精選：漲價大追蹤 - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzMzNWZWbXMtd1dSX3BJOGxJVlhFb1ZObHMzYi05LURUd1RuNXFwdkFQUDFzdVVRLTZMQVpqSTVJUF8wVEhNTXAzNUxudldXM0Vva1V0ZVFod3VHU3hiTFE2akZZaThndFhxYjZCN0pocHZmeXYwcV9ZUS1Gd1lqR01fRV9jenNTaGRBR3NQQ1o?oc=5",
       "source": "DigiTimes",
@@ -593,14 +609,6 @@
       "category": "媒體新聞",
       "summary": "台股2026年封關收38,835.27點，全年大漲9,871.67點、漲幅34.08%，改寫歷年最大年度漲點紀錄。 證交所統計，2026年底上市總市值達127兆3,703.58億元，全年成交金額233兆9,284.42億元；外資及陸資累計賣超3兆5,080.44億元。",
       "time": "2027-01-01T08:10:06+08:00"
-    },
-    {
-      "title": "議題精選：Elon Musk AI帝國夢暫告吹 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNEtLRGVlcVRTNnJUMEJuUFBTRW1SdjEwejdPbWZ6UUdIT3lONFhtXzA1SXIxY3ZRNXhNRzJud2JFSC1mWDI2SlA4QzlteEU0VWRhVDd6MDBRSURqTUZKVDVXampGaGVESm1Lb2QzUFBJZmU1UHpIelJvOFFXZlhZUTVEMzZSQU8zVGtCZW1oNA?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：Elon Musk AI帝國夢暫告吹 DIGITIMES",
-      "time": "2027-01-01T07:39:57+08:00"
     },
     {
       "title": "東泥 - 分時圖 - MoneyDJ理財網",
@@ -971,6 +979,14 @@
       "time": "2026-12-31T14:02:27+08:00"
     },
     {
+      "title": "美股指數期貨最新報價 11:38 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnAyS3NicktIRXBHZ09OWWdCeW9sNjVwd2dIT2VuOXk5d2FtbHlSak9FMkN1RTZueHZGaEFtLXF0Q3NQOGowQndRUmI4ZW9JNDBaZmp0aEh1dFR2NnYzcFRMNm1ScmdidDBfSS1sZGdWOEpsSk1Xb3Zkc0NnYjU3bU82azA4SjFuZG1ZU2JLR09KUQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "美股指數期貨最新報價 11:38 - 頭條新聞 - 新聞 MoneyDJ理財網",
+      "time": "2026-12-31T11:56:00+08:00"
+    },
+    {
       "title": "6284 佳邦｜澄清媒體報導",
       "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
       "source": "櫃買·重大訊息",
@@ -985,14 +1001,6 @@
       "category": "媒體新聞",
       "summary": "敬鵬聚焦車用高階化 AI及航太添成長動能 - 頭條新聞 - 新聞 MoneyDJ理財網",
       "time": "2026-12-31T10:42:00+08:00"
-    },
-    {
-      "title": "美股指數期貨最新報價 9:37 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdXJQNnVRVzktRHlLQTh2aFUwODdVYkF1ZnpyMWt5SDRXWlBTZFhNSlYzVm1ZdmVtOUxHb29OanlLNW9ydW1TeF8xcHFfeFNnLXAzMk0zU3hhN0sydVIxeFFJT0tnXzN4UUlwaHJFUjl3RFdqV3QzaHkzXzhOVlhvZmRnU0hWM0JPRGZGSnJCLUJ6dw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "美股指數期貨最新報價 9:37 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T09:48:00+08:00"
     },
     {
       "title": "6870 騰雲*｜公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
