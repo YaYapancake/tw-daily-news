@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T08:28:54.808156+08:00",
-  "count": 117,
+  "generated_at": "2027-01-02T09:45:42.661737+08:00",
+  "count": 118,
   "sources": [
     {
       "name": "證交所·新聞",
@@ -43,10 +43,10 @@
     {
       "name": "鉅亨網·台股",
       "ok": true,
-      "n": 9,
+      "n": 10,
       "note": "官方 RSS",
-      "latest_date": "2027-01-01",
-      "msg": "最新發布 2027-01-01 · 9 則（原始 9，過期 0，雜訊 0）"
+      "latest_date": "2027-01-02",
+      "msg": "最新發布 2027-01-02 · 10 則（原始 10，過期 0，雜訊 0）"
     },
     {
       "name": "鉅亨網·頭條",
@@ -54,7 +54,7 @@
       "n": 25,
       "note": "官方 RSS",
       "latest_date": "2027-01-02",
-      "msg": "最新發布 2027-01-02 · 25 則（原始 86，過期 0，雜訊 1）"
+      "msg": "最新發布 2027-01-02 · 25 則（原始 51，過期 0，雜訊 0）"
     },
     {
       "name": "MoneyDJ",
@@ -83,12 +83,60 @@
   ],
   "items": [
     {
-      "title": "盤中速報 - C98大跌18.72%，報0.008美元",
-      "link": "https://news.cnyes.com/news/id/6711578",
+      "title": "〈熱門股〉人形機器人夯！全球傳動12月大漲68% 外資持股比飆上19%",
+      "link": "https://news.cnyes.com/news/id/6711283",
+      "source": "鉅亨網·台股",
+      "category": "媒體新聞",
+      "summary": "傳動元件大廠全球傳動(4540-TW)2026年封關日強勢攻上漲停價81.1元，創近 8 年新高，單周大漲19.09%，12月累計飆漲68.61%，成為年底盤面機器人族群焦點。在外資強力認養下，單月持股比率由5.09%激增至19.4%，籌碼高度集中。基本面除受惠螺桿供應吃緊、公司預告2027年營收拚",
+      "time": "2027-01-02T09:40:06+08:00"
+    },
+    {
+      "title": "2027年AI如何改變科技業徵才？ 初階程式設計師招募大減 為何資深人才需求仍穩",
+      "link": "https://news.cnyes.com/news/id/6707894",
       "source": "鉅亨網·頭條",
       "category": "媒體新聞",
-      "summary": "C98(C98)在過去 24 小時內跌幅超過18.72%，最新價格0.008美元，總成交量達0.05億美元，總市值0.08億美元，目前市值排名第 179 名。近 1 日最高價：0.01美元，近 1 日最低價：0.008美元，流通供給量：999,998,884。Coin98 是一家來自越南的區塊鏈軟體",
-      "time": "2027-01-02T08:20:20+08:00"
+      "summary": "科技公司導入AI後，初階程式設計師招募大減，資深職缺維持穩定，企業更看重經驗與學歷。 資料中心擴建帶動美國2026年營建業淨增10萬人，但2027年融資恐轉難，且AI與網攻可能拖累生產力。",
+      "time": "2027-01-02T09:30:04+08:00"
+    },
+    {
+      "title": "大摩：AI晶片融資規模2027年看增135%至3500億美元！高盛估超越資料中心融資",
+      "link": "https://news.cnyes.com/news/id/6711315",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "摩根士丹利估2027年全球AI晶片融資規模達3,500億美元，企業信貸將轉向以半導體作抵押 CoreWeave去年12月與摩根士丹利等簽43.47億美元貸款，金融機構已開始衡量GPU抵押價值",
+      "time": "2027-01-02T09:00:07+08:00"
+    },
+    {
+      "title": "穆吉塔巴生死未卜！《紐時》：伊朗最高領袖疑似藏身地遭轟炸",
+      "link": "https://news.cnyes.com/news/id/6711595",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美以週六凌晨空襲伊朗東北馬什哈德，傳鎖定伊朗最高領袖穆吉塔巴，行動結果未明。 伊朗軍方已進入高度戒備並轉移高層至地堡，美以攻勢疑已劍指伊朗政權核心。",
+      "time": "2027-01-02T08:55:33+08:00"
+    },
+    {
+      "title": "《強勢美股特報》CHRW,CVX,ACN,FSLR等7檔 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51WFJMT241LXh4WVU1a3RqRFlaaGViekMzYlVXVHFVTm4xXzU4dzJtSF9MZWxWVTJJYkR6VDRBV1o1aGNkT1ZSbjk2NldQYUNEYWVseGtlNmZ3bUVJeVd0TEVRd3FtdG42WGg2cHB0OGhYV2tNd1E?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "《強勢美股特報》CHRW,CVX,ACN,FSLR等7檔 MoneyDJ理財網",
+      "time": "2027-01-02T08:45:03+08:00"
+    },
+    {
+      "title": "為何重啟空襲伊朗？川普驚曝德黑蘭密謀暗殺自己、策劃化學武器攻擊",
+      "link": "https://news.cnyes.com/news/id/6711593",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "川普證實美國對伊朗發動飛彈、空襲及無人機攻擊，稱規模在現代軍事史上罕見。 川普指控伊朗策劃暗殺美國政要、散布芬太尼，並威脅全球能源與航運；未提供證據。",
+      "time": "2027-01-02T08:39:57+08:00"
+    },
+    {
+      "title": "有400萬美元不敢退休！76歲仍在上班 5封熱門理財來信談揭人性難題",
+      "link": "https://news.cnyes.com/news/id/6708554",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "60多歲夫妻有400萬美元仍不敢退休，丈夫拒絕8,000美元義大利旅行，爭點在何時退休、如何花錢 MarketWatch Moneyist 2026熱門來信還包括父母房產翻修費、遺囑挑戰與76歲沃爾瑪員工繳薪資稅",
+      "time": "2027-01-02T08:30:04+08:00"
     },
     {
       "title": "川普下令大規模轟炸伊朗！飛彈、戰機、無人機齊出 德黑蘭防空系統啟動",
@@ -113,30 +161,6 @@
       "category": "媒體新聞",
       "summary": "外資淨空單增加就是看空台股？期交所董座破除迷思還得看這2大關鍵- 證券 工商時報",
       "time": "2027-01-02T07:17:00+08:00"
-    },
-    {
-      "title": "盤中速報 - C98大跌18.81%，報0.008美元",
-      "link": "https://news.cnyes.com/news/id/6711535",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "C98(C98)在過去 24 小時內跌幅超過18.81%，最新價格0.008美元，總成交量達0.09億美元，總市值0.08億美元，目前市值排名第 178 名。近 1 日最高價：0.012美元，近 1 日最低價：0.008美元，流通供給量：999,998,884。Coin98 是一家來自越南的區塊鏈軟",
-      "time": "2027-01-02T05:20:19+08:00"
-    },
-    {
-      "title": "盤中速報 - TLM大漲13.82%，報0.0008美元",
-      "link": "https://news.cnyes.com/news/id/6711507",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "TLM(TLM)在過去 24 小時內漲幅超過13.82%，最新價格0.0008美元，總成交量達0.03億美元，總市值0.05億美元，目前市值排名第 196 名。近 1 日最高價：0.00094美元，近 1 日最低價：0.0007美元，流通供給量：6,505,091,730。Alien Worlds是",
-      "time": "2027-01-02T03:05:20+08:00"
-    },
-    {
-      "title": "盤中速報 - Quant大漲8.67%，報123.33美元",
-      "link": "https://news.cnyes.com/news/id/6711506",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "Quant(QNT)在過去 24 小時內漲幅超過8.67%，最新價格123.33美元，總成交量達0.04億美元，總市值14.89億美元，目前市值排名第 22 名。近 1 日最高價：123.92美元，近 1 日最低價：112.79美元，流通供給量：12,072,738。歷史漲跌幅 近 1 週：-",
-      "time": "2027-01-02T03:05:20+08:00"
     },
     {
       "title": "《跌勢美股特報》AXTI,UAA等2檔 - MoneyDJ理財網",
@@ -187,20 +211,12 @@
       "time": "2027-01-02T02:16:18+08:00"
     },
     {
-      "title": "盤中速報 - Ethena大漲8.26%，報0.13美元",
-      "link": "https://news.cnyes.com/news/id/6711482",
-      "source": "鉅亨網·頭條",
+      "title": "議題精選：黃仁勳復職 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnFfWUNZb0NnTGhZSmNZME95azNLaXZNRVkzRGVhRkJGTzk1UWltZkR3eXluOU1fQXlZbVBlaVk3S210dktMYmlDMWNqNTdFTEVhaHAtUWZqT2llYTl4WUVRQ1ZVMXlDdUh1TFRsUGZ5bjdtbXVBbUowYU9yOGdmZDNnQTNBeDhiY2U3N1NQUQ?oc=5",
+      "source": "DigiTimes",
       "category": "媒體新聞",
-      "summary": "Ethena(ENA)在過去 24 小時內漲幅超過8.26%，最新價格0.13美元，總成交量達0.22億美元，總市值11.13億美元，目前市值排名第 25 名。近 1 日最高價：0.13美元，近 1 日最低價：0.12美元，流通供給量：8,492,187,500。歷史漲跌幅 近 1 週：-0.",
-      "time": "2027-01-02T01:35:18+08:00"
-    },
-    {
-      "title": "盤中速報 - NEAR大漲8.58%，報2.722美元",
-      "link": "https://news.cnyes.com/news/id/6711478",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "NEAR(NEAR)在過去 24 小時內漲幅超過8.58%，最新價格2.722美元，總成交量達0.53億美元，總市值34.44億美元，目前市值排名第 15 名。近 1 日最高價：2.732美元，近 1 日最低價：2.467美元，流通供給量：1,289,487,540。NEAR剛開始在2017年是個A",
-      "time": "2027-01-02T01:20:20+08:00"
+      "summary": "議題精選：黃仁勳復職 DIGITIMES",
+      "time": "2027-01-02T01:41:13+08:00"
     },
     {
       "title": "搜尋 - Research - DIGITIMES",
@@ -209,22 +225,6 @@
       "category": "媒體新聞",
       "summary": "搜尋 - Research DIGITIMES",
       "time": "2027-01-02T01:11:51+08:00"
-    },
-    {
-      "title": "盤中速報 - 恩金幣大跌15.18%，報0.018美元",
-      "link": "https://news.cnyes.com/news/id/6711457",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "恩金幣(ENJ)在過去 24 小時內跌幅超過15.18%，最新價格0.018美元，總成交量達0.04億美元，總市值0.35億美元，目前市值排名第 115 名。近 1 日最高價：0.021美元，近 1 日最低價：0.018美元，流通供給量：1,938,579,843。Enjin Coin是Enjin的",
-      "time": "2027-01-02T00:05:17+08:00"
-    },
-    {
-      "title": "盤中速報 - C98大漲10.73%，報0.008美元",
-      "link": "https://news.cnyes.com/news/id/6711456",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "C98(C98)在過去 24 小時內漲幅超過10.73%，最新價格0.008美元，總成交量達0.11億美元，總市值0.08億美元，目前市值排名第 181 名。近 1 日最高價：0.012美元，近 1 日最低價：0.007美元，流通供給量：999,998,884。Coin98 是一家來自越南的區塊鏈軟",
-      "time": "2027-01-02T00:05:17+08:00"
     },
     {
       "title": "主動統一千里馬 (00428A.TW) - MoneyDJ理財網",
@@ -265,14 +265,6 @@
       "category": "媒體新聞",
       "summary": "2027年開年第一天，「安徽衛視跨年主持人演員觀眾都是AI」的詞條衝上微博熱搜榜。 社交平台上，不少網友分享了晚會片段——AI主持人、AI演員，甚至連台下觀眾都是AI生成的虛擬面孔。",
       "time": "2027-01-01T21:39:05+08:00"
-    },
-    {
-      "title": "盤中速報 - AMP大跌17.88%，報0美元",
-      "link": "https://news.cnyes.com/news/id/6711377",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "AMP(AMP)在過去 24 小時內跌幅超過17.88%，最新價格0美元，總成交量達0.06億美元，總市值0.39億美元，目前市值排名第 107 名。近 1 日最高價：0美元，近 1 日最低價：0美元，流通供給量：84,282,148,486。歷史漲跌幅 近 1 週：-3.95% 近 1",
-      "time": "2027-01-01T20:50:19+08:00"
     },
     {
       "title": "6446 藥華藥｜本公司已向美國FDA申請進行PD-1-IL-2v雙特異性抗體 融合蛋白PEC3001用於治療末期實體腫瘤患者之第一期臨床",
@@ -339,84 +331,28 @@
       "time": "2027-01-01T18:10:03+08:00"
     },
     {
-      "title": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過12.6億美元，BETA(BETA)24小時漲幅達64%",
-      "link": "https://news.cnyes.com/news/id/6711281",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "指標幣種：比特幣(BTC)現報價格49,500.78美元，24小時漲跌幅-3.15%；以太幣(ETH)現報價格1,606.26美元，24小時漲跌幅-2.06%。亮點幣種：USDC(USDC)24小時成交量達12.6億美元；比特幣(BTC)24小時成交量達10.05億美元；以太幣(ETH)24小時成交",
-      "time": "2027-01-01T17:15:19+08:00"
-    },
-    {
-      "title": "盤後速報 - 主動聯博全球非投(00984D)次交易(4)日除息0.09元，參考價9.55元",
-      "link": "https://news.cnyes.com/news/id/6711276",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "主動聯博全球非投(00984D-TW)次交易(4)日將進行除息交易，其中每股配發現金股利0.09元。首日參考價為9.55元，相較今日收盤價9.63元，息值合計為0.09元，股息殖利率0.88%。歷史股利發放 除權息日 除權息前股價",
-      "time": "2027-01-01T17:05:25+08:00"
-    },
-    {
-      "title": "盤後速報 - 大華優利美A債15(00984B)次交易(4)日除息0.08元，參考價15.7元",
-      "link": "https://news.cnyes.com/news/id/6711275",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "大華優利美A債15(00984B-TW)次交易(4)日將進行除息交易，其中每股配發現金股利0.08元。首日參考價為15.7元，相較今日收盤價15.78元，息值合計為0.08元，股息殖利率0.53%。歷史股利發放 除權息日 除權息前股",
-      "time": "2027-01-01T17:05:25+08:00"
-    },
-    {
-      "title": "盤後速報 - 大華優利美公債20(00983B)次交易(4)日除息0.07元，參考價15.08元",
-      "link": "https://news.cnyes.com/news/id/6711274",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "大華優利美公債20(00983B-TW)次交易(4)日將進行除息交易，其中每股配發現金股利0.07元。首日參考價為15.08元，相較今日收盤價15.15元，息值合計為0.07元，股息殖利率0.44%。歷史股利發放 除權息日 除權息前",
-      "time": "2027-01-01T17:05:24+08:00"
-    },
-    {
-      "title": "盤後速報 - 統一ESG投等債15+(00966B)次交易(4)日除息0.07元，參考價13.34元",
-      "link": "https://news.cnyes.com/news/id/6711273",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "統一ESG投等債15+(00966B-TW)次交易(4)日將進行除息交易，其中每股配發現金股利0.07元。首日參考價為13.34元，相較今日收盤價13.41元，息值合計為0.07元，股息殖利率0.51%。歷史股利發放 除權息日 除權",
-      "time": "2027-01-01T17:05:22+08:00"
-    },
-    {
-      "title": "盤後速報 - 大華投等美債15Y+(00959B)次交易(4)日除息0.05元，參考價8.95元",
-      "link": "https://news.cnyes.com/news/id/6711272",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "大華投等美債15Y+(00959B-TW)次交易(4)日將進行除息交易，其中每股配發現金股利0.05元。首日參考價為8.95元，相較今日收盤價9.00元，息值合計為0.05元，股息殖利率0.53%。歷史股利發放 除權息日 除權息前股",
-      "time": "2027-01-01T17:05:21+08:00"
-    },
-    {
-      "title": "盤後速報 - 凱基A級公司債(00950B)次交易(4)日除息0.07元，參考價13.69元",
-      "link": "https://news.cnyes.com/news/id/6711271",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "凱基A級公司債(00950B-TW)次交易(4)日將進行除息交易，其中每股配發現金股利0.07元。首日參考價為13.69元，相較今日收盤價13.75元，息值合計為0.07元，股息殖利率0.47%。歷史股利發放 除權息日 除權息前股價",
-      "time": "2027-01-01T17:05:20+08:00"
-    },
-    {
-      "title": "盤後速報 - 統一台灣高息動能(00939)次交易(4)日除息0.15元，參考價20.56元",
-      "link": "https://news.cnyes.com/news/id/6711270",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "統一台灣高息動能(00939-TW)次交易(4)日將進行除息交易，其中每股配發現金股利0.15元。首日參考價為20.56元，相較今日收盤價20.71元，息值合計為0.15元，股息殖利率0.72%。歷史股利發放 除權息日 除權息前股價",
-      "time": "2027-01-01T17:05:20+08:00"
-    },
-    {
-      "title": "盤後速報 - 主動中信台灣收益(00406A)次交易(4)日除息0.14元，參考價6.13元",
-      "link": "https://news.cnyes.com/news/id/6711269",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "主動中信台灣收益(00406A-TW)次交易(4)日將進行除息交易，其中每股配發現金股利0.14元。首日參考價為6.13元，相較今日收盤價6.27元，息值合計為0.14元，股息殖利率2.2%。歷史股利發放 除權息日 除權息前股價",
-      "time": "2027-01-01T17:05:19+08:00"
-    },
-    {
       "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
       "link": "https://news.cnyes.com/news/id/6711153",
       "source": "鉅亨網·台股",
       "category": "媒體新聞",
       "summary": "AI需求推升先進製程與封裝，台積電2奈米、3奈米、5奈米產能利用率約97%，2026年營收估1760億美元、年增44%。 2026年第四季全球晶圓代工增量近90%由台積電貢獻，CoWoS封裝仍吃緊，台積電並外包給AMKR、SPIL。",
       "time": "2027-01-01T16:50:14+08:00"
+    },
+    {
+      "title": "輝達力挺Starcloud獲FCC放行！擬營運最多8.8萬顆衛星 打造太空資料中心",
+      "link": "https://news.cnyes.com/news/id/6711094",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美國聯邦通訊委員會(FCC)已核准輝達(NVDA-US)投資的新創公司Starcloud營運最多8.8萬顆衛星，用於建置軌道資料中心網路，是FCC第二度核准此類計畫。 FCC已在2026年11月批准SpaceX(SPCX-US)發射最多100萬顆衛星，用於執行複雜的人工智慧(AI)運算。 Spa",
+      "time": "2027-01-01T16:44:39+08:00"
+    },
+    {
+      "title": "Reddit執行長看好AI將創造更多工作 而非減少就業機會",
+      "link": "https://news.cnyes.com/news/id/6710926",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Pew調查：71%美國成年人認為AI將使未來20年工作減少，高於2024年的64%。 Reddit執行長Huffman稱AI會催生創業潮、擴大就業；WEF估2030年淨增7,800萬職位。",
+      "time": "2027-01-01T16:44:38+08:00"
     },
     {
       "title": "議題精選：美國AI基建選後變局 - DIGITIMES",
@@ -433,6 +369,22 @@
       "category": "媒體新聞",
       "summary": "理財行事曆-台股 MoneyDJ理財網",
       "time": "2027-01-01T16:02:53+08:00"
+    },
+    {
+      "title": "議題精選：Tech Forum科技大勢2027 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVdyUEFZMkx5dEtERzNrZmNmODN5eDlnSmlaWmhOTjhVTHc5Y0NpSzlnU3hfOHk5d2t4WXZKMm9VY0Q1dXJkM1h3Qm8tcEh1VXRDSjRVV2JjTS1jWVhuNFJGUjZKSW43RmM1b1hZRk41MWRzRk9MMlE4ZnlrRS1NeWhPU0ZURnRBdjU2SlN3?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：Tech Forum科技大勢2027 DIGITIMES",
+      "time": "2027-01-01T14:37:55+08:00"
+    },
+    {
+      "title": "北京揚言反制！川普簽新法：中國汽車恐2042年前難進美國",
+      "link": "https://news.cnyes.com/news/id/6711137",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "中國商務部反對川普簽署禁中國汽車入美法案，稱將採取反制措施，捍衛國家主權、安全及發展利益。 法案擬限制中國汽車至少至2042年進入美國市場，可能令中國車廠長期無法切入美國市場。",
+      "time": "2027-01-01T14:10:03+08:00"
     },
     {
       "title": "Dimensional美國大型公司投資組合ETF - 績效 - ETF - MoneyDJ理財網",
@@ -467,6 +419,14 @@
       "time": "2027-01-01T13:20:03+08:00"
     },
     {
+      "title": "去年輸家能翻身嗎？2027年《巴隆》點名比特幣、黃金、長債與天然氣",
+      "link": "https://news.cnyes.com/news/id/6710942",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "比特幣2026年跌約45%至5萬美元下方、黃金跌17%；《巴隆》看好2027年反彈 長債、大型成長股、中國與部分新興市場、天然氣2026年走弱，暖冬與美元走勢成關鍵",
+      "time": "2027-01-01T12:51:34+08:00"
+    },
+    {
       "title": "2540 愛山林｜公告本公司普通公司債(B86311)受託人及代理還本付息機構 異動",
       "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
       "source": "證交所·重大訊息",
@@ -481,6 +441,14 @@
       "category": "媒體新聞",
       "summary": "行動裝置與關鍵零組件- Research DIGITIMES",
       "time": "2027-01-01T12:43:25+08:00"
+    },
+    {
+      "title": "輝達創2022年來最差年度表現 華爾街看好2027年強勢反彈",
+      "link": "https://news.cnyes.com/news/id/6710928",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "輝達2026年股價跌逾27%，市值降至3.2兆美元，華爾街仍看好新年反彈 公司強化晶片出口合規、縮減客戶融資，分析師估帶動本益比與回購題材",
+      "time": "2027-01-01T12:25:27+08:00"
     },
     {
       "title": "台股2026全年大漲近萬點、龔明鑫估今年GDP保6衝7、景氣燈號連12紅 本周大事回顧",
@@ -499,12 +467,36 @@
       "time": "2027-01-01T12:02:00+08:00"
     },
     {
+      "title": "中國法院宣告恒大地產破產 1.2兆人民幣債權恐難追回",
+      "link": "https://news.cnyes.com/news/id/6711072",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "廣州中院12月31日裁定恒大地產集團破產，因無法清償債務且資產不足；8月受理清算申請，現未收到重整或和解申請。 債權人申報債權約1.2兆元人民幣、帳上現金僅3.8億元；恒大母公司另涉香港清算，2025年8月已從港交所下市。",
+      "time": "2027-01-01T11:50:04+08:00"
+    },
+    {
       "title": "萬元紅包搶先領！第一批458萬人1/26先入帳 莊翠雲曝5大領取管道時程",
       "link": "https://news.cnyes.com/news/id/6711080",
       "source": "鉅亨網·台股",
       "category": "媒體新聞",
       "summary": "財長莊翠雲稱116年普發現金1萬元，約458萬人1/26直接入帳，另有ATM、郵局等5管道，領取至116/8/31 財政部推所得稅減稅與國安基金擴大至1兆元，莊翠雲估116年5月報稅更有感，盼穩市並提振民眾信心",
       "time": "2027-01-01T11:30:45+08:00"
+    },
+    {
+      "title": "專家預測比特幣2027上看8萬美元 另兩種加密幣漲幅更勝一籌",
+      "link": "https://news.cnyes.com/news/id/6710961",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Qureshi估比特幣2027年底80,000美元，且中本聰持幣爭議恐引發內部衝突、壓抑BTC走勢。 FalconX稱Zcash、Pearl將較BTC更強；Zcash ETF週流入2,050萬美元居首。",
+      "time": "2027-01-01T11:30:27+08:00"
+    },
+    {
+      "title": "AI熱潮帶動 南韓出口創53年來最佳年度表現",
+      "link": "https://news.cnyes.com/news/id/6711071",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "南韓12月出口年增103.3%至1,413億美元，創單月新高，連19個月成長，優於預期 AI投資推升半導體出口增258.5%、電腦增421.9%；2026年出口成長68.2%，貿易順差創高",
+      "time": "2027-01-01T11:04:59+08:00"
     },
     {
       "title": "幸福職場大禮包！企業托育年補助加碼至150萬享200%抵稅 首期申請到「這天」",
@@ -521,6 +513,38 @@
       "category": "媒體新聞",
       "summary": "《跌勢美股特報》MU等1檔 - 頭條新聞 - 新聞 MoneyDJ理財網",
       "time": "2027-01-01T11:01:00+08:00"
+    },
+    {
+      "title": "美晶片出口管制法案生效在即 中國半導體產業界如何因應？",
+      "link": "https://news.cnyes.com/news/id/6710331",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美《2026年出口管制現代化法案》生效在即，將晶片管制從行政裁量轉為法律框架，BIS細則待出，審批與許可不確定性升高。 法案鎖定先進晶片、浸沒式DUV、先進封裝與原廠維保；輝達B200/B300、Rubin恐受限，中國晶圓廠與算力採購擴產承壓。",
+      "time": "2027-01-01T11:00:02+08:00"
+    },
+    {
+      "title": "Fed先升後降恐成2027年最大意外！花旗看6月起降息三次 高盛估11月啟動",
+      "link": "https://news.cnyes.com/news/id/6710943",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Fed官員多預估2027年再升2至3碼；花旗、高盛則看好上半年後轉向降息。 花旗估核心PCE壓力緩解、AI支出降溫，若經濟放緩，Fed恐提前轉向。",
+      "time": "2027-01-01T10:30:13+08:00"
+    },
+    {
+      "title": "交易員預期聯準會6月前升息3次 通膨風險升高",
+      "link": "https://news.cnyes.com/news/id/6710927",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "交易員押注Fed明年上半年升息3次、每次1碼；利率期貨預期1月、3月與6月升息。 油價飆升與通膨、勞動市場穩定推升升息預期，川普續施壓Fed降息。",
+      "time": "2027-01-01T10:00:03+08:00"
+    },
+    {
+      "title": "馬斯克2026年身家估增4000億美元！特斯拉全年跌13% SpaceX首日開盤買進也僅小賺",
+      "link": "https://news.cnyes.com/news/id/6710940",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "馬斯克身家逾1兆美元，2026年估增約4,000億美元；SpaceX與xAI股權增值抵銷特斯拉持股損失。 SpaceX 2026/6/12以150美元上市、年底收152.34美元；特斯拉全年跌約13%，近五年累計僅漲11%，落後標普500逾40個百分點。",
+      "time": "2027-01-01T09:30:04+08:00"
     },
     {
       "title": "6933 AMAX-KY｜公告本公司2026年度限制員工權利新股增資基準日",
@@ -545,6 +569,14 @@
       "category": "媒體新聞",
       "summary": "和碩(4938-TW)積極布局伺服器業務，目標今年打入Hyperscale CSP，相關業績可望倍數成長。此外，近日歐盟汽車技術委員會(TCMV)已批准於歐洲使用特斯拉(TSLA-US)自動輔助駕駛系統(FSD)，和碩有望受惠，激勵和碩本周漲逾1成，並重返90元關卡。 和碩本周漲10.",
       "time": "2027-01-01T09:10:04+08:00"
+    },
+    {
+      "title": "AI網攻席捲美國！維吉尼亞州機關遭駭 全美第五州宣布緊急狀態",
+      "link": "https://news.cnyes.com/news/id/6710933",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美國維吉尼亞州因社會服務與野生動物主管機關遭到網路攻擊，州長Abigail Spanberger周四(12月31日)宣布進入緊急狀態，成為2026年12月以來，全美第五個因網攻採取類似措施的州。 州長在聲明中表示，這項行政命令讓州政府得以迅速調度資源，支援資安應變，包括授權緊急採購及動員維吉尼亞州",
+      "time": "2027-01-01T08:50:03+08:00"
     },
     {
       "title": "議題精選：漲價大追蹤 - DIGITIMES",
@@ -595,28 +627,12 @@
       "time": "2027-01-01T05:16:05+08:00"
     },
     {
-      "title": "議題精選：黃仁勳復職 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1Zxa0pSYkRCYWQ0NjM2b3haTUZXOGxQNnIxaWdtLWNDdnh1TU16TXBxUkdqT3R5VjJFOVNWbWo5cTI2TmdRS2xfMVprUGlkV0VMZTJKMnR4NmZIczQydGtESlRpVWVibXVYY1dOTC11c3llOENoYm1wcC1HNXRvejNTdWI1QVRXRXZpc1pNTQ?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：黃仁勳復職 DIGITIMES",
-      "time": "2027-01-01T05:08:33+08:00"
-    },
-    {
       "title": "《跌勢美股特報》PRM,LFST等2檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNckZzMU1lSU9iZXNZVEttX2VvVEtIOVNKRXZ6Y1dnQ1J2NTZ2TlJGczc1T2E5ZkVMWVAxSHBmRUc2X3Y4Qm5MdVNmcm5fdTE1dHJVeUNmVmo2SU9qVGowYlpJS2plOEItVG1Hb2lHbzc3WDFlUE04MzE4ajZkVDNSdS1MSUg3dnc4Wm5xdGdHY2pkQQ?oc=5",
       "source": "MoneyDJ",
       "category": "媒體新聞",
       "summary": "《跌勢美股特報》PRM,LFST等2檔 - 頭條新聞 - 新聞 MoneyDJ理財網",
       "time": "2027-01-01T04:27:00+08:00"
-    },
-    {
-      "title": "議題精選：Tech Forum科技大勢2027 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3Z4VGd6aTFBU3lZVVBMdHlJTlZGRzExV0p3dkdMLTdUMVpXNjllWW1vWmJvY1Q2RndqR2U1X1pRbVBwaFdJbUs2T3BZYTZvY0lkWnFxVjltVTBlRGF6bkRWVEtGRE1sSzNteWFiTWphMExqalY2M0RXTVc2clo1VDVzNTlqaWoxV3ZXWE5BMA?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：Tech Forum科技大勢2027 DIGITIMES",
-      "time": "2027-01-01T04:07:42+08:00"
     },
     {
       "title": "《強勢美股特報》DUOL等1檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
@@ -729,22 +745,6 @@
       "category": "媒體新聞",
       "summary": "議題精選：MATCH衝擊釀大洗牌 DIGITIMES",
       "time": "2026-12-31T19:16:28+08:00"
-    },
-    {
-      "title": "鴻海：富泰華工業(深圳)取得深圳市龍華區廠房使用權資產，合計約5314萬人民幣- 頭條新聞- 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDd5WG5uMkxtUm8zTFpkbGlJTGx1Zi0wMlBnRTNDaGVXc1lCZHg0LW1xaGluVWZYWFpaQzdNZnRaazhNY1VtT05OSVE1eHlNVVVnelVERnFPYUdnZFVwbklaaEdWV3hWWGhzcUVMYTZHT3ZUSGhkejZWMW9kREJxUGp6ZUZhcW1fdGRncWRjQzl5Zw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "鴻海：富泰華工業(深圳)取得深圳市龍華區廠房使用權資產，合計約5314萬人民幣- 頭條新聞- 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T19:09:00+08:00"
-    },
-    {
-      "title": "景碩6/29~12/31訂購機器設備一批，計約5.68億元 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXFZUEQzbEJIOGNIZE9HM1l3bk5nRHp4akQ4aHlGZF9nWDlveTBuRFJyM19LcTFEUFBuZ1kzUTdWUDEwMnk4alVyaF9VTmdLaElPdzZRTy1Uc2lWSFd4YWJVX29kaFRKTUEzWHJxVThCVnBNOGc4VDEyZFhZS1doSHZuQzlvSm9PSV9DWWFiMndHZw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "景碩6/29~12/31訂購機器設備一批，計約5.68億元 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T19:03:00+08:00"
     },
     {
       "title": "期貨最新報價12／31期交所夜盤行情- 證券 - 工商時報",
@@ -985,6 +985,14 @@
       "category": "媒體新聞",
       "summary": "敬鵬聚焦車用高階化 AI及航太添成長動能 - 頭條新聞 - 新聞 MoneyDJ理財網",
       "time": "2026-12-31T10:42:00+08:00"
+    },
+    {
+      "title": "美股指數期貨最新報價 9:37 - 頭條新聞 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdXJQNnVRVzktRHlLQTh2aFUwODdVYkF1ZnpyMWt5SDRXWlBTZFhNSlYzVm1ZdmVtOUxHb29OanlLNW9ydW1TeF8xcHFfeFNnLXAzMk0zU3hhN0sydVIxeFFJT0tnXzN4UUlwaHJFUjl3RFdqV3QzaHkzXzhOVlhvZmRnU0hWM0JPRGZGSnJCLUJ6dw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "美股指數期貨最新報價 9:37 - 頭條新聞 - 新聞 MoneyDJ理財網",
+      "time": "2026-12-31T09:48:00+08:00"
     },
     {
       "title": "6870 騰雲*｜公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
