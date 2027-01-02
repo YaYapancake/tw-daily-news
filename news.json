@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:35:11.182825+08:00",
+  "generated_at": "2027-01-02T11:34:23.561703+08:00",
   "count": 119,
   "sources": [
     {
@@ -54,7 +54,7 @@
       "n": 25,
       "note": "官方 RSS",
       "latest_date": "2027-01-02",
-      "msg": "最新發布 2027-01-02 · 25 則（原始 54，過期 0，雜訊 0）"
+      "msg": "最新發布 2027-01-02 · 25 則（原始 55，過期 0，雜訊 0）"
     },
     {
       "name": "MoneyDJ",
@@ -82,6 +82,14 @@
     }
   ],
   "items": [
+    {
+      "title": "川普下令開新一輪空襲 以色列稱伊朗最高領袖身亡",
+      "link": "https://news.cnyes.com/news/id/6711661",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "據《Axios》報導，以色列認為伊朗最高領袖穆吉塔巴．哈米尼已身亡，但尚無法確認。 一名美國高階官員表示，以色列告訴美國，以方認為穆吉塔巴已在襲擊中身亡，但目前沒有辦法確認。",
+      "time": "2027-01-02T11:19:59+08:00"
+    },
     {
       "title": "CNN：美國、以色列襲擊伊朗 將持續3至7天",
       "link": "https://news.cnyes.com/news/id/6711638",
@@ -224,6 +232,14 @@
       "source": "MoneyDJ",
       "category": "媒體新聞",
       "summary": "《跌勢美股特報》IBKR等1檔 MoneyDJ理財網",
+      "time": "2027-01-02T02:16:18+08:00"
+    },
+    {
+      "title": "《跌勢美股特報》PRM,LFST等2檔 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pUjctOFdHTDlXbkRUakxxOUM0ZjJIWmc5OXppM3VOdG1oQWN5cHBwZlFoZ1psQVFBckh5d3UxNGRTc2pSMy1EWjJVSnprbUprQVM2Z2tJb0RkZVY4aG1QS2gtNVp0QnR6WmRWYlQ0MEVqLUZER3c?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "《跌勢美股特報》PRM,LFST等2檔 MoneyDJ理財網",
       "time": "2027-01-02T02:16:18+08:00"
     },
     {
@@ -563,14 +579,6 @@
       "time": "2027-01-01T10:30:13+08:00"
     },
     {
-      "title": "交易員預期聯準會6月前升息3次 通膨風險升高",
-      "link": "https://news.cnyes.com/news/id/6710927",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "交易員押注Fed明年上半年升息3次、每次1碼；利率期貨預期1月、3月與6月升息。 油價飆升與通膨、勞動市場穩定推升升息預期，川普續施壓Fed降息。",
-      "time": "2027-01-01T10:00:03+08:00"
-    },
-    {
       "title": "6933 AMAX-KY｜公告本公司2026年度限制員工權利新股增資基準日",
       "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
       "source": "證交所·重大訊息",
@@ -633,14 +641,6 @@
       "category": "媒體新聞",
       "summary": "12月31日期交所夜盤行情 經濟日報",
       "time": "2027-01-01T05:16:05+08:00"
-    },
-    {
-      "title": "《跌勢美股特報》PRM,LFST等2檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNckZzMU1lSU9iZXNZVEttX2VvVEtIOVNKRXZ6Y1dnQ1J2NTZ2TlJGczc1T2E5ZkVMWVAxSHBmRUc2X3Y4Qm5MdVNmcm5fdTE1dHJVeUNmVmo2SU9qVGowYlpJS2plOEItVG1Hb2lHbzc3WDFlUE04MzE4ajZkVDNSdS1MSUg3dnc4Wm5xdGdHY2pkQQ?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "《跌勢美股特報》PRM,LFST等2檔 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2027-01-01T04:27:00+08:00"
     },
     {
       "title": "《強勢美股特報》DUOL等1檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
@@ -753,6 +753,14 @@
       "category": "媒體新聞",
       "summary": "議題精選：MATCH衝擊釀大洗牌 DIGITIMES",
       "time": "2026-12-31T19:16:28+08:00"
+    },
+    {
+      "title": "鴻海：富泰華工業(深圳)取得深圳市龍華區廠房使用權資產，合計約5314萬人民幣- 頭條新聞- 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDd5WG5uMkxtUm8zTFpkbGlJTGx1Zi0wMlBnRTNDaGVXc1lCZHg0LW1xaGluVWZYWFpaQzdNZnRaazhNY1VtT05OSVE1eHlNVVVnelVERnFPYUdnZFVwbklaaEdWV3hWWGhzcUVMYTZHT3ZUSGhkejZWMW9kREJxUGp6ZUZhcW1fdGRncWRjQzl5Zw?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "鴻海：富泰華工業(深圳)取得深圳市龍華區廠房使用權資產，合計約5314萬人民幣- 頭條新聞- 新聞 MoneyDJ理財網",
+      "time": "2026-12-31T19:09:00+08:00"
     },
     {
       "title": "期貨最新報價12／31期交所夜盤行情- 證券 - 工商時報",
@@ -993,14 +1001,6 @@
       "category": "重大訊息",
       "summary": "1.事實發生日:115/12/31 2.公司名稱:佳邦科技股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:工商時報第B01版及經濟日報第C04版 6.報導內容:2027年營收可望雙位數成長。 7.發生緣由: 本公司未編製財務預測或對外發佈訊息，有關本公司財務及業",
       "time": "2026-12-31T10:58:26+08:00"
-    },
-    {
-      "title": "敬鵬聚焦車用高階化 AI及航太添成長動能 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVW54QTFUTHprNWJsRU1JZUZGXy1YZ2tYYjhiMm9XZWlaTTR6MEhQTnE4NWI1MnF3N3lHY0JKSHcybmJLTThZdTNHM2p2ZnZ1UkM4bkUwUVBuTFBvWHd1dDdUVHozemZWMkpia1BiSmoxR2psMzFjS3F2U3pQX3FHWmhrT05kSUdOd0pNTzFyR1M0dw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "敬鵬聚焦車用高階化 AI及航太添成長動能 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T10:42:00+08:00"
     },
     {
       "title": "6870 騰雲*｜公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
