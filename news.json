@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:35:05.978916+08:00",
+  "generated_at": "2027-01-02T13:30:10.854200+08:00",
   "count": 119,
   "sources": [
     {
@@ -195,14 +195,6 @@
       "time": "2027-01-02T07:17:00+08:00"
     },
     {
-      "title": "議題精選：Elon Musk AI帝國夢暫告吹 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2FTSjYyX0N3d3RGUF8wdVdrX1g3T3h5aFZBMDd6RVU2UWRUa0tPRG5QWHlNWnJSeDVTd0VYVmdSX1ViMUplOS1mWU52NWZ5S1hiVVJkQUJmUFFHUm1GR2JTZkdkLWs0ZEluNUJLcU5VZFZpT0FGY0VjRnVlQVlBdkExMDdXWlBGNVVHUWlNbW4?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：Elon Musk AI帝國夢暫告吹 DIGITIMES",
-      "time": "2027-01-02T02:37:16+08:00"
-    },
-    {
       "title": "《跌勢美股特報》AXTI,UAA等2檔 - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scG9XZzZvWGpSWmVTajJxWkpKSmNfZGwxNko4OGxwRnpGbmhBZzV5V3FNc0ZmdWNJMXF6SF93LXdxTFRrWWVLNzNCTTJyV1UzVU1EclBkdmlUQ3E3dmJ2a2dDZG9jd3R3Y05GcW50WkVBNzMyWEE?oc=5",
       "source": "MoneyDJ",
@@ -291,11 +283,11 @@
       "time": "2027-01-01T23:00:00+08:00"
     },
     {
-      "title": "PRIMECAP Odyssey探索主動型ETF (POMG.US) - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYl8tem1WTDRhdWNYWnd5UmVzS0VaWlhZbTFBRFl0elZIOVZwTWxMUjRLeVRscDUzV0g5bG5paUJGcjY0cUJJMjF0SjN3YUQ0NGZvYTF0N25VU2xpRWhkdGl2U2ZXUDBYdUVCVlJRa213cmxESWpiS0RSZU9UbkROYVN1UWJiVHdKTFplNHZtcTZuSVJQU21N?oc=5",
+      "title": "Synera Funds Takumi+主動型ETF (SMTJ.US) - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlBOE05VllhWEtOTkJYRW9sRGlnTUJaRWJVMk1uekZKUFU0Q19RVldqTklUakR3V0N0dFlHVlJZMGlabDBNbmhOamtteGswekZPLWlxb0V3dEdaZUItd2h6NFcxaU9sZ09aazU5ai1vUmdBWXpXSTYzc3pzQk9OUXFoLWFQZS1oNUFfRTFfVy1jT1JFdEcw?oc=5",
       "source": "MoneyDJ",
       "category": "媒體新聞",
-      "summary": "PRIMECAP Odyssey探索主動型ETF (POMG.US) MoneyDJ理財網",
+      "summary": "Synera Funds Takumi+主動型ETF (SMTJ.US) MoneyDJ理財網",
       "time": "2027-01-01T23:00:00+08:00"
     },
     {
@@ -305,6 +297,14 @@
       "category": "媒體新聞",
       "summary": "主動凱基AI生態系 (00430A.TW) MoneyDJ理財網",
       "time": "2027-01-01T23:00:00+08:00"
+    },
+    {
+      "title": "iShares MSCI紐西蘭ETF - 分時圖 - ETF - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IeU0tLW1OQmUyTWUxNlBfeFVaaUdWYTh0LUw1OEtQTlpJa0dFTDFmeEZnYy1TeVJKaVlSaEtjemc1NkFVMTZ0c04yVDJHQWdQMjcxZQ?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "iShares MSCI紐西蘭ETF - 分時圖 - ETF MoneyDJ理財網",
+      "time": "2027-01-01T22:11:48+08:00"
     },
     {
       "title": "安徽衛視跨年轉播節目上熱搜 主持人、演員、觀眾都是AI",
@@ -619,6 +619,14 @@
       "time": "2027-01-01T08:10:06+08:00"
     },
     {
+      "title": "議題精選：Elon Musk AI帝國夢暫告吹 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNEtLRGVlcVRTNnJUMEJuUFBTRW1SdjEwejdPbWZ6UUdIT3lONFhtXzA1SXIxY3ZRNXhNRzJud2JFSC1mWDI2SlA4QzlteEU0VWRhVDd6MDBRSURqTUZKVDVXampGaGVESm1Lb2QzUFBJZmU1UHpIelJvOFFXZlhZUTVEMzZSQU8zVGtCZW1oNA?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：Elon Musk AI帝國夢暫告吹 DIGITIMES",
+      "time": "2027-01-01T07:39:57+08:00"
+    },
+    {
       "title": "東泥 - 分時圖 - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjRkUtRlNLZExpNDRRVWVXRHp4cmVsd2FPbnJKa2JqWTR2d0JiVXF6WVh0dkZwSEF3dlpFX1RhMUtxNHlyT04zRTRsSG94eWpyVTlWVXhiTHdmN1FIdUE?oc=5",
       "source": "MoneyDJ",
@@ -739,6 +747,14 @@
       "time": "2026-12-31T22:10:51+08:00"
     },
     {
+      "title": "科技網- 觀點 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHVkYzQtSmFUSlhzV1lrNHBNRGdkVTkwUnhFS2hfS0hfX0RwU1pOeGRSLTZYc2ZlMHc0bFVhOERzejk4VW9GNlpEc2ZKa05rdElGWjJfVmlpdVpPUlhPV0pLc1ZQZWhBRW9WVFR3ODA2RGdaMmxCMkcxenFGSTZYTjF1ZWN0dGtaejJNeWJHV3gtSjkwbUtESVNsMTVlTnRvX3dscV9RVnhKeVBRMmc?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "科技網- 觀點 DIGITIMES",
+      "time": "2026-12-31T20:36:51+08:00"
+    },
+    {
       "title": "議題精選：英國與量子落地迎大考？ - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGJUdWZzWUJBQkgxbGt6cjF2UTg0Rk5oMGVQdTNvNnY2ZE5GLWhiUGJWb1Z3RnQ5OGhXMWk2X2tlOUlPSjVzeUhBTnlVbzllMG5VOXQ4ejRPRndmeFJJaDY4U0NXSXRJV3VOOGFrTWQ2SnZ2SDA1V1c4eFlVYkVtcnpDWlNxbkVVbjBiQWhn?oc=5",
       "source": "DigiTimes",
@@ -753,14 +769,6 @@
       "category": "媒體新聞",
       "summary": "議題精選：MATCH衝擊釀大洗牌 DIGITIMES",
       "time": "2026-12-31T19:16:28+08:00"
-    },
-    {
-      "title": "鴻海：富泰華工業(深圳)取得深圳市龍華區廠房使用權資產，合計約5314萬人民幣- 頭條新聞- 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDd5WG5uMkxtUm8zTFpkbGlJTGx1Zi0wMlBnRTNDaGVXc1lCZHg0LW1xaGluVWZYWFpaQzdNZnRaazhNY1VtT05OSVE1eHlNVVVnelVERnFPYUdnZFVwbklaaEdWV3hWWGhzcUVMYTZHT3ZUSGhkejZWMW9kREJxUGp6ZUZhcW1fdGRncWRjQzl5Zw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "鴻海：富泰華工業(深圳)取得深圳市龍華區廠房使用權資產，合計約5314萬人民幣- 頭條新聞- 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T19:09:00+08:00"
     },
     {
       "title": "期貨最新報價12／31期交所夜盤行情- 證券 - 工商時報",
@@ -801,14 +809,6 @@
       "category": "媒體新聞",
       "summary": "會員登入 DIGITIMES",
       "time": "2026-12-31T16:47:06+08:00"
-    },
-    {
-      "title": "大立光法說下週四登場 FAU、毛利率與擴產成焦點 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1NrOUM1V1R5SmdkaDlFZUg0LWRjMmYtRHBLRzhKRTJlYTFHOHdNSzA4dXp5ckVLUzRDTHU4MXhlX2N4U0dmcmI1NVY0cW1mVVlkQ25VSkJHd0p1a1VlaDUyM2dLUHQ5enZ2cXdJSk85bGttcjVUUGR3MExGeXdPbjZBblZNNTlFVzdjSTNB?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "大立光法說下週四登場 FAU、毛利率與擴產成焦點 DIGITIMES",
-      "time": "2026-12-31T16:47:00+08:00"
     },
     {
       "title": "CES 2027展前分析：美、中、韓業者展位面積穩居前三 台灣擠進前五 - DIGITIMES",
