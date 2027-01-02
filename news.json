@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T13:30:10.854200+08:00",
-  "count": 119,
+  "generated_at": "2027-01-02T14:29:42.603764+08:00",
+  "count": 103,
   "sources": [
     {
       "name": "證交所·新聞",
@@ -21,10 +21,10 @@
     {
       "name": "櫃買·重大訊息",
       "ok": true,
-      "n": 25,
+      "n": 10,
       "note": "上櫃公司每日重大訊息",
-      "latest_date": "2026-12-31",
-      "msg": "最新發布 2026-12-31 · 25 則（原始 75，過期 0，雜訊 0）"
+      "latest_date": "2027-01-01",
+      "msg": "最新發布 2027-01-01 · 10 則（原始 11，過期 0，雜訊 0）"
     },
     {
       "name": "期交所·公告",
@@ -54,7 +54,7 @@
       "n": 25,
       "note": "官方 RSS",
       "latest_date": "2027-01-02",
-      "msg": "最新發布 2027-01-02 · 25 則（原始 55，過期 0，雜訊 0）"
+      "msg": "最新發布 2027-01-02 · 25 則（原始 56，過期 0，雜訊 0）"
     },
     {
       "name": "MoneyDJ",
@@ -75,13 +75,21 @@
     {
       "name": "期交所相關報導（媒體備援）",
       "ok": true,
-      "n": 4,
+      "n": 3,
       "note": "Google 新聞索引，不代表期交所公告或新聞稿",
       "latest_date": "2027-01-02",
-      "msg": "最新發布 2027-01-02 · 4 則（原始 4，過期 0，雜訊 0）"
+      "msg": "最新發布 2027-01-02 · 3 則（原始 3，過期 0，雜訊 0）"
     }
   ],
   "items": [
+    {
+      "title": "「等遺體抬出來就知道」川普親曝穆吉塔巴可能已死！最快24小時見分曉",
+      "link": "https://news.cnyes.com/news/id/6711730",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "川普稱美以空襲伊朗，疑擊斃穆吉塔巴與瓦希迪機率達七成，結果可能24至48小時內明朗。 川普稱無意再與德黑蘭談判、只求「勝利」；伊朗革命衛隊則啟動「明確勝利」以飛彈與無人機反擊。",
+      "time": "2027-01-02T13:51:33+08:00"
+    },
     {
       "title": "川普下令開新一輪空襲 以色列稱伊朗最高領袖身亡",
       "link": "https://news.cnyes.com/news/id/6711661",
@@ -195,6 +203,14 @@
       "time": "2027-01-02T07:17:00+08:00"
     },
     {
+      "title": "議題精選：AI供應鏈法遵必修課 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXVqODduamZtMXZ0M2E3N2EwRW4xSTF5R3JWcU9tdDdub21NWjNRdnhLbWxoNjdDWV9rTDNzQ0k0U1oxSDVmX1ZjZjE3RmtaOVh0S1pDTks4dVhCRk1tNGZkZ3VuUExfQm5QWTdzS3djcGRuMXI0Q0lEdVJLS3p1UHRxR2tDNHhVeG5OZjR1Wm0?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：AI供應鏈法遵必修課 DIGITIMES",
+      "time": "2027-01-02T04:41:17+08:00"
+    },
+    {
       "title": "《跌勢美股特報》AXTI,UAA等2檔 - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scG9XZzZvWGpSWmVTajJxWkpKSmNfZGwxNko4OGxwRnpGbmhBZzV5V3FNc0ZmdWNJMXF6SF93LXdxTFRrWWVLNzNCTTJyV1UzVU1EclBkdmlUQ3E3dmJ2a2dDZG9jd3R3Y05GcW50WkVBNzMyWEE?oc=5",
       "source": "MoneyDJ",
@@ -251,14 +267,6 @@
       "time": "2027-01-02T02:16:18+08:00"
     },
     {
-      "title": "議題精選：黃仁勳復職 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnFfWUNZb0NnTGhZSmNZME95azNLaXZNRVkzRGVhRkJGTzk1UWltZkR3eXluOU1fQXlZbVBlaVk3S210dktMYmlDMWNqNTdFTEVhaHAtUWZqT2llYTl4WUVRQ1ZVMXlDdUh1TFRsUGZ5bjdtbXVBbUowYU9yOGdmZDNnQTNBeDhiY2U3N1NQUQ?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：黃仁勳復職 DIGITIMES",
-      "time": "2027-01-02T01:41:13+08:00"
-    },
-    {
       "title": "搜尋 - Research - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yZ1JXcm16clN0TG5WalA3cTR5dFNBbU1TeDRJNWdZbktERHZYS24wZ3EtSENGc0NrWTEwRUlwdWttTlhhZXZ0bkV6UDAwbnBSQTJlUHMtNXh6eTdhTlVIY2RKTmtRWGx0a2NLMzlXLTY?oc=5",
       "source": "DigiTimes",
@@ -305,6 +313,22 @@
       "category": "媒體新聞",
       "summary": "iShares MSCI紐西蘭ETF - 分時圖 - ETF MoneyDJ理財網",
       "time": "2027-01-01T22:11:48+08:00"
+    },
+    {
+      "title": "6264 富裔｜公告本公司擬處分不動產予子公司快意管理顧問(股)公司， 並以不動產作價抵繳增資股款",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）: 臺北市北投區新民段一小段0187-0000地號土地及其上6戶房地 。各戶均有抵押權設定；土地權利範圍合計10000分之1666。 2.事實發生日:115/12/31~115/12/31 3.董事會通過日期: 民國115年12月31日 4.其他核決日期: 不",
+      "time": "2027-01-01T21:46:41+08:00"
+    },
+    {
+      "title": "6264 富裔｜公告本公司擬處分不動產予子公司富永營造(股)公司， 並以不動產作價抵繳增資股款案。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）: 臺北市北投區新民段一小段0187-0000地號土地及其上6戶建物； 新北市淡水區庄子內段0218-0022、0218-0026、0218-0033、 0218-0034、0218-0037地號等5筆土地。各標的均設有抵押權。 2.事實發生日:115/12/",
+      "time": "2027-01-01T21:45:27+08:00"
     },
     {
       "title": "安徽衛視跨年轉播節目上熱搜 主持人、演員、觀眾都是AI",
@@ -379,6 +403,38 @@
       "time": "2027-01-01T18:10:03+08:00"
     },
     {
+      "title": "5227 立凱-KY｜公告本公司暨子公司立凱電台灣與美國策略夥伴 簽署合資框架協議",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日:115/12/28 2.契約或承諾相對人:某美國策略夥伴。 3.與公司關係:非關係人。 4.契約或承諾起迄日期（或解除日期）: 自簽署日起生效，依約終止或由後續執行協議於其規定之範圍內取代。 5.主要內容（解除者不適用）: 本公司暨子公司台灣立凱電能科技股份有限公司（以下稱立凱電台灣）與某美國策略 夥伴",
+      "time": "2027-01-01T17:41:46+08:00"
+    },
+    {
+      "title": "3276 宇環｜代重要子公司志昱科技股份有限公司公告 法人董事代表人胡秀杏辭職",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.發生變動日期:116/01/01 2.法人名稱:志超科技股份有限公司 3.舊任者姓名:胡秀杏 4.舊任者簡歷:志超科技股份有限公司財務部副總經理 5.新任者姓名:不適用 6.新任者簡歷:不適用 7.異動原因:個人因素 8.原任期（例xx/xx/xx至xx/xx/xx）:114/05/16~117/05/15 9.新",
+      "time": "2027-01-01T16:55:30+08:00"
+    },
+    {
+      "title": "3276 宇環｜公告本公司法人董事指派代表人",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.發生變動日期:116/01/01 2.法人名稱:志超科技股份有限公司 3.舊任者姓名:不適用 4.舊任者簡歷:不適用 5.新任者姓名:余秀珍 6.新任者簡歷:志超科技股份有限公司行政處處長 7.異動原因:法人董事指派代表人 8.原任期（例xx/xx/xx至xx/xx/xx）:114/05/07~117/05/06 ",
+      "time": "2027-01-01T16:55:16+08:00"
+    },
+    {
+      "title": "3276 宇環｜公告本公司董事胡秀杏辭職",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.發生變動日期:116/01/01 2.選任或變動人員別（請輸入法人董事、法人監察人、獨立董事、 自然人董事或自然人監察人）:自然人董事 3.舊任者職稱及姓名:胡秀杏 4.舊任者簡歷:志超科技股份有限公司財務部副總經理 5.新任者職稱及姓名:不適用 6.新任者簡歷:不適用 7.異動情形（請輸入「辭職」、「解任」、「任",
+      "time": "2027-01-01T16:54:58+08:00"
+    },
+    {
       "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
       "link": "https://news.cnyes.com/news/id/6711153",
       "source": "鉅亨網·台股",
@@ -419,6 +475,14 @@
       "time": "2027-01-01T16:02:53+08:00"
     },
     {
+      "title": "6872 浩宇生醫｜公告本公司法人董事代表人改派",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.發生變動日期:116/01/01 2.法人名稱:華宇藥品(股)公司 3.舊任者姓名:華宇藥品(股)公司 代表人：鄭明聰 4.舊任者簡歷:華宇藥品(股)公司 董事暨尚永創鑫(股)公司 總經理 5.新任者姓名:華宇藥品(股)公司 代表人：陳正 6.新任者簡歷:華宇藥品(股)公司 策略長暨浩宇生醫(股)公司 策略長 7.",
+      "time": "2027-01-01T14:55:52+08:00"
+    },
+    {
       "title": "議題精選：Tech Forum科技大勢2027 - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVdyUEFZMkx5dEtERzNrZmNmODN5eDlnSmlaWmhOTjhVTHc5Y0NpSzlnU3hfOHk5d2t4WXZKMm9VY0Q1dXJkM1h3Qm8tcEh1VXRDSjRVV2JjTS1jWVhuNFJGUjZKSW43RmM1b1hZRk41MWRzRk9MMlE4ZnlrRS1NeWhPU0ZURnRBdjU2SlN3?oc=5",
       "source": "DigiTimes",
@@ -441,14 +505,6 @@
       "category": "媒體新聞",
       "summary": "Dimensional美國大型公司投資組合ETF - 績效 - ETF MoneyDJ理財網",
       "time": "2027-01-01T13:48:45+08:00"
-    },
-    {
-      "title": "議題精選：AI供應鏈法遵必修課 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjRfblcyRXYwcm03YXRZTnN3c0dxRGxvNUZoZklEdGlEemVBTGgwMWRfOWREdHFPakRMUWZxRFY4cXRkWHVOTnpoeDdGU0ItNjBXajc2SXdLV0VLaWg3dGZQVDZBaEpKeVBTbkg1a3FVa0xrZjJNUTRmX1JyeFJLdDhoQmJwMWpDRmNEWlZVcw?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：AI供應鏈法遵必修課 DIGITIMES",
-      "time": "2027-01-01T13:39:33+08:00"
     },
     {
       "title": "〈熱門股〉川湖本週強彈逾一成重振千金氣勢 拚2027上半年新平台放量",
@@ -571,14 +627,6 @@
       "time": "2027-01-01T11:00:02+08:00"
     },
     {
-      "title": "Fed先升後降恐成2027年最大意外！花旗看6月起降息三次 高盛估11月啟動",
-      "link": "https://news.cnyes.com/news/id/6710943",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "Fed官員多預估2027年再升2至3碼；花旗、高盛則看好上半年後轉向降息。 花旗估核心PCE壓力緩解、AI支出降溫，若經濟放緩，Fed恐提前轉向。",
-      "time": "2027-01-01T10:30:13+08:00"
-    },
-    {
       "title": "6933 AMAX-KY｜公告本公司2026年度限制員工權利新股增資基準日",
       "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
       "source": "證交所·重大訊息",
@@ -627,6 +675,30 @@
       "time": "2027-01-01T07:39:57+08:00"
     },
     {
+      "title": "3489 長耀地產｜公告本公司名稱由「森寶開發股份有限公司」更名為 「長耀地產投資股份有限公司」，公告期間： 115年11月4日至116年2",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日：民國115年11月03日 2.公司名稱：長耀地產投資股份有限公司(原名：森寶開發股份有限公司) 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司名稱變更核准日期/事實發生日：民國115年11月03日 (2)公司名稱變更核准文號：經授商字第1153015",
+      "time": "2027-01-01T07:00:02+08:00"
+    },
+    {
+      "title": "6474 維夫拉克控股｜公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股 股份有限公司」，公告期間：115年11月16日至116年2月",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日：民國115年11月11日 2.公司名稱：維夫拉克控股股份有限公司(原名：華豫寧股份有限公司) 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司名稱變更核准日期/事實發生日：民國115年11月11日 (2)公司名稱變更核准文號：經授商字第11530163",
+      "time": "2027-01-01T07:00:02+08:00"
+    },
+    {
+      "title": "6870 騰雲*｜公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
+      "source": "櫃買·重大訊息",
+      "category": "重大訊息",
+      "summary": "1.事實發生日：民國115年11月04日 2.公司名稱：騰雲科技服務股份有限公司 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司面額變更核准日期/事實發生日：民國115年11月04日 (2)公司面額變更核准文號：經授商字第證櫃監字第1150006650號號函 (3)",
+      "time": "2027-01-01T07:00:02+08:00"
+    },
+    {
       "title": "東泥 - 分時圖 - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjRkUtRlNLZExpNDRRVWVXRHp4cmVsd2FPbnJKa2JqWTR2d0JiVXF6WVh0dkZwSEF3dlpFX1RhMUtxNHlyT04zRTRsSG94eWpyVTlWVXhiTHdmN1FIdUE?oc=5",
       "source": "MoneyDJ",
@@ -649,6 +721,14 @@
       "category": "媒體新聞",
       "summary": "12月31日期交所夜盤行情 經濟日報",
       "time": "2027-01-01T05:16:05+08:00"
+    },
+    {
+      "title": "議題精選：黃仁勳復職 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLXh5cDR5UUdsZ2lDdzB2d1JLSDA3SGFwc3ZiS3pLRk4xQ0lqSE9PaHd1Qjc5eWQyMS1HRWt4cnhqamM0VWkyemRvckxVeFV1ZjY2OVBFMGN5SHlnbHhFRWJieWl4czhCbGVVTjRBaklkVlhacjBZVFRqb1dGWjd1dmpQODI5UnBobkJYb1NxRQ?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：黃仁勳復職 DIGITIMES",
+      "time": "2027-01-01T05:08:33+08:00"
     },
     {
       "title": "《強勢美股特報》DUOL等1檔 - 頭條新聞 - 新聞 - MoneyDJ理財網",
@@ -819,220 +899,12 @@
       "time": "2026-12-31T16:21:37+08:00"
     },
     {
-      "title": "7792 安葆｜公告本公司總管理中心副總經理新任事宜",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.人員變動別（請輸入發言人、代理發言人、重要營運主管 (如:執行長、營運長、行銷長及策略長等)、財務主管、會計 主管、公司治理主管、資訊安全長、研發主管、內部稽核主管或訴訟及非 訟代理人）:副總經理 2.發生變動日期:115/12/31 3.舊任者姓名、級職及簡歷:陳光雲/副總經理 4.新任者姓名、級職及簡歷: 張禎",
-      "time": "2026-12-31T15:10:52+08:00"
-    },
-    {
-      "title": "6109 亞元｜公告本公司會計主管、財務主管及公司治理主管人事異動",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.人員變動別（請輸入發言人、代理發言人、重要營運主管 (如:執行長、營運長、行銷長及策略長等)、財務主管、會計 主管、公司治理主管、資訊安全長、研發主管、內部稽核主管或訴訟及非 訟代理人）:會計主管、財務主管及公司治理主管 2.發生變動日期:115/12/31 3.舊任者姓名、級職及簡歷: 林玉慧 本公司財會經理 會",
-      "time": "2026-12-31T15:10:50+08:00"
-    },
-    {
-      "title": "3718 中光電投控｜代重要子公司 Young Lighting Limited 公告董事會決議通過對 Coretronic Vietnam ",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/31 2.公司名稱:Young Lighting Limited 3.與公司關係(請輸入本公司或子公司):子公司 4.相互持股比例:100% 5.發生緣由:本公司子公司 Young Lighting Limited 配合 Coretronic Vietnam Company Limited",
-      "time": "2026-12-31T15:10:21+08:00"
-    },
-    {
-      "title": "7792 安葆｜公告本公司董事會決議解除經理人競業禁止限制案",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.董事會決議日:115/12/31 2.許可從事競業行為之經理人姓名及職稱: 陳志復（本公司總經理暨董事長） 黃必先（本公司副總經理） 林崧傑（本公司協理） 鄧美菁（本公司財務長） 3.許可從事競業行為之項目: 陳志復（兼任安鑫電機股份有限公司法人董事代表人） 黃必先（兼任安鑫電機股份有限公司法人董事代表人） 林崧傑",
-      "time": "2026-12-31T15:10:14+08:00"
-    },
-    {
-      "title": "3718 中光電投控｜代重要子公司Coretronic Investment Limited 公告董事異動",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.發生變動日期:115/12/31 2.選任或變動人員別（請輸入法人董事、法人監察人、獨立董事、 自然人董事或自然人監察人）:董事 3.舊任者職稱及姓名:董事/陳士元 4.舊任者簡歷:Coretronic Investment Limited 董事 5.新任者職稱及姓名:董事/薛建秋 6.新任者簡歷:中強光電股份有限",
-      "time": "2026-12-31T15:09:53+08:00"
-    },
-    {
-      "title": "7792 安葆｜公告本公司董事會決議通過設立合資公司",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/31 2.公司名稱:安葆國際實業股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:因應業務發展所需,擬投資設立合資公司,預計持股比率51%。 6.因應措施:無 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司， 本則重大訊息",
-      "time": "2026-12-31T15:09:49+08:00"
-    },
-    {
-      "title": "3718 中光電投控｜代重要子公司Optoma Holding Limited 公告董事異動",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.發生變動日期:115/12/31 2.選任或變動人員別（請輸入法人董事、法人監察人、獨立董事、 自然人董事或自然人監察人）:董事 3.舊任者職稱及姓名:董事/陳士元 4.舊任者簡歷: Optoma Holding Limited 董事 5.新任者職稱及姓名:董事/薛建秋 6.新任者簡歷:中強光電股份有限公司 董事 ",
-      "time": "2026-12-31T15:09:26+08:00"
-    },
-    {
-      "title": "3718 中光電投控｜代重要子公司Optoma Holding Limited 公告董事長異動",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.董事會決議日期或發生變動日期:115/12/31 2.人員別（請輸入董事長或總經理）:董事長 3.舊任者姓名:陳士元 4.舊任者簡歷:Optoma Holding Ltd.董事長 5.新任者姓名:何新斌 6.新任者簡歷:中光電投資控股股份有限公司 總經理 7.異動情形（請輸入「辭職」、「解任」、「任期屆滿」、「職務",
-      "time": "2026-12-31T15:08:54+08:00"
-    },
-    {
-      "title": "4416 三圓｜公告本公司之關係人退票事宜",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.關係人或主要債務人或其連帶保證人名稱:源利工程股份有限公司 2.事實發生日:115/12/31 3.發生緣由:本公司於115/12/31接獲通知，源利工程(股)公司於115/12/31因存款不足 發生退票資訊如下:國泰世華銀行之支票1張，金額合計:新台幣1,680,905元。 4.債權種類或背書保證金額及其所占資產",
-      "time": "2026-12-31T15:08:31+08:00"
-    },
-    {
-      "title": "8044 網家｜公告本公司115年11月自結財務比率",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/31 2.發生緣由:依櫃買中心來函要求 3.財務資訊年度月份:115/11 4.自結流動比率:91.59% 5.自結速動比率:78.43% 6.自結負債比率:73.70% 7.因應措施:每月定期公告 8.其他應敘明事項:數據係自結合併財報",
-      "time": "2026-12-31T15:08:09+08:00"
-    },
-    {
-      "title": "6470 宇智｜本公司有價證券近期多次達公布注意交易資訊標準，故公告 相關訊息，以利投資人區別暸解。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/31 2.發生緣由:依財團法人中華民國證券櫃檯買賣中心通知辦理。 3.公司每股面額(元):10元 4.財務業務資訊（倘公司股票每股面額非10元，每股盈餘、每股淨值 及每股股利等，與其他每股面額10元之公司可能無法直接比較，建議 投資人參考公開資訊觀測站公佈之財務比率分析資料，包含股價淨值比",
-      "time": "2026-12-31T15:00:54+08:00"
-    },
-    {
-      "title": "3131 弘塑｜公告本公司代理會計主管異動",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.人員變動別（請輸入發言人、代理發言人、重要營運主管 (如:執行長、營運長、行銷長及策略長等)、財務主管、會計 主管、公司治理主管、資訊安全長、研發主管、內部稽核主管或訴訟及非 訟代理人）:代理會計主管。 2.發生變動日期:115/12/31 3.舊任者姓名、級職及簡歷:詹馥如 / 弘塑科技代理會計主管。 4.新任者",
-      "time": "2026-12-31T14:56:23+08:00"
-    },
-    {
-      "title": "1569 濱川｜公告本公司申請延長現金增資募集期間業經金管會核准",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/31 2.公司名稱:濱川企業股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用。 5.發生緣由: (1)本公司向金融監督管理委員會申報現金增資發行普通股5,000仟股，每張面額 10元整，總額新台幣50,000仟元乙案，業經金管會115年10月13日金管",
-      "time": "2026-12-31T14:43:48+08:00"
-    },
-    {
-      "title": "7856 漢測｜代子公司Hermes Testing Solutions Japan 株式会社公告向關係人 取得使用權資產",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）: 熊本県菊池郡大津町大字室字東迫尻540番３ 2.事實發生日:116/1/1~117/12/31 3.董事會通過日期: 不適用 4.其他核決日期: 核決層級:子公司股東會 民國115年12月31日 5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及",
-      "time": "2026-12-31T14:38:18+08:00"
-    },
-    {
-      "title": "8472 納維康｜公告115年11月自結合併財務報告負債比率.流動比率.速動比率",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/31 2.發生緣由:依櫃檯買賣中心112年4月11日證櫃監字第1120200705號規定辦理。 3.財務資訊年度月份:115/11 4.自結流動比率:84.23% 5.自結速動比率:74.30% 6.自結負債比率:74.78% 7.因應措施:無 8.其他應敘明事項:無",
-      "time": "2026-12-31T14:36:13+08:00"
-    },
-    {
-      "title": "5905 南仁湖｜代子公司-海景世界企業股份有限公司公告- 本公司及子公司（展拓管理顧問股份有限公司）資金貸 與他人餘額達本公司最近期財務",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/30 2.公開發行公司及其子公司資金貸與他人之餘額達該公開發行公司最近期財務報表 淨值百分之二十以上者: (1)接受資金貸與之公司名稱:平實森活股份有限公司 (2)與資金貸與他人公司之關係: 集團關係企業 (3)資金貸與之限額(仟元):5,190 (4)迄事實發生日為止資金貸與餘額(仟元)",
-      "time": "2026-12-31T14:33:28+08:00"
-    },
-    {
-      "title": "12月31日期交所日盤行情 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Rmk0SEtPZ19zc2tXZVdaS3NBLXBEY2tPMDhiRjhIaVpKS1E3a2xrcm4yR1d6UFJVdHVfaC1DQlJDTE9MSGhINHNRekJKa0Nka2ZRWWpvMEp0cmPSAWBBVV95cUxQTVI2R2FSakpPWHFMR2l1YVMxUEtyN24zU0htRnBRdFE4VW5tNmtZakNkTk43bmEzazB2UGowNmx1TjhNaUU1bE9qVXhRZE1FdEdlLTRPQ1VXbWVla0NDaTc?oc=5",
-      "source": "期交所相關報導（媒體備援）",
-      "category": "媒體新聞",
-      "summary": "12月31日期交所日盤行情 經濟日報",
-      "time": "2026-12-31T14:12:55+08:00"
-    },
-    {
-      "title": "OpenAI不排除自建晶圓廠：AI改變晶片設計才起步 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTg0b2UwczdSZEt4ZjVrOFhrSG5XVENBNWVEWmktVVR0ZUNVMWJsTXVqUHdGS0VLMUdYTm1jdjRTNkg5bjE0NldEX1o5ZUZJUFZnX01QQ192R0U2UEEwRVcwS0ZCOEZKS1ZUdXlGNy03Wmx0RkNFZmVaMmtDLTBSMzNKMzMwLVhjZm5CLUUxUEhrdw?oc=5",
+      "title": "MicroBit 比特幣及黃金價值 ETF - 績效 - ETF - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYQno0elhwTHl6amRiZjdzOE01d1E4V0hqNlV1b2MtWmJNN1E3U09mNVFtVnpRLTF2UW1xSlE5SHBiMjBrSW41czIzclFZWHhXM3M0bUROZ1I?oc=5",
       "source": "MoneyDJ",
       "category": "媒體新聞",
-      "summary": "OpenAI不排除自建晶圓廠：AI改變晶片設計才起步 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T14:11:00+08:00"
-    },
-    {
-      "title": "5498 凱崴｜訂定本公司115年度現金增資認股基準日及相關事宜",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.董事會決議或公司決定增資基準日期:115/12/31 2.是否採總括申報發行新股(是，請併敘明預定發行期間/否):否 3.主管機關申報生效日期:115/12/23 4.董事會決議(追補)發行日期:115/11/06 5.發行總金額及股數: 發行總金額：新臺幣120,000,000元 發行總股數：12,000,000",
-      "time": "2026-12-31T14:05:36+08:00"
-    },
-    {
-      "title": "4105 東洋｜本公司前董事長林榮錦涉犯證券交易法特別背信等案 更一審判決無罪，本公司深表遺憾，將於收受判決書後 請求檢察官依法上訴。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.法律事件之當事人: 告訴人：本公司 被告：前董事長林榮錦 2.法律事件之法院名稱或處分機關:臺灣高等法院 3.法律事件之相關文書案號:111年度金上重更一字第1號 4.事實發生日:115/12/31 5.發生原委(含爭訟標的): 本公司前董事長林榮錦於任職期間內查有違背職務、損害本公司權益等情，經臺灣 台北地方檢察",
-      "time": "2026-12-31T14:04:36+08:00"
-    },
-    {
-      "title": "6584 南俊國際｜代子公司REPON TECH (VIETNAM) COM., LTD.公告簽訂建廠工程案(補充)",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.契約種類:工程契約 2.事實發生日:115/12/30~115/12/30 3.董事會通過日期: 民國115年11月9日 4.其他核決日期: 核決層級:董事長授權總經理核決 民國115年12月30日 5.契約相對人及其與公司之關係: TDI集團股份公司 與公司關係：無 6.契約主要內容（含契約總金額、預計參與投入之",
-      "time": "2026-12-31T14:04:34+08:00"
-    },
-    {
-      "title": "3064 泰偉｜公告本公司115年11月份自結合併財務報表之流動比率、速動 比率及負債比率",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/31 2.發生緣由:依據櫃買中心證櫃監字第1060201236號函辦理，公告本 公司115年11月份自結合併財務報表之流動比率、速動比率及負債 比率 3.財務資訊年度月份:115年11月份 4.自結流動比率:17.65% 5.自結速動比率:16.29% 6.自結負債比率:83.30% 7.",
-      "time": "2026-12-31T14:02:27+08:00"
-    },
-    {
-      "title": "6284 佳邦｜澄清媒體報導",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/31 2.公司名稱:佳邦科技股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.傳播媒體名稱:工商時報第B01版及經濟日報第C04版 6.報導內容:2027年營收可望雙位數成長。 7.發生緣由: 本公司未編製財務預測或對外發佈訊息，有關本公司財務及業",
-      "time": "2026-12-31T10:58:26+08:00"
-    },
-    {
-      "title": "6870 騰雲*｜公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日：民國115年11月04日 2.公司名稱：騰雲科技服務股份有限公司 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司面額變更核准日期/事實發生日：民國115年11月04日 (2)公司面額變更核准文號：經授商字第證櫃監字第1150006650號號函 (3)",
-      "time": "2026-12-31T07:00:03+08:00"
-    },
-    {
-      "title": "6474 維夫拉克控股｜公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股 股份有限公司」，公告期間：115年11月16日至116年2月",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日：民國115年11月11日 2.公司名稱：維夫拉克控股股份有限公司(原名：華豫寧股份有限公司) 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司名稱變更核准日期/事實發生日：民國115年11月11日 (2)公司名稱變更核准文號：經授商字第11530163",
-      "time": "2026-12-31T07:00:03+08:00"
-    },
-    {
-      "title": "3489 長耀地產｜公告本公司名稱由「森寶開發股份有限公司」更名為 「長耀地產投資股份有限公司」，公告期間： 115年11月4日至116年2",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日：民國115年11月03日 2.公司名稱：長耀地產投資股份有限公司(原名：森寶開發股份有限公司) 3.與公司關係(請輸入本公司或子公司)：本公司 4.相互持股比例：不適用 5.發生緣由： (1)公司名稱變更核准日期/事實發生日：民國115年11月03日 (2)公司名稱變更核准文號：經授商字第1153015",
-      "time": "2026-12-31T07:00:03+08:00"
-    },
-    {
-      "title": "6945 圓祥生技｜本公司接獲授權合作公司天士力生物醫藥股份有限公司通知， 其就B1962(AP505)注射液聯合化療用於膽管癌治療之二期臨",
-      "link": "https://mopsov.twse.com.tw/mops/web/t05st01",
-      "source": "櫃買·重大訊息",
-      "category": "重大訊息",
-      "summary": "1.事實發生日:115/12/30 2.研發新藥名稱或代號:B1962(AP505) 3.用途:B1962(AP505)注射液聯合mFOLFOX方案，於既往一線系統性治療失敗之不可手 術切除的局部晚期或轉移性膽管癌患者中開展臨床試驗。 4.預計進行之所有研發階段:聯合化療用於膽管癌治療之二期臨床試驗。 5.目前進行中之",
-      "time": "2026-12-31T06:38:37+08:00"
+      "summary": "MicroBit 比特幣及黃金價值 ETF - 績效 - ETF MoneyDJ理財網",
+      "time": "2026-12-31T16:00:00+08:00"
     }
   ]
 }
