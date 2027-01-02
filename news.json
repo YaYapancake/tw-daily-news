@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T18:23:23.620086+08:00",
-  "count": 103,
+  "generated_at": "2027-01-02T20:26:24.289597+08:00",
+  "count": 102,
   "sources": [
     {
       "name": "證交所·新聞",
@@ -54,7 +54,7 @@
       "n": 25,
       "note": "官方 RSS",
       "latest_date": "2027-01-02",
-      "msg": "最新發布 2027-01-02 · 25 則（原始 59，過期 0，雜訊 0）"
+      "msg": "最新發布 2027-01-02 · 25 則（原始 63，過期 0，雜訊 0）"
     },
     {
       "name": "MoneyDJ",
@@ -75,13 +75,37 @@
     {
       "name": "期交所相關報導（媒體備援）",
       "ok": true,
-      "n": 3,
+      "n": 2,
       "note": "Google 新聞索引，不代表期交所公告或新聞稿",
       "latest_date": "2027-01-02",
-      "msg": "最新發布 2027-01-02 · 3 則（原始 3，過期 0，雜訊 0）"
+      "msg": "最新發布 2027-01-02 · 2 則（原始 2，過期 0，雜訊 0）"
     }
   ],
   "items": [
+    {
+      "title": "伊朗最高領袖穆吉塔巴社群帳號突更新！美以空襲後生死未明",
+      "link": "https://news.cnyes.com/news/id/6711880",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "穆吉塔巴官方帳號周六更新宗教貼文，未提美以再度空襲伊朗及其安危；其生死仍未獲證實。 以軍稱動員逾200架戰機、鎖定伊朗高層與核計畫人員，並警告真主黨若介入將付出沉重代價。",
+      "time": "2027-01-02T20:10:03+08:00"
+    },
+    {
+      "title": "美以斬首行動失敗？伊朗外交部長：穆吉塔巴仍活著",
+      "link": "https://news.cnyes.com/news/id/6711862",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "英國《衛報》引述消息稱，伊朗已告知地區領導人，最高領袖穆吉塔巴仍活著，未在空襲中喪生。 川普稱其與伊朗革命衛隊最高指揮官死於襲擊機率達5至7成，結果料24至48小時內確認。",
+      "time": "2027-01-02T18:59:30+08:00"
+    },
+    {
+      "title": "美以再襲伊朗內幕曝！川普密謀「最後一擊」盼結束戰事、暫避能源設施防海灣遭報復",
+      "link": "https://news.cnyes.com/news/id/6711853",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "美以2日凌晨再度聯手空襲伊朗，鎖定穆吉塔巴地堡與鎬山核設施；伊朗稱全國27省受波及、至少14死25傷。 川普與艾森科特早已秘密敲定聯合打擊，美方暫避能源設施；伊朗已以飛彈、無人機反擊美軍基地。",
+      "time": "2027-01-02T18:48:46+08:00"
+    },
     {
       "title": "美國、以色列重啟伊朗戰爭 中國外交部回應！",
       "link": "https://news.cnyes.com/news/id/6711823",
@@ -99,6 +123,14 @@
       "time": "2027-01-02T16:33:30+08:00"
     },
     {
+      "title": "宇環公告本公司董事胡秀杏辭職- 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FeU1yM3l3Mi1sV3E3MWxHY0ljNnItTURJZHo3Wk5wSThOWlUyd2xOTWN3TkxlZnRHVjR2MDNjZXVGMU9qbEE5Q2ZFaHZZa3dxSzQyZmRuc1FwT3R2OW9nZUtZVlFKWkk3amJJSTg0eUFyazh2RHc?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "宇環公告本公司董事胡秀杏辭職- 新聞 MoneyDJ理財網",
+      "time": "2027-01-02T16:29:52+08:00"
+    },
+    {
       "title": "以色列總理：對伊朗軍事行動恐持續數月、伊朗加速發展核武及大規模毀滅性武器",
       "link": "https://news.cnyes.com/news/id/6711660",
       "source": "鉅亨網·頭條",
@@ -113,6 +145,14 @@
       "category": "媒體新聞",
       "summary": "川普稱美以空襲伊朗，疑擊斃穆吉塔巴與瓦希迪機率達七成，結果可能24至48小時內明朗。 川普稱無意再與德黑蘭談判、只求「勝利」；伊朗革命衛隊則啟動「明確勝利」以飛彈與無人機反擊。",
       "time": "2027-01-02T13:51:33+08:00"
+    },
+    {
+      "title": "伊朗高層傳遭美以空襲身亡！最高領袖顧問、安全委員會副秘書喪命 穆吉塔巴生死未卜",
+      "link": "https://news.cnyes.com/news/id/6711665",
+      "source": "鉅亨網·頭條",
+      "category": "媒體新聞",
+      "summary": "Tasnim稱伊朗最高領袖顧問賈利利與家人疑在美以空襲身亡，伊朗官方未證實。 IRGC啟動「明確勝利」反擊，美以攻馬什哈德釀2死約20傷，伊朗稱已備戰。",
+      "time": "2027-01-02T11:31:29+08:00"
     },
     {
       "title": "川普下令開新一輪空襲 以色列稱伊朗最高領袖身亡",
@@ -225,6 +265,14 @@
       "category": "媒體新聞",
       "summary": "外資淨空單增加就是看空台股？期交所董座破除迷思還得看這2大關鍵- 證券 工商時報",
       "time": "2027-01-02T07:17:00+08:00"
+    },
+    {
+      "title": "晶片躺著賺、手機虧錢賣 三星同屋簷下的美麗與哀愁 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHp1WUhhNEZEQnp1MmlkdnE2TGxCX2poTkxrNDZyRGZhWENvVnU2RUc4QUx1b280QXFNaWxCUkJkSTg4VmxzNnpoSTBqSnNqUTRHWWF0RWVSYVJBbmFaTmZTT2RIeFJldDhrdi1GXzJNUVFVaFY3TUxwWlJmLVRyNWp4ZE55S3ZtMklMRnVyRVJyNmtPaXEydXlPQXdLWmF1WERtUDZzOW01QkhxQWc?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "晶片躺著賺、手機虧錢賣 三星同屋簷下的美麗與哀愁 DIGITIMES",
+      "time": "2027-01-02T05:03:54+08:00"
     },
     {
       "title": "議題精選：新雲端：大單在握錢途未卜 - DIGITIMES",
@@ -411,6 +459,14 @@
       "time": "2027-01-01T20:10:05+08:00"
     },
     {
+      "title": "議題精選：MATCH衝擊釀大洗牌 - DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMXVqZVlUczRYcmRobzJfWkpsc3JNZThqYVYzcjRWSHdmeFhJQXdTaUo1ZFh2LTZOdkNkSEp3MUdRTG5NdHVaLXlrb2g0UHdYdUNOUGlsNWVKcVEtTHVTTE5sbkZJOUk5NHh1eHNwc2VqeENWa0I5TzNIcUFadmJQeWliRXFIc2IyVDdDRWNEX0k?oc=5",
+      "source": "DigiTimes",
+      "category": "媒體新聞",
+      "summary": "議題精選：MATCH衝擊釀大洗牌 DIGITIMES",
+      "time": "2027-01-01T19:54:07+08:00"
+    },
+    {
       "title": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」",
       "link": "https://news.cnyes.com/news/id/6710489",
       "source": "鉅亨網·頭條",
@@ -547,14 +603,6 @@
       "time": "2027-01-01T14:37:55+08:00"
     },
     {
-      "title": "北京揚言反制！川普簽新法：中國汽車恐2042年前難進美國",
-      "link": "https://news.cnyes.com/news/id/6711137",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "中國商務部反對川普簽署禁中國汽車入美法案，稱將採取反制措施，捍衛國家主權、安全及發展利益。 法案擬限制中國汽車至少至2042年進入美國市場，可能令中國車廠長期無法切入美國市場。",
-      "time": "2027-01-01T14:10:03+08:00"
-    },
-    {
       "title": "Dimensional美國大型公司投資組合ETF - 績效 - ETF - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwbDZCUTNVWHZpZGNQMHlaa0lmcmZXT0Y5WlVPYWJEUEJ1VFFZTFpKcVdjRUtCTTBnRXlkZ25ZR3pkZEpaUS00RDEwdlI2M25mT2tCdQ?oc=5",
       "source": "MoneyDJ",
@@ -587,12 +635,12 @@
       "time": "2027-01-01T13:20:03+08:00"
     },
     {
-      "title": "去年輸家能翻身嗎？2027年《巴隆》點名比特幣、黃金、長債與天然氣",
-      "link": "https://news.cnyes.com/news/id/6710942",
-      "source": "鉅亨網·頭條",
+      "title": "亞崴- 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rUmNkYUVEZjZiQXcyR3JIUUIzdnVpdlJJWW1wdVd5N1dRZjE3amQteVVkM0JvNXlCZ0YxNG43VklGUDlhMm56Wk80UUN1YVBmMFlodA?oc=5",
+      "source": "MoneyDJ",
       "category": "媒體新聞",
-      "summary": "比特幣2026年跌約45%至5萬美元下方、黃金跌17%；《巴隆》看好2027年反彈 長債、大型成長股、中國與部分新興市場、天然氣2026年走弱，暖冬與美元走勢成關鍵",
-      "time": "2027-01-01T12:51:34+08:00"
+      "summary": "亞崴- 新聞 MoneyDJ理財網",
+      "time": "2027-01-01T13:02:28+08:00"
     },
     {
       "title": "2540 愛山林｜公告本公司普通公司債(B86311)受託人及代理還本付息機構 異動",
@@ -611,14 +659,6 @@
       "time": "2027-01-01T12:43:25+08:00"
     },
     {
-      "title": "輝達創2022年來最差年度表現 華爾街看好2027年強勢反彈",
-      "link": "https://news.cnyes.com/news/id/6710928",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "輝達2026年股價跌逾27%，市值降至3.2兆美元，華爾街仍看好新年反彈 公司強化晶片出口合規、縮減客戶融資，分析師估帶動本益比與回購題材",
-      "time": "2027-01-01T12:25:27+08:00"
-    },
-    {
       "title": "台股2026全年大漲近萬點、龔明鑫估今年GDP保6衝7、景氣燈號連12紅 本周大事回顧",
       "link": "https://news.cnyes.com/news/id/6710764",
       "source": "鉅亨網·台股",
@@ -633,14 +673,6 @@
       "category": "媒體新聞",
       "summary": "《強勢美股特報》MAT等1檔 - 頭條新聞 - 新聞 MoneyDJ理財網",
       "time": "2027-01-01T12:02:00+08:00"
-    },
-    {
-      "title": "中國法院宣告恒大地產破產 1.2兆人民幣債權恐難追回",
-      "link": "https://news.cnyes.com/news/id/6711072",
-      "source": "鉅亨網·頭條",
-      "category": "媒體新聞",
-      "summary": "廣州中院12月31日裁定恒大地產集團破產，因無法清償債務且資產不足；8月受理清算申請，現未收到重整或和解申請。 債權人申報債權約1.2兆元人民幣、帳上現金僅3.8億元；恒大母公司另涉香港清算，2025年8月已從港交所下市。",
-      "time": "2027-01-01T11:50:04+08:00"
     },
     {
       "title": "萬元紅包搶先領！第一批458萬人1/26先入帳 莊翠雲曝5大領取管道時程",
@@ -803,6 +835,14 @@
       "time": "2027-01-01T00:39:39+08:00"
     },
     {
+      "title": "美股指數期貨最新報價 16:37 - 產業 - 新聞 - MoneyDJ理財網",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GRG1rb0JHbFN3cDBmNHhaZFNZa0liTU5qbHlkMm1XYkxjVk1JaWtxUnYxeElBREhydXJMejJ0c3JPWHh2MlZna0ZpejlfNzJtNVVoeUFWMVNLVV9mOV9mbVkzekh2bk1saTgtQ0hlZVZTTUhKeVhCbVpaRVI?oc=5",
+      "source": "MoneyDJ",
+      "category": "媒體新聞",
+      "summary": "美股指數期貨最新報價 16:37 - 產業 - 新聞 MoneyDJ理財網",
+      "time": "2026-12-31T23:44:48+08:00"
+    },
+    {
       "title": "美股指數期貨最新報價 15:37 - 期權 - 新聞 - MoneyDJ理財網",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMTRPY2dyMUtneWpRT0NTQWYtYm5HeENPUllhYzQ1OFUwZW9MM2tfYmJJcEFVRC1MbUo5bmhSSHBvV3Y0eG40ZWhPQWY4Y0dMSkhNUGxiZUNzRUMtM2JIbXFsNXhnMlhIMlVDcDlhSERzQkU2UE1lU0NLcw?oc=5",
       "source": "MoneyDJ",
@@ -851,60 +891,12 @@
       "time": "2026-12-31T22:10:51+08:00"
     },
     {
-      "title": "科技網- 觀點 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHVkYzQtSmFUSlhzV1lrNHBNRGdkVTkwUnhFS2hfS0hfX0RwU1pOeGRSLTZYc2ZlMHc0bFVhOERzejk4VW9GNlpEc2ZKa05rdElGWjJfVmlpdVpPUlhPV0pLc1ZQZWhBRW9WVFR3ODA2RGdaMmxCMkcxenFGSTZYTjF1ZWN0dGtaejJNeWJHV3gtSjkwbUtESVNsMTVlTnRvX3dscV9RVnhKeVBRMmc?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "科技網- 觀點 DIGITIMES",
-      "time": "2026-12-31T20:36:51+08:00"
-    },
-    {
       "title": "議題精選：英國與量子落地迎大考？ - DIGITIMES",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGJUdWZzWUJBQkgxbGt6cjF2UTg0Rk5oMGVQdTNvNnY2ZE5GLWhiUGJWb1Z3RnQ5OGhXMWk2X2tlOUlPSjVzeUhBTnlVbzllMG5VOXQ4ejRPRndmeFJJaDY4U0NXSXRJV3VOOGFrTWQ2SnZ2SDA1V1c4eFlVYkVtcnpDWlNxbkVVbjBiQWhn?oc=5",
       "source": "DigiTimes",
       "category": "媒體新聞",
       "summary": "議題精選：英國與量子落地迎大考？ DIGITIMES",
       "time": "2026-12-31T20:36:48+08:00"
-    },
-    {
-      "title": "議題精選：MATCH衝擊釀大洗牌 - DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSkZ6aVFmRXRfZmFYVE5xamlIUmxhSXpPMTV6ZnNqejFZYTlaemxYcktKOVFfOVJmell0RWJzYlUyVFNMMGUyelR3OHNJYnlOdVlveHNEVU1LYzl5QzBWOUxRamYxcm9zZTgwN3laM3Ftdm8yTVFMcHZ6YXQ4N3R4azRQMlV2Zw?oc=5",
-      "source": "DigiTimes",
-      "category": "媒體新聞",
-      "summary": "議題精選：MATCH衝擊釀大洗牌 DIGITIMES",
-      "time": "2026-12-31T19:16:28+08:00"
-    },
-    {
-      "title": "鴻海：富泰華工業(深圳)取得深圳市龍華區廠房使用權資產，合計約5314萬人民幣- 頭條新聞- 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDd5WG5uMkxtUm8zTFpkbGlJTGx1Zi0wMlBnRTNDaGVXc1lCZHg0LW1xaGluVWZYWFpaQzdNZnRaazhNY1VtT05OSVE1eHlNVVVnelVERnFPYUdnZFVwbklaaEdWV3hWWGhzcUVMYTZHT3ZUSGhkejZWMW9kREJxUGp6ZUZhcW1fdGRncWRjQzl5Zw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "鴻海：富泰華工業(深圳)取得深圳市龍華區廠房使用權資產，合計約5314萬人民幣- 頭條新聞- 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T19:09:00+08:00"
-    },
-    {
-      "title": "聯發科興建銅鑼研發資料中心第二階段機電及機房擴充採購，合計約8.88億元 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWFpZG1CUUU4dTBnUUVzTklGYXFyd250T01qZF9xX0dmM0FLSFF0Q1VOcnhsTFNZVEkzMnUzRm1wSjg2Um5abkxRUDRnLXdwRk9jWUQxakxBbDdON29kYVVFOXYyR1d5QnVyV1BGZEFyTmNqNFhYWEVKcU1TUkd5ejBjdDhQcFlvcUZ0VlRmX09ydw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "聯發科興建銅鑼研發資料中心第二階段機電及機房擴充採購，合計約8.88億元 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T19:04:00+08:00"
-    },
-    {
-      "title": "景碩6/29~12/31訂購機器設備一批，計約5.68億元 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXFZUEQzbEJIOGNIZE9HM1l3bk5nRHp4akQ4aHlGZF9nWDlveTBuRFJyM19LcTFEUFBuZ1kzUTdWUDEwMnk4alVyaF9VTmdLaElPdzZRTy1Uc2lWSFd4YWJVX29kaFRKTUEzWHJxVThCVnBNOGc4VDEyZFhZS1doSHZuQzlvSm9PSV9DWWFiMndHZw?oc=5",
-      "source": "MoneyDJ",
-      "category": "媒體新聞",
-      "summary": "景碩6/29~12/31訂購機器設備一批，計約5.68億元 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "time": "2026-12-31T19:03:00+08:00"
-    },
-    {
-      "title": "期貨最新報價12／31期交所夜盤行情- 證券 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KMVhZeGJqcGdvNEdENmV1QWJtMHRsM2ROV0RwWjJ2aGxXMUlWOThQVzZaZlBRR05IQjBubFZlQ0tLM2NxOTNONjVHZzB2blZGaFh6V2tIYi1MSkZLeEdn?oc=5",
-      "source": "期交所相關報導（媒體備援）",
-      "category": "媒體新聞",
-      "summary": "期貨最新報價12／31期交所夜盤行情- 證券 工商時報",
-      "time": "2026-12-31T18:51:00+08:00"
     }
   ]
 }
